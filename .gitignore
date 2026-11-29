@@ -1,0 +1,8 @@
+# Source PDFs are large and copyrighted: download them with download_reports.bat
+data/raw/**/*.pdf
+data/raw/**/*.zip
+*.pbix.bak
+.ipynb_checkpoints/
+__pycache__/
+~$*
+.DS_Store
