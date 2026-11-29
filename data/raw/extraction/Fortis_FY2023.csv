@@ -1,0 +1,34 @@
+company,fy,statement,metric,value_current,value_prior_year,unit,pdf_page,source_line
+Fortis,FY2023,PL,revenue,6297.63,5717.61,Rs crore,269,I      Revenue from operations                                                            
+Fortis,FY2023,PL,other_income,61.72,27.34,Rs crore,269,II     Other income                                                                       
+Fortis,FY2023,PL,total_income,6359.35,5744.95,Rs crore,269,III    Total Income (I+II)                                                                
+Fortis,FY2023,PL,employee_cost,1046.88,972.94,Rs crore,269,(iii)  Employee benefits expense                                                          
+Fortis,FY2023,PL,finance_cost,129.09,146.85,Rs crore,269,(iv)   Finance costs                                                                      
+Fortis,FY2023,PL,dep_amort,315.74,300.84,Rs crore,269,(v)    Depreciation and amortisation expense                                              
+Fortis,FY2023,PL,total_expenses,5641.12,5096.34,Rs crore,269,Total expenses                                                                            
+Fortis,FY2023,PL,share_of_associates,21.84,24.15,Rs crore,269,VI     Share of profit of equity accounted investees (net of tax)                         
+Fortis,FY2023,PL,exceptional_items,73.61,315.03,Rs crore,269,Exceptional gain                                                                          
+Fortis,FY2023,PL,pbt,813.68,987.79,Rs crore,269,VIII   Profit before tax                                                                  
+Fortis,FY2023,PL,total_tax,180.7,197.84,Rs crore,269,Total tax expense                                                                         
+Fortis,FY2023,PL,pat,632.98,789.95,Rs crore,269,X      Profit for the year (VIII-IX)                                                      
+Fortis,FY2023,PL,pat_owners,588.73,555.12,Rs crore,269,(i)     Owners of the Company                                                             
+Fortis,FY2023,BS,ppe,3791.84,3832.32,Rs crore,268,"(a)    Property, plant and equipment                                                      "
+Fortis,FY2023,BS,cwip,227.74,193.43,Rs crore,268,(b)    Capital work-in-progress                                                           
+Fortis,FY2023,BS,total_current_assets,1406.35,1133.27,Rs crore,268,Total current assets (B)                                                                  
+Fortis,FY2023,BS,total_assets,12433.6,11884.75,Rs crore,268,Total assets (A+B)                                                                        
+Fortis,FY2023,BS,cash,141.08,143.23,Rs crore,268,(ii)     Cash and cash equivalents                                                      6(
+Fortis,FY2023,BS,other_bank_balances,221.64,269.47,Rs crore,268,(iii)    Bank balances other than (ii) above                                            6(
+Fortis,FY2023,BS,current_investments,,,lakh,268,NOT FOUND - enter manually
+Fortis,FY2023,BS,total_equity,8100.39,7008.25,Rs crore,268,Total equity (A)                                                                          
+Fortis,FY2023,BS,nci,858.13,830.01,Rs crore,268,Non-controlling interests                                                                 
+Fortis,FY2023,BS,borrowings_noncurrent,572.22,779.1,Rs crore,268,(i)      Borrowings                                                                     6(
+Fortis,FY2023,BS,borrowings_current,130.93,186.57,Rs crore,268,(i)      Borrowings                                                                     6(
+Fortis,FY2023,BS,lease_liab_noncurrent,182.63,253.64,Rs crore,268,(ii)     Lease liabilities                                                                
+Fortis,FY2023,BS,lease_liab_current,39.94,35.62,Rs crore,268,(ii)     Lease liabilities                                                               1
+Fortis,FY2023,BS,total_current_liabilities,1425.88,1269.43,Rs crore,268,Total current liabilities (C)                                                             
+Fortis,FY2023,BS,total_liabilities,4333.22,4876.49,Rs crore,268,Total liabilities (B+C)                                                                   
+Fortis,FY2023,BS,total_equity_and_liabilities,12433.6,11884.75,Rs crore,268,Total equity and liabilities (A+B+C)                                                      
+Fortis,FY2023,CF,cfo,822.25,865.39,Rs crore,270,Net cash generated from operating activities                                              
+Fortis,FY2023,CF,cfi,-373.7,-514.38,Rs crore,270,Net cash used in investing activities                                                     
+Fortis,FY2023,CF,cff,-471.22,-517.31,Rs crore,270,Net cash used in financing activities                                                     
+Fortis,FY2023,CF,capex_ppe,-447.24,-215.49,Rs crore,270,"LOOSE: Payments for property, plant and equipment & intangible assets                     "

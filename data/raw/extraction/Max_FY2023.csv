@@ -1,0 +1,34 @@
+company,fy,statement,metric,value_current,value_prior_year,unit,pdf_page,source_line
+Max,FY2023,PL,revenue,4562.6,3936.55,Rs crore,351,I. Revenue from Operations                                                            28  
+Max,FY2023,PL,other_income,139.24,122.27,Rs crore,351,II. Other Income                                                                      29  
+Max,FY2023,PL,total_income,4701.84,4058.82,Rs crore,351,III. Total Income (I + II)                                                                
+Max,FY2023,PL,employee_cost,809.35,759.92,Rs crore,351,Employee benefits expense                                                        30       
+Max,FY2023,PL,finance_cost,83.86,100.87,Rs crore,351,Finance costs                                                                    31       
+Max,FY2023,PL,dep_amort,232.19,221.12,Rs crore,351,Depreciation and amortization expense                                            32       
+Max,FY2023,PL,total_expenses,3638.12,3310.89,Rs crore,351,Total Expenses                                                                            
+Max,FY2023,PL,share_of_associates,,,lakh,351,NOT FOUND - enter manually
+Max,FY2023,PL,exceptional_items,0.0,-9.03,Rs crore,351,VI. Exceptional loss                                                                 35.16
+Max,FY2023,PL,pbt,1063.72,738.9,Rs crore,351,VII. Profit before tax (V + VI)                                                           
+Max,FY2023,PL,total_tax,-39.79,133.85,Rs crore,351,Total tax expenses                                                                        
+Max,FY2023,PL,pat,1103.51,605.05,Rs crore,351,IX. Profit for the year (VII-VIII)                                                        
+Max,FY2023,PL,pat_owners,,,lakh,351,NOT FOUND - enter manually
+Max,FY2023,BS,ppe,1829.22,1732.57,Rs crore,350,"Property, plant and equipment                                                             "
+Max,FY2023,BS,cwip,206.55,104.73,Rs crore,350,Capital work-in-progress                                                                  
+Max,FY2023,BS,total_current_assets,1943.07,1000.29,Rs crore,350,Total current assets                                                                      
+Max,FY2023,BS,total_assets,10101.85,9189.13,Rs crore,350,TOTAL ASSETS                                                                              
+Max,FY2023,BS,cash,42.75,309.14,Rs crore,350,(ii) Cash and cash equivalents                                                            
+Max,FY2023,BS,other_bank_balances,1425.32,190.17,Rs crore,350,(iii) Bank balances other than (ii) above                                                 
+Max,FY2023,BS,current_investments,,,lakh,350,NOT FOUND - enter manually
+Max,FY2023,BS,total_equity,7409.59,6282.47,Rs crore,350,Total equity                                                                              
+Max,FY2023,BS,nci,,,lakh,350,NOT FOUND - enter manually
+Max,FY2023,BS,borrowings_noncurrent,496.58,629.41,Rs crore,350,(i) Borrowings                                                                            
+Max,FY2023,BS,borrowings_current,68.24,97.24,Rs crore,350,(i) Borrowings                                                                            
+Max,FY2023,BS,lease_liab_noncurrent,107.88,170.17,Rs crore,350,(ii) Lease liabilities                                                                    
+Max,FY2023,BS,lease_liab_current,16.26,16.56,Rs crore,350,(ii) Lease liabilities                                                                    
+Max,FY2023,BS,total_current_liabilities,1045.57,757.27,Rs crore,350,Total current liabilities                                                                 
+Max,FY2023,BS,total_liabilities,2692.26,2906.66,Rs crore,350,Total liabilities                                                                         
+Max,FY2023,BS,total_equity_and_liabilities,10101.85,9189.13,Rs crore,350,TOTAL EQUITY AND LIABILITIES                                                              
+Max,FY2023,CF,cfo,1209.18,740.52,Rs crore,353,Net cash generated from operating activities (A)                                          
+Max,FY2023,CF,cfi,-1187.01,-763.8,Rs crore,353,Net cash flows used in investing activities (B)                                           
+Max,FY2023,CF,cff,-288.56,-294.17,Rs crore,353,Net cash flows used in financing activities (C)                                           
+Max,FY2023,CF,capex_ppe,-335.61,-553.34,Rs crore,353,"LOOSE: Purchase of property, plant and equipment, intangible assets, capital work-in-"

@@ -1,0 +1,34 @@
+company,fy,statement,metric,value_current,value_prior_year,unit,pdf_page,source_line
+Narayana,FY2022,PL,revenue,3701.32,2583.03,Rs crore,217,Revenue from operations                                                                   
+Narayana,FY2022,PL,other_income,34.56,27.49,Rs crore,217,Other income                                                                              
+Narayana,FY2022,PL,total_income,3735.88,2610.52,Rs crore,217,Total income (A)                                                                          
+Narayana,FY2022,PL,employee_cost,768.47,627.19,Rs crore,217,Employee benefits expense                                                                 
+Narayana,FY2022,PL,finance_cost,66.3,75.98,Rs crore,217,Finance costs (C)                                                                         
+Narayana,FY2022,PL,dep_amort,183.48,183.53,Rs crore,217,Depreciation and amortisation expense (D)                                                 
+Narayana,FY2022,PL,total_expenses,,,million,217,NOT FOUND - enter manually
+Narayana,FY2022,PL,share_of_associates,-8.53,-6.84,Rs crore,217,Share of loss of equity accounted investees (I)                                           
+Narayana,FY2022,PL,exceptional_items,0.0,0.0,Rs crore,217,Exceptional item (G)                                                                      
+Narayana,FY2022,PL,pbt,429.78,-56.07,Rs crore,217,Profit / (loss) before tax (J) = (H+I)                                                    
+Narayana,FY2022,PL,total_tax,87.66,-41.77,Rs crore,217,Total tax expense (K)                                                                     
+Narayana,FY2022,PL,pat,342.12,-14.29,Rs crore,217,Net Profit / (loss) for the year (L) = (J-K)                                              
+Narayana,FY2022,PL,pat_owners,341.93,-14.3,Rs crore,217,Owners of the Company                                                                     
+Narayana,FY2022,BS,ppe,1706.64,1643.8,Rs crore,216,"Property, plant and equipment                                                             "
+Narayana,FY2022,BS,cwip,62.72,18.26,Rs crore,216,Capital work-in-progress                                                                  
+Narayana,FY2022,BS,total_current_assets,909.0,665.13,Rs crore,216,Total current assets                                                                      
+Narayana,FY2022,BS,total_assets,3129.71,2770.02,Rs crore,216,TOTAL ASSETS                                                                              
+Narayana,FY2022,BS,cash,157.5,110.73,Rs crore,216,(iii) Cash and cash equivalents                                                           
+Narayana,FY2022,BS,other_bank_balances,14.67,21.32,Rs crore,216,(iv) Bank balances other than (iii) above                                                 
+Narayana,FY2022,BS,current_investments,131.23,110.01,Rs crore,216,(i) Investments                                                                           
+Narayana,FY2022,BS,total_equity,1489.37,1120.82,Rs crore,216,Total equity                                                                              
+Narayana,FY2022,BS,nci,0.73,0.54,Rs crore,216,Non-controlling interests                                                                 
+Narayana,FY2022,BS,borrowings_noncurrent,432.11,504.11,Rs crore,216,(i) Borrowings                                                                            
+Narayana,FY2022,BS,borrowings_current,112.75,113.68,Rs crore,216,(i) Borrowings                                                                            
+Narayana,FY2022,BS,lease_liab_noncurrent,134.96,169.36,Rs crore,216,(ii) Lease liabilities                                                                    
+Narayana,FY2022,BS,lease_liab_current,43.6,38.49,Rs crore,216,(ii) Lease liabilities                                                                    
+Narayana,FY2022,BS,total_current_liabilities,779.42,703.24,Rs crore,216,Total current liabilities                                                                 
+Narayana,FY2022,BS,total_liabilities,,,million,216,NOT FOUND - enter manually
+Narayana,FY2022,BS,total_equity_and_liabilities,3129.71,2770.02,Rs crore,216,TOTAL EQUITY AND LIABILITIES                                                              
+Narayana,FY2022,CF,cfo,485.02,304.27,Rs crore,219,Net cash generated from operating activities (A)                                          
+Narayana,FY2022,CF,cfi,-266.91,-112.99,Rs crore,219,Net cash used in investing activities (B)                                                 
+Narayana,FY2022,CF,cff,-158.95,-193.64,Rs crore,219,Net cash used in financing activities (C)                                                 
+Narayana,FY2022,CF,capex_ppe,-250.68,-70.1,Rs crore,219,"LOOSE: Acquisition of Property, plant and equipment (including capital work-in-progress,  "

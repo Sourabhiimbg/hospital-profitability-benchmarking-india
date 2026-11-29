@@ -1,0 +1,34 @@
+company,fy,statement,metric,value_current,value_prior_year,unit,pdf_page,source_line
+Apollo,FY2023,PL,revenue,16612.5,14662.6,Rs crore,347,Revenue from Operations                                                                   
+Apollo,FY2023,PL,other_income,90.3,78.2,Rs crore,347,Other Income                                                                              
+Apollo,FY2023,PL,total_income,16702.8,14740.8,Rs crore,347,Total Income                                                                              
+Apollo,FY2023,PL,employee_cost,2143.8,1786.5,Rs crore,347,Employee benefits expense                                                                 
+Apollo,FY2023,PL,finance_cost,380.8,378.6,Rs crore,347,Finance costs                                                                             
+Apollo,FY2023,PL,dep_amort,615.4,600.7,Rs crore,347,Depreciation and amortisation expense                                                     
+Apollo,FY2023,PL,total_expenses,15559.1,13456.8,Rs crore,347,Total expenses                                                                            
+Apollo,FY2023,PL,share_of_associates,,,million,347,NOT FOUND - enter manually
+Apollo,FY2023,PL,exceptional_items,0.0,294.1,Rs crore,347,Exceptional Items (Refer note 63)                                                         
+Apollo,FY2023,PL,pbt,,,million,347,NOT FOUND - enter manually
+Apollo,FY2023,PL,total_tax,256.2,477.0,Rs crore,347,Total tax expenses                                                                        
+Apollo,FY2023,PL,pat,887.5,1101.1,Rs crore,347,Profit after tax                                                                          
+Apollo,FY2023,PL,pat_owners,819.1,1055.6,Rs crore,347,Owners of the Company                                                                     
+Apollo,FY2023,BS,ppe,6200.4,6171.7,Rs crore,346,"(a) Property, Plant and Equipment                                                         "
+Apollo,FY2023,BS,cwip,601.7,44.0,Rs crore,346,(c) Capital work-in-progress                                                              
+Apollo,FY2023,BS,total_current_assets,4337.0,4060.6,Rs crore,346,Total Current Assets                                                                      
+Apollo,FY2023,BS,total_assets,14427.8,13269.3,Rs crore,346,Total Assets                                                                              
+Apollo,FY2023,BS,cash,433.4,546.5,Rs crore,346,(iii) Cash and cash equivalents                                                           
+Apollo,FY2023,BS,other_bank_balances,342.4,377.5,Rs crore,346,(iv) Bank balances other than (iii) above                                                 
+Apollo,FY2023,BS,current_investments,,,million,346,NOT FOUND - enter manually
+Apollo,FY2023,BS,total_equity,6531.3,5903.0,Rs crore,346,Total Equity                                                                              
+Apollo,FY2023,BS,nci,333.9,279.7,Rs crore,346,Non-Controlling Interest                                                                  
+Apollo,FY2023,BS,borrowings_noncurrent,1937.6,2427.2,Rs crore,346,(i) Borrowings                                                                           2
+Apollo,FY2023,BS,borrowings_current,772.7,208.5,Rs crore,346,(i) Borrowings                                                                           2
+Apollo,FY2023,BS,lease_liab_noncurrent,1498.3,1333.3,Rs crore,346,(ii) Lease liabilities                                                                   2
+Apollo,FY2023,BS,lease_liab_current,123.8,99.1,Rs crore,346,(ii) Lease liabilities                                                                   2
+Apollo,FY2023,BS,total_current_liabilities,3324.9,2434.3,Rs crore,346,Total Current Liabilities                                                                 
+Apollo,FY2023,BS,total_liabilities,7896.5,7366.3,Rs crore,346,Total Liabilities                                                                         
+Apollo,FY2023,BS,total_equity_and_liabilities,14427.8,13269.3,Rs crore,346,Total Equity and Liabilities                                                              
+Apollo,FY2023,CF,cfo,1376.7,1696.0,Rs crore,349,"Net cash generated from operating activities (A)                                    13,767"
+Apollo,FY2023,CF,cfi,-870.6,-847.2,Rs crore,349,Net cash used in Investing Activities (B)                                                 
+Apollo,FY2023,CF,cff,-633.0,-791.6,Rs crore,349,Net cash used in Financing Activities (C)                                                 
+Apollo,FY2023,CF,capex_ppe,,,million,349,NOT FOUND - enter manually

@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hospital Profitability Project – Mentor Mind Map</title>
+<style>
+:root{--bg:#f6f7fb;--card:#fff;--ink:#1c2233;--mute:#6b7389;--line:#dfe3ee;--acc:#3b5bdb}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,Segoe UI,Roboto,Inter,sans-serif;background:var(--bg);color:var(--ink);line-height:1.45;padding-bottom:80px}
+header{position:sticky;top:0;z-index:20;background:rgba(246,247,251,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:12px 14px 10px}
+h1{font-size:17px;font-weight:700;letter-spacing:-.2px}
+.sub{font-size:12px;color:var(--mute);margin-top:2px}
+.prog{display:flex;align-items:center;gap:8px;margin-top:8px;font-size:12px;color:var(--mute)}
+.bar{flex:1;height:7px;background:#e6e9f2;border-radius:6px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#3b5bdb,#12b886);transition:width .4s}
+.tools{display:flex;gap:6px;margin-top:9px;flex-wrap:wrap}
+.tools input{flex:1;min-width:140px;padding:8px 10px;border:1px solid var(--line);border-radius:9px;font-size:14px;background:#fff}
+.tools button{padding:8px 10px;border:1px solid var(--line);background:#fff;border-radius:9px;font-size:12.5px;cursor:pointer;color:var(--ink)}
+.tools button:active{transform:scale(.97)}
+.strip{display:flex;gap:6px;overflow-x:auto;padding:10px 14px 4px;scrollbar-width:none}
+.strip::-webkit-scrollbar{display:none}
+.chip{flex:0 0 auto;display:flex;align-items:center;gap:6px;padding:6px 10px;border-radius:20px;background:#fff;border:1px solid var(--line);font-size:12px;cursor:pointer;white-space:nowrap}
+.chip b{width:20px;height:20px;border-radius:50%;display:grid;place-items:center;color:#fff;font-size:10.5px}
+.arrow{flex:0 0 auto;align-self:center;color:#b4bacb;font-size:12px}
+main{padding:8px 10px}
+.node{position:relative}
+.kids{display:grid;grid-template-rows:0fr;transition:grid-template-rows .3s ease}
+.node.open>.kids{grid-template-rows:1fr}
+.kids>.inner{overflow:hidden;margin-left:15px;padding-left:12px;border-left:2px solid var(--pc,#ccc)}
+.row{display:flex;align-items:center;gap:8px;padding:9px 10px;margin:4px 0;background:var(--card);border:1px solid var(--line);border-radius:11px;cursor:pointer;transition:box-shadow .2s,border-color .2s}
+.row:hover{box-shadow:0 2px 10px rgba(30,40,80,.07)}
+.lvl0>.row{padding:12px;border-left:5px solid var(--pc);font-weight:650;font-size:15px}
+.lvl1>.row{font-size:14px;font-weight:550}
+.lvl2>.row,.lvl3>.row{font-size:13.5px}
+.caret{width:18px;flex:0 0 18px;color:var(--mute);transition:transform .25s;font-size:12px;text-align:center}
+.node.open>.row .caret{transform:rotate(90deg)}
+.leafdot{width:7px;height:7px;border-radius:50%;background:var(--pc);margin:0 5px;flex:0 0 7px}
+.num{width:24px;height:24px;flex:0 0 24px;border-radius:7px;display:grid;place-items:center;color:#fff;background:var(--pc);font-size:11.5px;font-weight:700}
+.title{flex:1;min-width:0}
+.cnt{font-size:11px;color:var(--mute);background:#f0f2f8;border-radius:10px;padding:2px 7px;white-space:nowrap}
+.pp{font-size:11px;color:#0c8a5f;font-weight:600;white-space:nowrap}
+.info{flex:0 0 28px;height:28px;border-radius:8px;border:1px solid var(--line);background:#fafbff;color:var(--acc);font-weight:700;cursor:pointer;font-size:13px}
+.chk{flex:0 0 22px;width:22px;height:22px;border-radius:6px;border:2px solid #c3c9d9;display:grid;place-items:center;cursor:pointer;color:#fff;font-size:13px;background:#fff}
+.done>.row .chk{background:#12b886;border-color:#12b886}
+.done>.row .title{color:var(--mute);text-decoration:line-through}
+.hit>.row{border-color:#f59f00;box-shadow:0 0 0 2px #ffe8a3}
+.hidden{display:none}
+/* sheet */
+.veil{position:fixed;inset:0;background:rgba(20,25,40,.35);opacity:0;pointer-events:none;transition:opacity .25s;z-index:30}
+.veil.on{opacity:1;pointer-events:auto}
+.sheet{position:fixed;left:0;right:0;bottom:0;max-height:82vh;overflow-y:auto;background:#fff;border-radius:18px 18px 0 0;padding:16px 18px 28px;transform:translateY(105%);transition:transform .3s ease;z-index:31;max-width:760px;margin:0 auto;box-shadow:0 -8px 30px rgba(0,0,0,.15)}
+.sheet.on{transform:none}
+.grab{width:42px;height:5px;background:#d5d9e4;border-radius:5px;margin:0 auto 12px}
+.crumb{font-size:11.5px;color:var(--mute);margin-bottom:5px}
+.sheet h2{font-size:18px;margin-bottom:8px;border-left:4px solid var(--pc);padding-left:9px}
+.sec{margin-top:12px}
+.sec h4{font-size:11px;text-transform:uppercase;letter-spacing:.6px;color:var(--mute);margin-bottom:4px}
+.sec p{font-size:14px}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags span{font-size:12px;padding:3px 9px;border-radius:12px;background:#edf2ff;color:#364fc7}
+.tip{background:#fff9db;border:1px solid #ffe066;border-radius:10px;padding:10px 12px;font-size:13.5px}
+.out{background:#e6fcf5;border:1px solid #96f2d7;border-radius:10px;padding:10px 12px;font-size:13.5px}
+.substeps{list-style:none}
+.substeps li{padding:7px 10px;border:1px solid var(--line);border-radius:9px;margin-top:5px;font-size:13.5px;cursor:pointer;display:flex;justify-content:space-between}
+.substeps li:after{content:"›";color:var(--mute)}
+.sbtns{display:flex;gap:8px;margin-top:16px}
+.sbtns button{flex:1;padding:10px;border-radius:10px;border:1px solid var(--line);background:#fff;font-size:13.5px;cursor:pointer}
+.sbtns .pri{background:var(--acc);color:#fff;border-color:var(--acc)}
+.legend{font-size:11.5px;color:var(--mute);padding:4px 14px 0}
+</style>
+</head>
+<body>
+<header>
+  <h1>🏥 Hospital Profitability Analysis: Project Mind Map</h1>
+  <div class="sub">Apollo · Fortis · Max · Narayana | FY21–FY25 | From raw data to LinkedIn post</div>
+  <div class="prog"><div class="bar"><i id="pbar"></i></div><span id="ptxt">0%</span></div>
+  <div class="tools">
+    <input id="q" placeholder="Search a step… (e.g. ARPOB, DAX, carousel)">
+    <button id="ex">Expand all</button><button id="co">Collapse</button><button id="rs">Reset ✓</button>
+  </div>
+</header>
+<div class="strip" id="strip"></div>
+<div class="legend">Tap a step to open what's inside it · tap ⓘ for details & mentor tips · tick ☐ when done (saved on this device)</div>
+<main id="tree"></main>
+<div class="veil" id="veil"></div>
+<div class="sheet" id="sheet"></div>
+
+<script>
+const COLORS=["#495057","#1971c2","#0c8599","#2f9e44","#5f3dc4","#e8590c","#c2255c","#d6336c","#f08c00","#1098ad","#7048e8","#364fc7","#343a40","#0a66c2","#099268"];
+const DATA=[
+{t:"Project Kickoff & Planning",d:"Before touching data, lock what you're answering, how you'll organise files and when each piece gets done. A clear scope is what makes this read as an analyst's project rather than a random dashboard.",out:"1-page scope note, folder structure, data dictionary, 7-week timeline",tools:["Notion/Excel","GitHub"],tip:"Recruiters ask 'why these 4 companies, why this period?' Write the answer down now: they're the largest listed multi-specialty chains, and five years captures the COVID dip and the recovery.",c:[
+ {t:"Lock scope & research question",d:"Final: 4 companies, FY2021–FY2025, ₹ crore, consolidated basis as the master, with hospital-segment figures kept separate where disclosed.",out:"Scope note (what's in / out)",tip:"Write down your 'basis rule' in one line: 'Financials = consolidated; Ops KPIs = hospital business as disclosed by company.'",c:[
+  {t:"Write the central question",d:"Which chain has the best mix of profitability, efficiency, sustainable growth and financial stability?"},
+  {t:"Define in-scope vs out-of-scope",d:"In: listed financials + disclosed operational KPIs. Out: share price valuation, private hospitals, FY26 (extension only)."},
+  {t:"Write down the consolidated vs segment basis",d:"Every metric must carry a 'basis' tag: Consolidated / Hospital segment / Network-level."}]},
+ {t:"Set up workspace & folders",d:"One clean structure that you'll later push to GitHub as-is.",out:"Project folder + empty GitHub repo",tools:["GitHub","VS Code/Jupyter"],c:[
+  {t:"data/raw → untouched downloads",d:"Annual report PDFs, investor decks and the manual extraction sheet."},
+  {t:"data/clean → Python outputs",d:"Clean CSVs only, never edited by hand."},
+  {t:"notebooks/ · sql/ · excel/ · powerbi/",d:"One folder per tool so a recruiter can find each piece in seconds."},
+  {t:"reports/ · images/",d:"Final PDF report, chart PNGs and dashboard screenshots for README and LinkedIn."},
+  {t:"Create GitHub repo + README skeleton",d:"Name it like: hospital-profitability-benchmarking-india"}]},
+ {t:"Build data dictionary",d:"A sheet listing every metric: name, definition, formula, unit, statement, basis and where it's found.",out:"data_dictionary.xlsx",tip:"This single file shows analyst discipline. Interviewers love it, so mention it in your post.",c:[
+  {t:"Financial metrics (≈25 rows)",d:"Revenue, EBITDA, PAT, borrowings, OCF, capex, etc."},
+  {t:"Operational metrics (≈10 rows)",d:"Beds, occupancy, ARPOB, ALOS, IP/OP volumes."},
+  {t:"Derived KPIs with formulas",d:"Margins, ROCE, D/E, OCF/PAT, CAGR, using the formulas from your proposal."}]},
+ {t:"Timeline & milestones (7 weeks)",d:"A realistic plan alongside MBA classes and placements.",c:[
+  {t:"Week 1–2: Data sourcing & extraction",d:"The slowest part. Do one company fully first, then repeat."},
+  {t:"Week 3: Python cleaning + SQL database"},
+  {t:"Week 4: KPIs, EDA, hypothesis tests"},
+  {t:"Week 5: Excel model + scorecard"},
+  {t:"Week 6: Power BI dashboard"},
+  {t:"Week 7: Report, GitHub, LinkedIn launch"}]}
+]},
+{t:"Data Sourcing: Where Data Comes From",d:"Everything starts here. Use official, audited sources as primary data and third-party sites only to cross-check.",out:"All source documents downloaded into data/raw + a source log",tools:["Company IR pages","NSE/BSE","PDF reader"],tip:"Golden rule: every single number in your project should trace back to a document + page number. That's what separates a portfolio project from a copied one.",c:[
+ {t:"Annual Reports (FY21–FY25)",d:"Primary source for audited financial statements. 4 companies × 5 years = 20 reports.",tools:["Company investor relations pages","BSE/NSE annual report section"],c:[
+  {t:"Where to download",d:"Apollo: apollohospitals.com/investor-relations · Fortis: fortishealthcare.com/investors · Max: maxhealthcare.in/investors · Narayana: narayanahealth.org/investors. Backup: BSE/NSE company page → Annual Reports."},
+  {t:"Consolidated Profit & Loss",d:"Revenue from operations, other income, employee cost, finance cost, D&A, exceptional items, PBT, PAT."},
+  {t:"Consolidated Balance Sheet",d:"Total assets, current assets/liabilities, equity, borrowings (current + non-current), cash, PPE, lease liabilities."},
+  {t:"Consolidated Cash Flow",d:"CFO, CFI, CFF, purchase of PPE (capex)."},
+  {t:"Notes to accounts (very important)",d:"Segment reporting note, borrowings note, leases (Ind AS 116) note, exceptional items note.",tip:"The segment note is how you separate hospital business from pharmacy/diagnostics. Don't skip it."}]},
+ {t:"Investor Presentations & Earnings Decks",d:"Main source for healthcare operational KPIs, which are usually not in annual reports.",c:[
+  {t:"Q4 / full-year decks",d:"Contain FY totals for beds, occupancy, ARPOB, ALOS, IP/OP volumes."},
+  {t:"Check ARPOB units",d:"Some companies report ARPOB per day and others annualised. Convert everything to ₹ per occupied bed per day.",tip:"Note how each company defines it in your data dictionary. Mismatched units are the #1 mistake in hospital benchmarking."},
+  {t:"Operational vs census beds",d:"Use 'operational beds' consistently. Note if a company reports census beds instead."}]},
+ {t:"NSE / BSE Filings",d:"Quarterly & annual audited results, press releases, credit ratings, and transcripts.",tools:["nseindia.com","bseindia.com"],c:[
+  {t:"Audited annual results",d:"Quick check against annual report numbers."},
+  {t:"Earnings call transcripts",d:"Management explains WHY margins/occupancy moved. Use for the 'insights' layer."},
+  {t:"Corporate announcements",d:"M&A, new hospital additions, demergers (affect comparability)."}]},
+ {t:"Cross-check sources (validation only)",d:"Screener.in, Trendlyne, Moneycontrol. Use them to catch typos in your extraction, never as the cited source.",tip:"If your number and Screener differ by >1%, find out why (restated figures, standalone vs consolidated)."},
+ {t:"Company-specific watch-outs",d:"Each company has quirks that break apples-to-apples comparison.",c:[
+  {t:"Apollo: diversified group",d:"Hospitals (healthcare services) + retail health/diagnostics + pharmacy distribution/digital businesses. Use segment data to isolate hospitals; consolidated margins will look lower due to pharmacy."},
+  {t:"Fortis: hospitals + diagnostics",d:"Diagnostics business (Agilus) sits in consolidated results. Segment note splits it out."},
+  {t:"Max: merger in base year",d:"The Max–Radiant merger happened during FY21, so FY21 isn't a clean base. Also note network-level vs reported figures in decks."},
+  {t:"Narayana: India + Cayman",d:"Has an overseas hospital (Cayman Islands) in consolidated numbers. Separate geography where disclosed."},
+  {t:"All: FY21 COVID year",d:"Occupancy and margins were abnormal. Report CAGR FY21–25 AND FY22–25 so growth isn't overstated."}]},
+ {t:"Maintain a Source Log",d:"For every figure: company, FY, metric, document name, page number, date accessed.",out:"source_log.xlsx → becomes the Data_Sources SQL table"}
+]},
+{t:"Data Extraction & Collection",d:"Manually extract numbers from PDFs into one structured Excel template. Slow but critical.",out:"raw_extraction.xlsx (≈ 4 companies × 5 years × 35 metrics ≈ 700 data points)",tools:["Excel","PDF reader"],tip:"Do Apollo FY25 end-to-end first. Once your template works for one company-year, the rest is repetition.",c:[
+ {t:"Design the extraction template",d:"Use long format: company | FY | statement | metric | value | unit | basis | source_id | remarks.",tip:"Long format makes Python and Power BI 10x easier than wide tables."},
+ {t:"Extract Income Statement fields",d:"10 fields per company-year.",c:[
+  {t:"Revenue from operations & other income"},{t:"Employee benefit expenses & total expenses"},{t:"Finance costs, D&A"},{t:"Exceptional items (separately!)"},{t:"PBT & PAT (owners' share + total)"}]},
+ {t:"Extract Balance Sheet fields",c:[
+  {t:"Total assets, current assets, current liabilities"},{t:"Total equity"},{t:"Borrowings: non-current + current (gross)"},{t:"Cash, bank balances & liquid investments (for net debt)"},{t:"Lease liabilities (separately)"},{t:"PPE + CWIP"}]},
+ {t:"Extract Cash Flow fields",c:[{t:"CFO, CFI, CFF"},{t:"Capex = purchase of PPE + intangibles"},{t:"FCF = CFO − Capex (calculated later, not typed)"}]},
+ {t:"Extract Operational KPIs",c:[{t:"Operational beds"},{t:"Occupancy %"},{t:"ARPOB (record original unit)"},{t:"ALOS (days)"},{t:"Inpatient & outpatient volumes"}]},
+ {t:"Use missing-value codes",d:"ND = Not disclosed, NA = Not applicable, 0 = actually zero. Never leave blanks that later turn into 0."},
+ {t:"Quality check: 10% re-verification",d:"Randomly re-check ~70 values against the PDFs. Fix and note errors."}
+]},
+{t:"Data Cleaning in Python",d:"Turn your raw extraction into an analysis-ready dataset using Pandas.",out:"clean_financials.csv, clean_operations.csv + 01_cleaning.ipynb",tools:["Python","Pandas","NumPy","Jupyter"],tip:"Keep every cleaning step in code, with no manual edits to clean files. That's reproducibility, and it's an interview talking point.",c:[
+ {t:"Import raw data",d:"pd.read_excel() for the extraction sheet; check dtypes, shape, head()."},
+ {t:"Standardise identifiers",c:[{t:"Company names → one spelling"},{t:"FY format → 'FY2021'"},{t:"Metric names → snake_case from data dictionary"}]},
+ {t:"Unit conversion to ₹ crore",d:"₹ lakh ÷ 100 · ₹ million ÷ 10 · ARPOB → ₹ per day."},
+ {t:"Missing values strategy",d:"Convert ND/NA codes to NaN with a flag column. Never fillna(0)."},
+ {t:"Duplicate & outlier checks",d:"df.duplicated(); flag YoY swings >50% for manual review."},
+ {t:"Exceptional items & adjusted PAT",d:"Create pat_reported and pat_adjusted (excluding one-offs)."},
+ {t:"Ind AS 116 note",d:"Reported EBITDA includes the lease benefit. Document it; optionally compute pre-Ind AS 116 EBITDA if lease data is clear."},
+ {t:"Reconciliation checks",d:"Assets = Equity + Liabilities; your revenue = reported revenue. Assert in code."},
+ {t:"Pivot to wide & export",d:"Long → wide tables per company-year; save to data/clean/."}
+]},
+{t:"SQL Database",d:"Store the clean data in a relational database and write analytical queries. This shows SQL skill on real data.",out:"schema.sql, load.sql, analysis_queries.sql",tools:["MySQL / PostgreSQL / SQLite"],c:[
+ {t:"Design the schema",d:"Your 4 tables + one recommended addition.",c:[{t:"Companies"},{t:"Financial_Performance"},{t:"Hospital_Operations"},{t:"Data_Sources"},{t:"(Add) Segment_Results",d:"company_id, FY, segment_name, revenue, EBITDA, so hospital vs non-hospital is queryable."}]},
+ {t:"Create tables with keys",d:"Primary key (company_id, financial_year); foreign key to Companies."},
+ {t:"Load clean CSVs",d:"Use LOAD DATA / COPY, or pandas.to_sql()."},
+ {t:"Write analysis queries",c:[
+  {t:"EBITDA margin ranking (RANK() per year)"},{t:"YoY growth with LAG()"},{t:"CAGR using CTE (first & last year)"},{t:"ROCE with average capital employed (window AVG)"},{t:"Occupancy vs EBITDA join"},{t:"Net debt & interest coverage view"},{t:"Scorecard ranking query"}]},
+ {t:"Validate vs Python",d:"SQL results must match your Pandas ratios. Any mismatch = bug to fix."}
+]},
+{t:"KPI & Ratio Engine",d:"Calculate all financial and healthcare KPIs consistently for 4 × 5 company-years.",out:"kpi_table.csv + 02_kpis.ipynb",tools:["Pandas","NumPy"],tip:"Calculate ratios on the same basis across companies. If one company's EBITDA is consolidated and another's is hospital-only, the comparison is wrong.",c:[
+ {t:"Growth",c:[{t:"YoY revenue growth"},{t:"CAGR FY21–25"},{t:"CAGR FY22–25 (ex-COVID base)"}]},
+ {t:"Profitability",c:[{t:"EBITDA margin"},{t:"EBIT margin"},{t:"PAT margin (reported & adjusted)"},{t:"ROCE (avg capital employed)"},{t:"ROE"}]},
+ {t:"Liquidity & solvency",c:[{t:"Current ratio"},{t:"Gross D/E"},{t:"Net debt / EBITDA"},{t:"Interest coverage (EBIT / finance cost)"}]},
+ {t:"Cash flow quality",c:[{t:"OCF / PAT"},{t:"OCF / EBITDA"},{t:"FCF = CFO − Capex"},{t:"Capex / Revenue (intensity)"}]},
+ {t:"Healthcare operations",c:[{t:"Occupancy %"},{t:"ARPOB (₹/day)"},{t:"ALOS"},{t:"Revenue per operational bed"},{t:"EBITDA per bed (if segment data allows)"}]},
+ {t:"Sanity checks",d:"Margins between −20% and 40%? Occupancy < 100%? Fix anything weird."}
+]},
+{t:"EDA & Statistical Analysis",d:"Find patterns, test your 5 hypotheses and build the story.",out:"03_eda.ipynb + 9 chart PNGs + insight log",tools:["Pandas","Matplotlib"],c:[
+ {t:"Trend analysis (5-year)",d:"Line charts of revenue, margins and occupancy per company."},
+ {t:"Peer comparison (latest FY)",d:"Bar charts ranking FY25 KPIs."},
+ {t:"Test hypotheses H1–H5",c:[
+  {t:"H1: Occupancy ↔ revenue",d:"Scatter + Pearson r across 20 company-years."},
+  {t:"H2: Efficiency ↔ EBITDA margin",d:"Use ARPOB/occupancy/employee cost % vs margin."},
+  {t:"H3: Cash flow ↔ resilience",d:"Compare OCF/PAT with net debt trend & interest cover."},
+  {t:"H4: Growth ≠ net margin",d:"Plot revenue growth vs PAT margin; look for counterexamples."},
+  {t:"H5: Capacity use ↔ ROCE",d:"Occupancy / revenue per bed vs ROCE."}]},
+ {t:"Correlation caveat",d:"n = 20 points, with companies repeated over years. Call results 'exploratory', not causal.",tip:"Writing this limitation yourself impresses interviewers more than claiming a strong correlation."},
+ {t:"Build 9 Matplotlib charts",d:"Revenue growth, EBITDA margin, PAT trend, ROCE, D/E, OCF trend, occupancy, ARPOB, KPI heatmap."},
+ {t:"Keep an insight log",d:"Every chart → one sentence: 'What does this tell an investor?'"}
+]},
+{t:"Excel Benchmarking Model",d:"A clean, formula-driven workbook that an FP&A team could actually use. This directly matches FP&A analyst roles.",out:"Hospital_Benchmarking_Model.xlsx",tools:["Excel","XLOOKUP","SUMIFS","Pivot Tables"],tip:"For FP&A interviews this is your strongest piece. Keep zero hardcoded numbers in calculation sheets: inputs in blue, formulas in black.",c:[
+ {t:"Sheet 1: Raw Data",d:"Long-format data pasted from clean CSV."},
+ {t:"Sheet 2: Data Checks",d:"Missing flags, reconciliation checks, a green/red status cell."},
+ {t:"Sheet 3: Financial Ratios",d:"All ratios via XLOOKUP/SUMIFS, wrapped in IFERROR."},
+ {t:"Sheet 4: Healthcare KPIs",d:"Occupancy, ARPOB, ALOS, volumes."},
+ {t:"Sheet 5: Benchmarking",d:"Ranking tables + conditional formatting heatmap."},
+ {t:"Sheet 6: Executive Summary",d:"Dropdown (data validation) to pick a company/year; KPIs update."},
+ {t:"(Add) Sensitivity sheet",d:"'If occupancy rises 5 pts at current ARPOB, revenue impact = ?' A Data Table for FP&A flavour."}
+]},
+{t:"Weighted Performance Scorecard",d:"Turn many KPIs into one defensible ranking: the answer to your central question.",out:"Scorecard table + weight sensitivity",tools:["Excel","Python"],c:[
+ {t:"Choose pillars & weights",d:"Example: Profitability 30%, Growth 20%, Operational efficiency 20%, Financial health 15%, Cash generation 15%."},
+ {t:"Pick 2–3 KPIs per pillar",d:"Keep it lean; avoid double-counting similar ratios."},
+ {t:"Normalise scores",d:"Min-max scaling 0–100 (invert 'lower is better' metrics like D/E)."},
+ {t:"Compute weighted total",d:"Use the FY25 snapshot and the 5-year average as two views."},
+ {t:"Weight sensitivity test",d:"Does the #1 rank change if weights shift? If not, your conclusion is robust."}
+]},
+{t:"Power BI Dashboard",d:"The final management-reporting interface and the visual centrepiece of your LinkedIn post.",out:"Hospital_Benchmarking.pbix + screenshots + screen recording",tools:["Power BI Desktop","DAX","Power Query"],c:[
+ {t:"Build the data model",d:"Star schema.",c:[{t:"Dim_Company"},{t:"Dim_Year"},{t:"Fact_Financials"},{t:"Fact_Operations"},{t:"Fact_Scorecard"}]},
+ {t:"Write DAX measures",c:[{t:"EBITDA Margin % = DIVIDE([EBITDA],[Revenue])"},{t:"YoY Growth % with DATEADD / PREVIOUSYEAR logic"},{t:"CAGR measure"},{t:"Net Debt / EBITDA"},{t:"Dynamic rank (RANKX)"}]},
+ {t:"Page 1: Executive Overview",d:"KPI cards + revenue comparison + trend."},
+ {t:"Page 2: Profitability",d:"Margin trends, revenue vs EBITDA scatter, cost composition."},
+ {t:"Page 3: Operational Efficiency",d:"Occupancy, ARPOB, beds, ALOS, volumes."},
+ {t:"Page 4: Financial Health & Cash Flow",d:"D/E, current ratio, interest cover, OCF, FCF."},
+ {t:"Page 5: Scorecard & Insights",d:"Final ranking, radar/bar of pillar scores, 3 key findings text."},
+ {t:"Design & interactivity",c:[{t:"One fixed colour per company across all pages"},{t:"Slicers: company, FY, basis"},{t:"Tooltips showing source & basis"},{t:"Bookmarks / page navigation buttons"}]},
+ {t:"Capture visuals",d:"High-res screenshots + 30–60 sec screen recording for LinkedIn."}
+]},
+{t:"Insights & Recommendations",d:"Numbers become valuable only when you explain what they mean.",out:"Findings page + answers to 10 research questions",c:[
+ {t:"Answer all 10 research questions",d:"One table: question → answer → supporting metric → chart reference."},
+ {t:"Accept/reject hypotheses H1–H5",d:"With evidence & caveats."},
+ {t:"Write 3–5 headline findings",d:"Format: Finding → Evidence → So what."},
+ {t:"Recommendations",c:[{t:"For investors",d:"Which business model shows durable returns."},{t:"For hospital management",d:"Levers: occupancy, ARPOB, payer mix, capex discipline."}]},
+ {t:"Limitations",d:"Small sample, disclosure differences, Ind AS 116, diversified businesses, COVID base year."}
+]},
+{t:"Report & Documentation",d:"A written report that someone can read without opening any tool.",out:"Final report PDF (10–15 pages) + methodology note",tools:["Word / Docs"],c:[
+ {t:"Report structure",c:[{t:"Executive summary (1 page)"},{t:"Context & methodology"},{t:"Financial & operational analysis"},{t:"Scorecard & ranking"},{t:"Insights, recommendations, limitations"},{t:"Appendix: data sources, definitions"}]},
+ {t:"Methodology & assumptions note",d:"Basis rules, unit conversions, adjustments."},
+ {t:"Disclaimer",d:"'Educational analysis using public data; not investment advice.'"}
+]},
+{t:"GitHub Publishing",d:"Your project's permanent home, the link you'll put on your resume and LinkedIn.",out:"Public repo with README, code, SQL, Excel, PBIX, report",tools:["GitHub"],c:[
+ {t:"Organise repo folders",d:"Same structure as your workspace."},
+ {t:"Write a strong README",c:[{t:"Problem & question"},{t:"Data sources & approach (flow diagram)"},{t:"Dashboard screenshots / GIF"},{t:"Key findings (3 bullets)"},{t:"Tools & how to reproduce"}]},
+ {t:"Meaningful commits",d:"Commit per stage: 'add cleaning pipeline', 'add SQL schema'…"},
+ {t:"Pin repo on GitHub profile"}
+]},
+{t:"LinkedIn Launch",d:"The finish line: showcase the work so recruiters & FP&A managers see it.",out:"1 post + carousel/video + Featured section update",tools:["LinkedIn","Canva / PDF"],tip:"Post the insight, not the effort. 'Max earns X per bed while Y…' gets engagement. 'I spent 6 weeks…' doesn't.",c:[
+ {t:"Prepare assets",c:[{t:"3–4 dashboard screenshots"},{t:"30–60 sec dashboard walkthrough video"},{t:"8–10 slide carousel PDF"}]},
+ {t:"Carousel outline",c:[{t:"Slide 1: Hook question ('Is the biggest hospital chain the most profitable?')"},{t:"Slide 2: The 4 companies & data"},{t:"Slides 3–6: One insight per slide with chart"},{t:"Slide 7: Scorecard ranking"},{t:"Slide 8: Tools & method"},{t:"Slide 9: CTA: GitHub link / feedback"}]},
+ {t:"Write the post",c:[{t:"Hook (1–2 lines)"},{t:"Why this matters"},{t:"3 sharp insights with numbers"},{t:"Tools used (Python, SQL, Excel, Power BI)"},{t:"CTA + GitHub link in first comment"},{t:"5–6 hashtags (#HealthcareFinance #FPandA #PowerBI #DataAnalytics)"}]},
+ {t:"Timing & engagement",d:"Post Tue–Thu, 8–10 AM IST. Reply to every comment in the first 1–2 hours."},
+ {t:"Leverage it",c:[{t:"Add to LinkedIn Featured section"},{t:"Add as Projects entry on LinkedIn"},{t:"Share with placement-relevant alumni via DM"}]}
+]},
+{t:"Interview Readiness (Bonus)",d:"Convert the project into interview answers and resume points.",out:"60-sec pitch + resume bullet + Q&A prep",c:[
+ {t:"60-second project pitch",d:"Problem → data → method → key finding → what you'd do next."},
+ {t:"Resume bullet",d:"'Benchmarked 4 listed Indian hospital chains (FY21–25) across 25+ financial & operational KPIs using Python, SQL, Excel & Power BI; built a weighted scorecard and 5-page dashboard.'"},
+ {t:"Prepare for likely questions",c:[{t:"Why is ARPOB not the same as revenue per inpatient?"},{t:"How did you handle Apollo's pharmacy business?"},{t:"What does Ind AS 116 do to EBITDA?"},{t:"Why is correlation with 20 points weak?"},{t:"What would you add with FY26 data?"}]}
+]}
+];
+
+// ---------- engine ----------
+const byId={},parent={};let leafIds=[];
+function prep(nodes,pre,depth,phase){nodes.forEach((n,i)=>{n.id=pre+i;n.depth=depth;n.phase=phase??i;byId[n.id]=n;if(n.c&&n.c.length){n.c.forEach(()=>{});n.c.forEach(k=>parent[pre+i+'-'+n.c.indexOf(k)]=n.id);prep(n.c,n.id+'-',depth+1,n.phase)}else leafIds.push(n.id)})}
+prep(DATA,'',0,null);
+let done={};try{done=JSON.parse(localStorage.getItem('hpmm_done')||'{}')}catch(e){}
+function save(){try{localStorage.setItem('hpmm_done',JSON.stringify(done))}catch(e){}}
+const el=(t,c,txt)=>{const e=document.createElement(t);if(c)e.className=c;if(txt!=null)e.textContent=txt;return e};
+function leaves(n){return n.c&&n.c.length?n.c.flatMap(leaves):[n.id]}
+function render(n){
+ const color=COLORS[n.phase%COLORS.length];
+ const box=el('div','node lvl'+Math.min(n.depth,3));box.dataset.id=n.id;box.style.setProperty('--pc',color);
+ const row=el('div','row');const has=n.c&&n.c.length;
+ row.appendChild(el('span','caret',has?'▶':''));
+ if(n.depth===0)row.appendChild(el('span','num',String(n.phase).padStart(2,'0')));
+ else if(!has)row.appendChild(el('span','leafdot'));
+ row.appendChild(el('span','title',n.t));
+ if(has){const L=leaves(n);const s=el('span',n.depth===0?'pp':'cnt');s.dataset.prog=n.id;row.appendChild(s)}
+ const ib=el('button','info','i');ib.title='Details';ib.onclick=e=>{e.stopPropagation();openSheet(n.id)};row.appendChild(ib);
+ if(!has){const ck=el('span','chk','✓');ck.onclick=e=>{e.stopPropagation();done[n.id]=!done[n.id];save();refresh()};row.appendChild(ck)}
+ row.onclick=()=>{if(has)box.classList.toggle('open');else openSheet(n.id)};
+ box.appendChild(row);
+ if(has){const k=el('div','kids'),inner=el('div','inner');n.c.forEach(c=>inner.appendChild(render(c)));k.appendChild(inner);box.appendChild(k)}
+ return box}
+const tree=document.getElementById('tree');DATA.forEach(n=>tree.appendChild(render(n)));
+// phase strip
+const strip=document.getElementById('strip');
+DATA.forEach((n,i)=>{const c=el('div','chip');const b=el('b','',String(i));b.style.background=COLORS[i%COLORS.length];c.appendChild(b);c.appendChild(document.createTextNode(n.t.split(':')[0].replace(' & ',' & ')));c.onclick=()=>{const d=nodeEl(n.id);d.classList.add('open');d.scrollIntoView({behavior:'smooth',block:'start'})};strip.appendChild(c);if(i<DATA.length-1)strip.appendChild(el('span','arrow','→'))});
+function nodeEl(id){return tree.querySelector(`.node[data-id="${id}"]`)}
+function refresh(){
+ tree.querySelectorAll('.node').forEach(d=>{const id=d.dataset.id;const n=byId[id];if(!(n.c&&n.c.length))d.classList.toggle('done',!!done[id])});
+ tree.querySelectorAll('[data-prog]').forEach(s=>{const L=leaves(byId[s.dataset.prog]);const k=L.filter(x=>done[x]).length;s.textContent=byId[s.dataset.prog].depth===0?(k?`${k}/${L.length} ✓`:`${L.length} steps`):`${k?k+'/':''}${L.length}`;if(byId[s.dataset.prog].depth===0)s.style.color=k===L.length?'#0c8a5f':'#6b7389'});
+ const k=leafIds.filter(x=>done[x]).length,p=Math.round(k/leafIds.length*100);
+ document.getElementById('pbar').style.width=p+'%';document.getElementById('ptxt').textContent=`${p}% · ${k}/${leafIds.length} tasks`}
+refresh();
+// sheet
+const sheet=document.getElementById('sheet'),veil=document.getElementById('veil');
+function crumbs(id){const a=[];let p=parent[id];while(p!=null){a.unshift(byId[p].t);p=parent[p]}return a}
+function openSheet(id){const n=byId[id];const color=COLORS[n.phase%COLORS.length];sheet.style.setProperty('--pc',color);sheet.innerHTML='';
+ sheet.appendChild(el('div','grab'));
+ const cr=crumbs(id);sheet.appendChild(el('div','crumb',['Phase '+n.phase,...cr].join('  ›  ')));
+ sheet.appendChild(el('h2','',n.t));
+ const sec=(h,node)=>{const s=el('div','sec');s.appendChild(el('h4','',h));s.appendChild(node);sheet.appendChild(s)};
+ sec('What & why',el('p','',n.d||(n.c?'Open this step to see the sub-steps below.':'Complete this task and tick it off.')));
+ if(n.out)sec('Deliverable',el('div','out','📦 '+n.out));
+ if(n.tools){const t=el('div','tags');n.tools.forEach(x=>t.appendChild(el('span','',x)));sec('Tools / sources',t)}
+ if(n.tip)sec('Mentor tip',el('div','tip','🧭 '+n.tip));
+ if(n.c&&n.c.length){const ul=el('ul','substeps');n.c.forEach(c=>{const li=el('li','',c.t);li.onclick=()=>openSheet(c.id);ul.appendChild(li)});sec(`Inside this step (${n.c.length})`,ul)}
+ const bt=el('div','sbtns');
+ if(parent[id]!=null){const b=el('button','','‹ Up a level');b.onclick=()=>openSheet(parent[id]);bt.appendChild(b)}
+ const g=el('button','pri',n.c?'Show in map':(done[id]?'Mark not done':'Mark done ✓'));
+ g.onclick=()=>{if(n.c){let p=id;const chain=[];while(p!=null){chain.unshift(p);p=parent[p]}chain.forEach(x=>nodeEl(x).classList.add('open'));closeSheet();setTimeout(()=>nodeEl(id).scrollIntoView({behavior:'smooth',block:'center'}),320)}else{done[id]=!done[id];save();refresh();openSheet(id)}};
+ bt.appendChild(g);sheet.appendChild(bt);
+ sheet.scrollTop=0;sheet.classList.add('on');veil.classList.add('on')}
+function closeSheet(){sheet.classList.remove('on');veil.classList.remove('on')}
+veil.onclick=closeSheet;document.addEventListener('keydown',e=>{if(e.key==='Escape')closeSheet()});
+// controls
+document.getElementById('ex').onclick=()=>tree.querySelectorAll('.node').forEach(d=>{if(byId[d.dataset.id].c)d.classList.add('open')});
+document.getElementById('co').onclick=()=>tree.querySelectorAll('.node').forEach(d=>d.classList.remove('open'));
+document.getElementById('rs').onclick=()=>{done={};save();refresh()};
+document.getElementById('q').oninput=e=>{const q=e.target.value.trim().toLowerCase();const all=tree.querySelectorAll('.node');
+ all.forEach(d=>{d.classList.remove('hit','hidden')});if(!q)return;
+ const keep=new Set();Object.values(byId).forEach(n=>{if((n.t+' '+(n.d||'')+' '+(n.tip||'')).toLowerCase().includes(q)){nodeEl(n.id).classList.add('hit');let p=n.id;while(p!=null){keep.add(p);p=parent[p]}leaves(n).forEach(l=>{let x=l;while(x!=null&&x!==n.id){keep.add(x);x=parent[x]}})}});
+ all.forEach(d=>{const id=d.dataset.id;if(!keep.has(id))d.classList.add('hidden');else if(byId[id].c)d.classList.add('open')})};
+</script>
+</body>
+</html>

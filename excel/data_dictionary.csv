@@ -1,0 +1,30 @@
+﻿metric,category,definition,unit,source,basis
+revenue,Income statement,Revenue from operations (excl. other income),₹ crore,Consolidated P&L,Consolidated
+other_income,Income statement,"Interest, dividends, gains outside operations",₹ crore,Consolidated P&L,Consolidated
+employee_cost,Income statement,Employee benefit expenses,₹ crore,Consolidated P&L,Consolidated
+total_expenses,Income statement,Total expenses as reported,₹ crore,Consolidated P&L,Consolidated
+finance_cost,Income statement,Finance costs incl. interest on lease liabilities,₹ crore,Consolidated P&L,Consolidated
+dep_amort,Income statement,Depreciation & amortisation incl. right-of-use assets,₹ crore,Consolidated P&L,Consolidated
+exceptional_items,Income statement,One-off gains/losses shown separately,₹ crore,Consolidated P&L + notes,Consolidated
+ebitda,Derived,"Revenue - operating expenses (before D&A, finance cost, other income, exceptional)",₹ crore,Calculated,Consolidated
+ebit,Derived,EBITDA - D&A,₹ crore,Calculated,Consolidated
+pbt,Income statement,Profit before tax,₹ crore,Consolidated P&L,Consolidated
+pat,Income statement,Profit after tax (total),₹ crore,Consolidated P&L,Consolidated
+total_assets,Balance sheet,Total assets,₹ crore,Balance sheet,Consolidated
+current_assets,Balance sheet,Total current assets,₹ crore,Balance sheet,Consolidated
+current_liabilities,Balance sheet,Total current liabilities,₹ crore,Balance sheet,Consolidated
+total_equity,Balance sheet,Owners' equity + non-controlling interest,₹ crore,Balance sheet,Consolidated
+gross_borrowings,Balance sheet,Non-current + current borrowings (excl. leases),₹ crore,Borrowings note,Consolidated
+lease_liabilities,Balance sheet,Current + non-current lease liabilities,₹ crore,Leases note,Consolidated
+cash_liquid,Balance sheet,Cash + bank balances + liquid investments,₹ crore,Balance sheet + notes,Consolidated
+ppe_cwip,Balance sheet,PPE + capital work-in-progress,₹ crore,Balance sheet,Consolidated
+cfo,Cash flow,Net cash from operating activities,₹ crore,Cash flow,Consolidated
+cfi,Cash flow,Net cash from investing activities,₹ crore,Cash flow,Consolidated
+cff,Cash flow,Net cash from financing activities,₹ crore,Cash flow,Consolidated
+capex,Cash flow,Purchase of PPE + intangibles (positive number),₹ crore,Cash flow,Consolidated
+operational_beds,Operations,Operational beds at year end,Beds,Investor deck,Hospital business
+occupancy_pct,Operations,Occupied bed days / available bed days x 100,%,Investor deck,Hospital business
+arpob,Operations,Hospital revenue / occupied bed days,₹ per bed per day,Investor deck,Hospital business
+alos,Operations,Inpatient bed days / discharges,Days,Investor deck,Hospital business
+ip_volume,Operations,Inpatient admissions or discharges (as disclosed),Count,Investor deck,Hospital business
+op_volume,Operations,Outpatient visits,Count,Investor deck,Hospital business

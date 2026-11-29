@@ -1,0 +1,34 @@
+company,fy,statement,metric,value_current,value_prior_year,unit,pdf_page,source_line
+Max,FY2025,PL,revenue,7028.46,5406.02,Rs crore,395,Revenue from operations                                                                   
+Max,FY2025,PL,other_income,155.64,176.94,Rs crore,395,Other income                                                                              
+Max,FY2025,PL,total_income,7184.1,5582.96,Rs crore,395,Total income                                                                              
+Max,FY2025,PL,employee_cost,1174.01,934.4,Rs crore,395,Employee benefits expense                                                                 
+Max,FY2025,PL,finance_cost,165.02,59.89,Rs crore,395,Finance costs                                                                             
+Max,FY2025,PL,dep_amort,359.42,244.98,Rs crore,395,Depreciation and amortization expense                                                     
+Max,FY2025,PL,total_expenses,5704.1,4217.64,Rs crore,395,Total expenses                                                                            
+Max,FY2025,PL,share_of_associates,,,lakh,395,NOT FOUND - enter manually
+Max,FY2025,PL,exceptional_items,73.63,0.0,Rs crore,395,IV    Exceptional item                                                                    
+Max,FY2025,PL,pbt,1406.37,1365.32,Rs crore,395,V     Profit before tax (III-IV)                                                          
+Max,FY2025,PL,total_tax,330.49,307.68,Rs crore,395,Total tax expense                                                                         
+Max,FY2025,PL,pat,1075.88,1057.64,Rs crore,395,VII Profit for the year (V-VI)                                                            
+Max,FY2025,PL,pat_owners,,,lakh,395,NOT FOUND - enter manually
+Max,FY2025,BS,ppe,4130.88,2578.2,Rs crore,394,"Property, plant and equipment                                                             "
+Max,FY2025,BS,cwip,900.45,445.25,Rs crore,394,Capital work-in-progress                                                                  
+Max,FY2025,BS,total_current_assets,1592.57,1706.18,Rs crore,394,Total current assets                                                                      
+Max,FY2025,BS,total_assets,15214.48,11999.94,Rs crore,394,TOTAL ASSETS                                                                              
+Max,FY2025,BS,cash,661.58,979.84,Rs crore,394,(ii) Cash and cash equivalents                                                            
+Max,FY2025,BS,other_bank_balances,20.31,119.43,Rs crore,394,(iii) Bank balances other than (ii) above                                                 
+Max,FY2025,BS,current_investments,,,lakh,394,NOT FOUND - enter manually
+Max,FY2025,BS,total_equity,9380.87,8408.14,Rs crore,394,Total equity                                                                              
+Max,FY2025,BS,nci,,,lakh,394,NOT FOUND - enter manually
+Max,FY2025,BS,borrowings_noncurrent,2270.06,1060.83,Rs crore,394,(i) Borrowings                                                                            
+Max,FY2025,BS,borrowings_current,218.77,88.79,Rs crore,394,(i) Borrowings                                                                            
+Max,FY2025,BS,lease_liab_noncurrent,497.55,127.64,Rs crore,394,(ii) Lease liabilities                                                                    
+Max,FY2025,BS,lease_liab_current,23.91,21.69,Rs crore,394,(ii) Lease liabilities                                                                    
+Max,FY2025,BS,total_current_liabilities,1813.77,1248.71,Rs crore,394,Total current liabilities                                                                 
+Max,FY2025,BS,total_liabilities,,,lakh,394,NOT FOUND - enter manually
+Max,FY2025,BS,total_equity_and_liabilities,15214.48,11999.94,Rs crore,394,TOTAL EQUITY AND LIABILITIES                                                              
+Max,FY2025,CF,cfo,1459.31,1121.67,Rs crore,397,Net cash generated from operating activities (A)                                          
+Max,FY2025,CF,cfi,-1631.74,-1285.45,Rs crore,397,Net cash used in investing activities (B)                                                 
+Max,FY2025,CF,cff,-163.8,-263.74,Rs crore,397,Net cash used in financing activities (C)                                                 
+Max,FY2025,CF,capex_ppe,-965.53,-785.95,Rs crore,397,"LOOSE: Payment for purchase of property, plant and equipment, investment property, intangi"

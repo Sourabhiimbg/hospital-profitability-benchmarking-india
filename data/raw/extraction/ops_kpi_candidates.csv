@@ -1,0 +1,720 @@
+company,fy,kpi,deck_page,line
+Apollo,FY2022,occupancy,6,Services  of revenue  Hospitals  Beds  Occupancy  ALOS3  day  In-patients  Out-patients
+Apollo,FY2022,beds,6,Services  of revenue  Hospitals  Beds  Occupancy  ALOS3  day  In-patients  Out-patients
+Apollo,FY2022,op_volume,6,Services  of revenue  Hospitals  Beds  Occupancy  ALOS3  day  In-patients  Out-patients
+Apollo,FY2022,arpob,6,rates2  ARPOB4
+Apollo,FY2022,beds,8,Bahrain: 1  Karaikudi: 1  No. of Hospitals  Capacity beds  Operational beds
+Apollo,FY2022,beds,12,"Beds per 10,000 people  India’s share as percentage to world"
+Apollo,FY2022,beds,12,28  26  Beds  7%
+Apollo,FY2022,ip_volume,26,"admissions from 235,000 in FY10  4.84 days in FY10 to 3.96 days in  Bed has a healthy CAGR of 9% for"
+Apollo,FY2022,occupancy,27,Bed Occupancy Rate(1) %
+Apollo,FY2022,ip_volume,27,In-patient Admissions (‘000)
+Apollo,FY2022,arpob,27,Average Length of Stay (Days)(3)  Average Revenue Per Occupied Bed(4) ARPOB (`/Day)
+Apollo,FY2022,alos,27,Average Length of Stay (Days)(3)  Average Revenue Per Occupied Bed(4) ARPOB (`/Day)
+Apollo,FY2022,occupancy,27,(1) Bed Occupancy Rate: Total Occupied Bed Days/Total Operating Bed Days.
+Apollo,FY2022,alos,27,(3) ALOS represents average number of days patients stay in our hospitals.
+Apollo,FY2022,arpob,27,(4) ARPOB (Net of doctor fees): Total Hospital Revenue/Patient Days (Total
+Apollo,FY2022,occupancy,27,Occupancy in Numbers (Average Daily Census) x No of days).  FY09 FY10 FY11 FY12 FY13 FY14 FY15 FY16 FY17 FY18 FY19 FY20 FY21 FY22
+Apollo,FY2022,beds,28,"3%  2%  beds (2,400 operational beds) added in the last"
+Apollo,FY2022,beds,29,• Right mix of beds &  19%  18%
+Apollo,FY2022,alos,29,medical  • Reduced ALOS  10%  9%
+Apollo,FY2022,arpob,29,infrastructure  • Increasing ARPOB  3%
+Apollo,FY2022,occupancy,29,flow & occupancy  16%
+Apollo,FY2022,beds,31,"Operating beds  5,472  2,350  53  7,875"
+Apollo,FY2022,occupancy,31,Occupancy  60%  55%  42%  58%
+Apollo,FY2022,beds,31,"Operating beds  5,290  2,066  53  7,409"
+Apollo,FY2022,occupancy,31,Occupancy  64%  60%  35%  63%
+Apollo,FY2022,beds,32,"Operating beds  5,472  2,350  53  7,875"
+Apollo,FY2022,occupancy,32,Occupancy  63%  64%  52%  63%
+Apollo,FY2022,beds,32,"Operating beds  5,290  2,066  53  7,409"
+Apollo,FY2022,occupancy,32,Occupancy  54%  57%  35%  55%
+Apollo,FY2022,beds,33,"No. of Operating beds  7,409  7,875  2,043  2,131  1,344  1,344"
+Apollo,FY2022,ip_volume,33,"Inpatient volume  352,624  460,152  30.5%  85,403  122,817  43.8%  50,151  66,451  32.5%"
+Apollo,FY2022,op_volume,33,"Outpatient volume  1,160,247  2,514,365  116.7%  311,329  824,562  164.9%  167,513  262,875  56.9%"
+Apollo,FY2022,alos,33,Inpatient ALOS (days)  4.19  3.96  4.20  3.89  4.48  4.22
+Apollo,FY2022,occupancy,33,Bed Occupancy Rate (%)  55%  63%  48%  61%  46%  57%
+Apollo,FY2022,op_volume,33,"Outpatient revenue (` mio)  NA  NA  3,348  6,067  81.2%  1,685  2,592  53.8%"
+Apollo,FY2022,arpob,33,"ARPOB (` /day) (8)excluding Vaccination  40,214  45,327  12.7%  49,115  55,498  13.0%  46,479  50,871  9.5%"
+Apollo,FY2022,op_volume,33,(7) Outpatient volume represents New Registrations only.
+Apollo,FY2022,beds,34,"No. of Operating beds  769  775  1,011  1,107  2,242  2,518"
+Apollo,FY2022,ip_volume,34,"Inpatient volume  45,392  54,249  19.5%  62,297  75,060  20.5%  109,381  141,575  29.4%"
+Apollo,FY2022,op_volume,34,"Outpatient volume  166,271  252,658  52.0%  138,304  339,637  145.6%  376,830  834,633  121.5%"
+Apollo,FY2022,alos,34,Inpatient ALOS (days)  3.79  3.50  4.00  3.74  4.32  4.19
+Apollo,FY2022,occupancy,34,Bed Occupancy Rate (%)  61%  67%  67%  69%  58%  64%
+Apollo,FY2022,op_volume,34,"Outpatient revenue (` mio)  1,035  2,108  103.6%  1,009  1,864  84.7%  2,836  5,380  89.7%"
+Apollo,FY2022,arpob,34,"ARPOB (` /day) (8)excluding Vaccination  37,463  47,680  27.3%  28,919  33,997  17.6%  36,441  42,660  17.1%"
+Apollo,FY2022,op_volume,34,(7) Outpatient volume represents New Registrations only.
+Apollo,FY2022,op_volume,36,AS 116)  FY21  220  54  103  -280  2  98  represent outpatient / external
+Apollo,FY2023,beds,4,"9,900+ beds  towns  clinics, 58 sugar clinics, 26 birthing  break-even point"
+Apollo,FY2023,beds,6,"Hospitals 70 ; Beds 9,957"
+Apollo,FY2023,beds,6,beds) ; Outside India ( 1 Managed Hospital with 20 beds).
+Apollo,FY2023,beds,9,"9,395 Owned & Managed Beds  562 Beds  ~15.5% Private label / Generic sales"
+Apollo,FY2023,occupancy,9,"64% Occupancy  1,700+ Diagnostics Centers  ~25 mn+ Registered users"
+Apollo,FY2023,arpob,9,"₹ 51,668 / day ARPOB1  343 Clinics  ~6,000+ Doctors"
+Apollo,FY2023,arpob,9,1ARPOB is net of fees paid to fee for “service doctors” and is netted off in the Reported Revenues.  Margin
+Apollo,FY2023,beds,18,"Beds per10,000 people"
+Apollo,FY2023,beds,23,Hospitals1  Capacity Beds  Hospitals1  Capacity Beds
+Apollo,FY2023,occupancy,28,In-patient Admissions (‘000)  Bed Occupancy Rate(1) %
+Apollo,FY2023,ip_volume,28,In-patient Admissions (‘000)  Bed Occupancy Rate(1) %
+Apollo,FY2023,beds,28,478  Operating Beds
+Apollo,FY2023,arpob,28,Average Length of Stay (Days)(2)  Average Revenue Per Occupied Bed (3) ARPOB (₹/Day)
+Apollo,FY2023,alos,28,Average Length of Stay (Days)(2)  Average Revenue Per Occupied Bed (3) ARPOB (₹/Day)
+Apollo,FY2023,occupancy,28,(1) Bed Occupancy Rate: Total Occupied Bed Days/Total Operating Bed Days. Represents % of available hospital beds occupied by patients.
+Apollo,FY2023,beds,28,(1) Bed Occupancy Rate: Total Occupied Bed Days/Total Operating Bed Days. Represents % of available hospital beds occupied by patients.
+Apollo,FY2023,alos,28,(2) ALOS represents average number of days patients stay in our hospitals.
+Apollo,FY2023,occupancy,28,(3) ARPOB (Net of doctor fees): Total Hospital Revenue/Patient Days (Total Occupancy in Numbers (Average Daily Census) x No of days).
+Apollo,FY2023,arpob,28,(3) ARPOB (Net of doctor fees): Total Hospital Revenue/Patient Days (Total Occupancy in Numbers (Average Daily Census) x No of days).
+Apollo,FY2023,op_volume,29,"Strong project execution capabilities  Balanced out-patient &  Pharmacy Distribution1  ₹14,684  33.3%"
+Apollo,FY2023,alos,29,"Reduced ALOS  AHEL Consolidated2  ₹79,396  18.1%"
+Apollo,FY2023,beds,31,Operating beds  5476  2384  7860
+Apollo,FY2023,occupancy,31,Occupancy  65%  61%  64%
+Apollo,FY2023,arpob,31,"No of Hospitals  29  15  44  ARPOB grew by 14% to ₹ 51,668 in FY23"
+Apollo,FY2023,beds,31,"Operating beds  5472  2403  7,875"
+Apollo,FY2023,occupancy,31,Occupancy  63%  63%  63%
+Apollo,FY2023,arpob,32,Particulars  FY 22  FY 23  yoy (%)  FY 22  FY 23  yoy (%)  FY 22  FY 23  yoy (%)  FY23 ARPOB in Metro cities at
+Apollo,FY2023,beds,32,"No. of Operating beds  7,875  7,860  2,131  2,112  1,344  1,297  ₹ 61,129 and Non Metro cities is at"
+Apollo,FY2023,arpob,32,"₹ 36,199. Blended ARPOB ₹ 51,688"
+Apollo,FY2023,ip_volume,32,"Inpatient volume  460,152  540,881  17.5%  122,817  144,798  17.9%  66,451  75,782  14.0%"
+Apollo,FY2023,op_volume,32,"Outpatient volume(7)  2,514,365 1,879,171  -25.3%  824,562  619,206  -24.9%  262,875  196,764  -25.1%"
+Apollo,FY2023,alos,32,Inpatient ALOS (days)  3.96  3.41  3.89  3.31  4.22  3.56  Notes :
+Apollo,FY2023,occupancy,32,"Bed Occupancy Rate (%)  63%  64%  61%  62%  57%  57%  • Tamilnadu region includes Chennai hospitals,"
+Apollo,FY2023,op_volume,32,"Outpatient revenue (` mio)  NA  NA  6,067  7,537  24.2%  2,592  2,233  -13.8%  • Karaikudi, Trichy & Nellore."
+Apollo,FY2023,arpob,32,"ARPOB (` /day)(8)excluding Vaccination in FY22  45,327  51,668  14.0%  55,498  64,609  16.4%  50,871  50,308  -1.1%  • AP, Telangana Region includes Hyderabad,"
+Apollo,FY2023,beds,32,"No. of Operating beds  775  766  1,107  1,153  2,518  2,532  • Significant Hospital JVs/Subs/Associates are –"
+Apollo,FY2023,ip_volume,32,"Inpatient volume  54,249  60,006  10.6%  75,060  79,054  5.3%  141,575  181,241  28.0%"
+Apollo,FY2023,op_volume,32,"Outpatient volume(7)  252,658  185,370  -26.6%  339,637  189,625  -44.2%  834,633  688,206  -17.5%"
+Apollo,FY2023,alos,32,Inpatient ALOS (days)  3.50  3.04  3.74  3.50  4.19  3.50
+Apollo,FY2023,occupancy,32,Bed Occupancy Rate (%)  67%  65%  69%  66%  64%  69%
+Apollo,FY2023,op_volume,32,"Outpatient revenue (` mio)  2,108  1,598  -24.2%  1,864  1,545  -17.1%  5,380  5,965  10.9%"
+Apollo,FY2023,arpob,32,"ARPOB (` /day)(8)excluding Vaccination in FY22  47,680  54,223  13.7%  33,997  34,983  2.9%  42,660  48,475  13.6%"
+Apollo,FY2023,ip_volume,41,High level of transparency from Admissions to  financial institutions where Apollo Hospitals  (ISMS) and certification (ISO 27001:2013)
+Apollo,FY2025,beds,6,"10,187 beds  towns  clinics, 76 sugar clinics, 35 birthing  break-even point"
+Apollo,FY2025,beds,7,Census Beds1  Census Beds
+Apollo,FY2025,beds,7,"1Capacity beds include only census capacity beds and doesn’t include  emergency, daycare beds, recovery room, dialysis, endoscopy etc."
+Apollo,FY2025,arpob,7,"Karur: 1  ₹ 63,569 / day ARPOB2  7%"
+Apollo,FY2025,occupancy,7,Bangladesh: 1  Karaikudi: 1  67% Occupancy
+Apollo,FY2025,arpob,7,Reserved  2ARPOB is net of fees paid to “fee for service doctors” which is netted off in the Reported Revenues.
+Apollo,FY2025,beds,19,"Hospital beds (per 10,000 population)  Physicians (per 10,000 population)  Nurses (per 10,000 population)"
+Apollo,FY2025,occupancy,24,In-patient Admissions (‘000)  Bed Occupancy Rate(1) %
+Apollo,FY2025,ip_volume,24,In-patient Admissions (‘000)  Bed Occupancy Rate(1) %
+Apollo,FY2025,alos,24,Average Length of Stay (Days)(2)
+Apollo,FY2025,arpob,24,Average Revenue Per Occupied Bed (3) ARPOB (₹/Day)
+Apollo,FY2025,occupancy,24,(1) Bed Occupancy Rate: Total Occupied Bed Days/Total Operating Bed Days. Represents % of available hospital beds occupied by patients.
+Apollo,FY2025,beds,24,(1) Bed Occupancy Rate: Total Occupied Bed Days/Total Operating Bed Days. Represents % of available hospital beds occupied by patients.
+Apollo,FY2025,alos,24,(2) ALOS represents average number of days patients stay in our hospitals.
+Apollo,FY2025,occupancy,24,(3) ARPOB (Net of doctor fees): Total Hospital Revenue/Patient Days (Total Occupancy in Numbers (Average Daily Census) x No of days).
+Apollo,FY2025,arpob,24,(3) ARPOB (Net of doctor fees): Total Hospital Revenue/Patient Days (Total Occupancy in Numbers (Average Daily Census) x No of days).
+Apollo,FY2025,occupancy,25,flow & occupancy  As on March 2025
+Apollo,FY2025,beds,32,"Operating beds  8,025  7,945  1%  8,025  7,945  1%  (Inpatient Volume grew by 4% ; Price & case mix of 6%)"
+Apollo,FY2025,ip_volume,32,"Operating beds  8,025  7,945  1%  8,025  7,945  1%  (Inpatient Volume grew by 4% ; Price & case mix of 6%)"
+Apollo,FY2025,occupancy,32,Occupancy  67%  65%  68%  65%
+Apollo,FY2025,ip_volume,32,"IP Discharges  146,434  140,572  4%  604,250  564,046  7%  Focus on higher growth in CONGO-T specialties (8% YoY"
+Apollo,FY2025,alos,32,ALOS  3.30  3.33  -1%  3.32  3.33  0%
+Apollo,FY2025,arpob,32,"ARPOB  63,569  59,523  7%  60,588  57,488  5%"
+Apollo,FY2025,occupancy,32,Occupancy for Q4FY25 at 67% vs 65% in Q4FY24
+Apollo,FY2025,arpob,32,"Average Revenue per In patient grew by 7% to `171,358"
+Apollo,FY2025,occupancy,34,^ARPOB isOccupancy  66% which is
+Apollo,FY2025,arpob,34,^ARPOB isOccupancy  66% which is
+Apollo,FY2025,arpob,34,"ARPOB^  73,593  42,335"
+Apollo,FY2025,beds,34,"Kolkata  Operating Beds  8,025  7,945  1.0%  8,025  7,945  1.0%"
+Apollo,FY2025,occupancy,34,Nashik  Bed Occupancy Rate (%)  67%  65%  68%  65%
+Apollo,FY2025,ip_volume,34,"Mumbai  Inpatient volume  146,434  140,572  4.2%  604,250  564,046  7.1%"
+Apollo,FY2025,op_volume,34,"Hyderabad  Outpatient volume  559,817  479,819  16.7%  2,232,390  1,922,696  16.1%"
+Apollo,FY2025,alos,34,Kakinada  Inpatient ALOS (days)  3.30  3.33  -1.1%  3.32  3.33  -0.4%
+Apollo,FY2025,arpob,34,"Chennai  ARPOB (` /day)  63,569  59,523  6.8%  60,588  57,488  5.4%"
+Apollo,FY2025,op_volume,34,1 Outpatient Volume represents New Registrations only | 2Revenue will differ from the consolidated revenues as this includes Delhi which is not consolidated under
+Apollo,FY2025,beds,35,"Operating Beds  2,068  2,029  1.9%  2,068  2,029  1.9%"
+Apollo,FY2025,occupancy,35,Bed Occupancy Rate (%)  65%  63%  64%  63%
+Apollo,FY2025,ip_volume,35,"Inpatient volume  37,308  37,000  0.8%  152,668  148,512  2.8%"
+Apollo,FY2025,op_volume,35,"Karur  Outpatient volume (1)  151,095  143,322  5.4%  610,107  580,149  5.2%"
+Apollo,FY2025,alos,35,Inpatient ALOS (days)  3.23  3.17  1.9%  3.15  3.15  -0.1%
+Apollo,FY2025,arpob,35,"ARPOB (` /day)(^)  78,133  75,050  4.1%  77,509  73,064  6.1%"
+Apollo,FY2025,occupancy,35,Occupancy  65%  Occupancy  61%  Beds  Beds
+Apollo,FY2025,beds,35,Occupancy  65%  Occupancy  61%  Beds  Beds
+Apollo,FY2025,arpob,35,"ARPOB ^  93,007  ARPOB ^  44,039  OMR, Chennai  Greenfield  600  500"
+Apollo,FY2025,op_volume,35,1 Outpatient Volume represents New Registrations only.
+Apollo,FY2025,beds,36,"Operating Beds  1,240  1,270  -2.4%  1,240  1,270  -2.4%"
+Apollo,FY2025,occupancy,36,Bed Occupancy Rate (%)  64%  56%  67%  57%
+Apollo,FY2025,ip_volume,36,"Inpatient volume  20,847  18,933  10.1%  86,689  77,036  12.5%"
+Apollo,FY2025,op_volume,36,"Outpatient volume  89,063  56,566  57.4%  318,135  220,817  44.1%"
+Apollo,FY2025,alos,36,Hyderabad  Inpatient ALOS (days)  3.40  3.42  -0.5%  3.48  3.43  1.6%
+Apollo,FY2025,arpob,36,"ARPOB (` /day)(^)  65,572  60,574  8.3%  60,610  57,708  5.0%"
+Apollo,FY2025,occupancy,36,Occupancy  69%  Occupancy  64%
+Apollo,FY2025,arpob,36,"ARPOB ^  70,547  ARPOB ^  43,647  Jubilee Hills (Expansion)  Brownfield  80  70"
+Apollo,FY2025,op_volume,36,1 Outpatient Volume represents New Registrations only.
+Apollo,FY2025,beds,37,Operating Beds  772  748  3.2%  772  748  3.2%
+Apollo,FY2025,occupancy,37,Bed Occupancy Rate (%)  70%  68%  74%  67%
+Apollo,FY2025,ip_volume,37,"Inpatient volume  16,278  16,019  1.6%  69,499  64,241  8.2%"
+Apollo,FY2025,op_volume,37,"Outpatient volume (1)  68,475  55,779  22.8%  272,794  210,037  29.9%"
+Apollo,FY2025,alos,37,Inpatient ALOS (days)  2.97  2.91  2.2%  2.99  2.85  4.9%
+Apollo,FY2025,arpob,37,"ARPOB (` /day)(^)  70,598  63,952  10.4%  63,985  62,422  2.5%"
+Apollo,FY2025,occupancy,37,Occupancy  75%  Occupancy  71%  Malleswaram & Mysore Expansion  Brownfield  140  125
+Apollo,FY2025,arpob,37,"ARPOB ^  70,758  ARPOB ^  45,260  Sarjapur-2  Greenfield  500  400"
+Apollo,FY2025,arpob,37,^ ARPOB is net of fees paid to fee for service doctors and  Total  840  685
+Apollo,FY2025,op_volume,37,1 Outpatient Volume represents New Registrations only
+Apollo,FY2025,beds,38,"Operating Beds  1,867  1,820  2.6%  1,867  1,820  2.6%"
+Apollo,FY2025,occupancy,38,Bed Occupancy Rate (%)  73%  74%  75%  74%
+Apollo,FY2025,ip_volume,38,"Inpatient volume  32,885  31,730  3.6%  134,041  125,209  7.1%"
+Apollo,FY2025,op_volume,38,"Outpatient volume (1)  106,723  104,079  2.5%  451,803  412,895  9.4%"
+Apollo,FY2025,alos,38,Bilaspur  Inpatient ALOS (days)  3.74  3.86  -3.2%  3.80  3.92  -3.0%
+Apollo,FY2025,arpob,38,"ARPOB (` /day)(^)  48,462  45,245  7.1%  46,572  43,661  6.7%"
+Apollo,FY2025,occupancy,38,81%  Occupancy  70%  Location  Nature
+Apollo,FY2025,arpob,38,"ARPOB ^  61,225  ARPOB ^  35,580  Sonarpur,  Hospital Asset"
+Apollo,FY2025,op_volume,38,1 Outpatient Volume represents New Registrations only.
+Apollo,FY2025,beds,39,Operating Beds  876  861  1.7%  876  861  1.7%
+Apollo,FY2025,occupancy,39,Bed Occupancy Rate (%)  56%  57%  58%  55%
+Apollo,FY2025,ip_volume,39,"Inpatient volume  13,508  12,698  6.4%  53,703  50,221  6.9%"
+Apollo,FY2025,op_volume,39,"Nashik  Outpatient volume (1)  54,305  52,807  2.8%  225,262  211,618  6.4%"
+Apollo,FY2025,alos,39,Inpatient ALOS (days)  3.27  3.52  -7.1%  3.48  3.47  0.3%
+Apollo,FY2025,arpob,39,"ARPOB (` /day)  56,053  48,575  15.4%  50,581  47,827  5.8%"
+Apollo,FY2025,occupancy,39,Occupancy  64%  Occupancy  54%
+Apollo,FY2025,arpob,39,"ARPOB ^  58,293  ARPOB ^  43,097  Worli, Mumbai  Greenfield  575  500"
+Apollo,FY2025,op_volume,39,1 Outpatient Volume represents New Registrations only.
+Apollo,FY2025,beds,40,"Lucknow  Operating Beds  1,202  1,217  -1.2%  1,202  1,217  -1.2%"
+Apollo,FY2025,occupancy,40,Bed Occupancy Rate (%)  70%  66%  73%  68%
+Apollo,FY2025,ip_volume,40,"Inpatient volume  25,608  24,192  5.9%  107,650  98,827  8.9%"
+Apollo,FY2025,op_volume,40,"Outpatient volume  90,156  67,266  34.0%  354,289  287,180  23.4%"
+Apollo,FY2025,alos,40,Inpatient ALOS (days)  2.97  3.01  -1.5%  2.97  3.05  -2.6%
+Apollo,FY2025,arpob,40,"ARPOB (` /day)(^)  64,191  61,447  4.5%  62,097  59,013  5.2%"
+Apollo,FY2025,occupancy,40,Occupancy  73%  Occupancy  72%
+Apollo,FY2025,arpob,40,"ARPOB ^  67,309  ARPOB ^  53,408  Lucknow (Expansion), U.P  Brownfield  200  160"
+Apollo,FY2025,op_volume,40,1 Outpatient Volume represents New Registrations only.
+Apollo,FY2025,op_volume,62,"• 7,151,874 patients served  • In-patient and out-patient Net  • c.536,000 KL of water recycled  • c.4874 MT of waste recycled or"
+Fortis,FY2023,arpob,7,"➢ Q4FY23 hospital business ARPOB at INR 2.10 Cr vs INR 1.88 Cr in Q4FY22, up"
+Fortis,FY2023,occupancy,7,➢ Occupancy for the quarter stood at 67% versus 59% in Q4FY22; 66% in Q3FY23
+Fortis,FY2023,arpob,8,"➢ FY23 hospital business ARPOB at INR 2.01 Cr vs INR 1.80 Cr in FY22, up 11.5% ; Surgical : non-surgical"
+Fortis,FY2023,occupancy,8,➢ Occupancy for the year stood at 67% versus 63% in FY22; Seven of the top ten facilities have
+Fortis,FY2023,occupancy,8,occupancy above 70%
+Fortis,FY2023,arpob,12,hospital business revenues versus 6.6% in Q4FY22 and 9.0% in  ARPOB (INR ’000 per day)
+Fortis,FY2023,occupancy,13,•  International patient’s revenue stood at INR 425 Cr versus INR  Overall Occupancy
+Fortis,FY2023,arpob,13,revenues in FY 23 ( 28% in FY22).  ARPOB (INR ‘000 per day)
+Fortis,FY2023,beds,19,"•  During the quarter, Bhoomi Poojan was held for Fortis Noida's new block which will house 200 beds and 5 new"
+Fortis,FY2023,occupancy,24,Seven of the top 10 hospitals witnessing occupancy in excess of 70%
+Fortis,FY2023,arpob,24,ARPOB (INR'000 per day)  FY22  FY23
+Fortis,FY2023,beds,27,"Brownfield Expansion – Plans to expand to 5,400 beds"
+Fortis,FY2023,beds,27,"•  Planned bed capacity addition of ~1,400  Punjab"
+Fortis,FY2023,beds,27,beds over the next 5 years – to reach  Jaipur  Existing Beds: ~683
+Fortis,FY2023,beds,27,"Projected Beds: ~1,000"
+Fortis,FY2023,beds,27,Existing Beds: ~275
+Fortis,FY2023,beds,27,"~5,400 operational beds.  Projected Beds ~325  NCR"
+Fortis,FY2023,beds,27,"•  Majority of beds to be added at units  Existing Beds: ~1,400"
+Fortis,FY2023,beds,27,"Projected Beds: ~2,000"
+Fortis,FY2023,beds,27,Existing Beds: ~300
+Fortis,FY2023,beds,27,"•  Mohali, Shalimar Bagh, FMRI, Noida,  Projected Beds: ~400"
+Fortis,FY2023,beds,27,large format hospitals with the planned  Existing Beds: ~550
+Fortis,FY2023,beds,27,Projected Beds: ~600
+Fortis,FY2023,beds,27,Existing Beds: ~568
+Fortis,FY2023,beds,27,"In addition to the above, the Company continues to  Projected Beds: ~800"
+Fortis,FY2023,beds,27,optimization alternatives  Existing Beds: ~256
+Fortis,FY2023,beds,27,Projected Beds: ~330
+Fortis,FY2023,beds,28,land and has a potential bed capacity of over 350 beds.
+Fortis,FY2025,beds,3,"➢ Vasant Kunj (O&M)  ~4,750 Operational Beds^"
+Fortis,FY2025,beds,3,Beds  ^Including O&M beds and excluding operating beds for Richmond Road  3
+Fortis,FY2025,beds,8,tertiary care facility (~50 beds pre-  Cardiothoracic  &  Vascular  Surgery
+Fortis,FY2025,beds,8,➢ Fortis Shalimar Bagh introduced a new Dialysis Block of 16 beds equipped with cutting-edge technology
+Fortis,FY2025,beds,13,of INR 200 Cr.  bed capacity of 450 beds (through adjunct land parcel).
+Fortis,FY2025,arpob,14,➢ Q4FY25 hospital business ARPOB was at INR 2.51 Cr per annum vs
+Fortis,FY2025,occupancy,14,➢ Occupancy for the quarter stood at 69% versus 66% in Q4FY24
+Fortis,FY2025,arpob,15,"➢ FY25 hospital business ARPOB at INR 2.42 Cr vs INR 2.22 Cr in FY24, up 9.0% ; Surgical : non-"
+Fortis,FY2025,occupancy,15,➢ Occupancy for the year stood at 69% in FY25 versus 65% in FY24
+Fortis,FY2025,occupancy,19,"•  Occupancy  was  at  69%,  compared  to  66%  in  Q4FY24.  Overall Occupancy"
+Fortis,FY2025,occupancy,19,"Occupied beds increased to 2,855 compared to 2,706 in Q4FY24, a  69%"
+Fortis,FY2025,beds,19,"Occupied beds increased to 2,855 compared to 2,706 in Q4FY24, a  69%"
+Fortis,FY2025,arpob,19,•  International Patient revenues grew 17% to INR 145 Cr in Q4FY25  ARPOB (INR Cr per annum)
+Fortis,FY2025,occupancy,20,"•  Occupancy  was  at  69%,  compared  to  65%  in  FY24."
+Fortis,FY2025,occupancy,20,"Occupied beds increased to 2,838 compared to 2,700 in FY24, a"
+Fortis,FY2025,beds,20,"Occupied beds increased to 2,838 compared to 2,700 in FY24, a"
+Fortis,FY2025,occupancy,30,Occupancy (%)  FY24  FY25
+Fortis,FY2025,beds,30,"Note: * In FY25, Anandpur, Shalimar Bagh, and BG Road increased their operational bed capacity by ~50, ~40, and ~30 beds respectively  30"
+Fortis,FY2025,beds,33,Planned capacity addition of ~2000 beds* from FY26 to FY29
+Fortis,FY2025,beds,33,"Note: 1. Jalandhar beds pertain to the acquisition of Shrimann Superspecialty Hospital, as per the signing of definitive documents in February 2025. The"
+Fortis,FY2025,beds,33,addition of these beds is subject to the closure of the transaction.  33
+Fortis,FY2025,occupancy,33,2. The chart shows total capacity addition in each year – ramp up of operational beds will be done as per the business growth and occupancy trends
+Fortis,FY2025,beds,33,2. The chart shows total capacity addition in each year – ramp up of operational beds will be done as per the business growth and occupancy trends
+Fortis,FY2025,beds,34,Manesar Facility (~300 Beds)* –
+Fortis,FY2025,beds,34,Phase 1 Operationalized (~90 Beds)
+Fortis,FY2025,beds,34,Faridabad New Tower (50 Beds) – Expected operationalization H1FY26
+Fortis,FY2025,beds,34,Noida New Tower (~150 Beds) –
+Fortis,FY2025,beds,34,~60 Beds operationalized: Q1FY26  FMRI New Beds (20 Beds through Internal rejig) – Operationalized Q1FY26
+Fortis,FY2025,beds,34,~90 Beds Expected operationalization: Q2FY26  FMRI New Tower (200 Beds) – Expected operationalization H2FY26
+Fortis,FY2025,beds,34,Note: *Manesar facility’s total capacity is ~350 beds.
+Max,FY2021,beds,3,"6.  However, in view of the significant network bed capacity at partner healthcare facilities and note 5 above, it is considered appropriate to disclose the financial"
+Max,FY2021,beds,6,lower occupancies due to both decline in Covid-19 cases leading to underutilization of Covid-19 reserved beds
+Max,FY2021,occupancy,6,The quarter saw decline in Covid-19 admissions leading to bed occupancy3 dropping to ~35% on Covid-19 beds while
+Max,FY2021,beds,6,The quarter saw decline in Covid-19 admissions leading to bed occupancy3 dropping to ~35% on Covid-19 beds while
+Max,FY2021,ip_volume,6,The quarter saw decline in Covid-19 admissions leading to bed occupancy3 dropping to ~35% on Covid-19 beds while
+Max,FY2021,arpob,6,those for non-Covid were ~78%. The change in mix of occupancies led to improvement in ARPOB
+Max,FY2021,occupancy,6,Occupancy for Q4 FY21 stood at 69.8% similar to Q4 FY20; 76.2% in Q3 FY21
+Max,FY2021,occupancy,6,Later half of Mar’21 has witnessed an upward trend in Covid-19 occupancy due to second wave
+Max,FY2021,beds,6,~80% of bed capacity was available for non-Covid patients during the quarter
+Max,FY2021,arpob,6,highlights  Q4 FY21 ARPOB stood at INR 56.9k versus INR 53.9k in Q4 FY20; +5% YoY; +11% QoQ
+Max,FY2021,arpob,6,YoY ARPOB higher despite low international and lower ARPOB from Covid-19 patients
+Max,FY2021,arpob,6,"QoQ increase in ARPOB is primarily due to relative increase in non-Covid admissions in tower specialties5,"
+Max,FY2021,ip_volume,6,"QoQ increase in ARPOB is primarily due to relative increase in non-Covid admissions in tower specialties5,"
+Max,FY2021,occupancy,6,(1) Post Ind AS 116 | (2) Margin calculated on net revenue | (3) Occupancy calculated on the basis of beds dedicated to Covid-19 | (4) Includes put option liability of
+Max,FY2021,beds,6,(1) Post Ind AS 116 | (2) Margin calculated on net revenue | (3) Occupancy calculated on the basis of beds dedicated to Covid-19 | (4) Includes put option liability of
+Max,FY2021,alos,7,ALOS was 4.6 days in Q4 FY21 versus 4.5 days in Q4 FY20; better than 5.4 days in Q3 FY21
+Max,FY2021,occupancy,8,(1) Post Ind AS 116 | (2) Margin calculated on net revenue | (3) EBITDA per bed is annualized and basis occupied beds | (4) Capital employed excludes the impact of
+Max,FY2021,beds,8,(1) Post Ind AS 116 | (2) Margin calculated on net revenue | (3) EBITDA per bed is annualized and basis occupied beds | (4) Capital employed excludes the impact of
+Max,FY2021,occupancy,12,ARPOB1 (INR/OBD) (‘000)  Avg. Inpatient Occupancy (%)*
+Max,FY2021,arpob,12,ARPOB1 (INR/OBD) (‘000)  Avg. Inpatient Occupancy (%)*
+Max,FY2021,op_volume,12,ALOS2 (in days)  Outpatient consults (‘000)
+Max,FY2021,arpob,12,(1) ARPOB calculated as gross revenue / total OBD | (2) ALOS calculated for discharged IP patients
+Max,FY2021,alos,12,(1) ARPOB calculated as gross revenue / total OBD | (2) ALOS calculated for discharged IP patients
+Max,FY2021,beds,12,*The average occupancies during Q4 for beds available for Covid-19 and non-Covid patients were ~35% and ~78% respectively  12
+Max,FY2021,occupancy,16,(1) Numbers are post IND AS 116 | (2) Margin calculated on net revenue | (3) EBITDA per bed is annualized and basis occupied beds  16
+Max,FY2021,beds,16,(1) Numbers are post IND AS 116 | (2) Margin calculated on net revenue | (3) EBITDA per bed is annualized and basis occupied beds  16
+Max,FY2021,occupancy,20,ARPOB1 (INR/OBD) (‘000)  Avg. Inpatient Occupancy (%)
+Max,FY2021,arpob,20,ARPOB1 (INR/OBD) (‘000)  Avg. Inpatient Occupancy (%)
+Max,FY2021,op_volume,20,ALOS2 (in days)  Outpatient consults (‘000)
+Max,FY2021,arpob,20,(1) ARPOB calculated as gross revenue / total OBD | (2) ALOS calculated for discharged IP patients only  20
+Max,FY2021,alos,20,(1) ARPOB calculated as gross revenue / total OBD | (2) ALOS calculated for discharged IP patients only  20
+Max,FY2021,beds,24,Beds  RT PCR  Vaccine doses  Installed O2 generators at two of our network hospitals in NCR and expect
+Max,FY2021,occupancy,25,"wave of Covid-19 at the end of Mar’20, the occupancy  Occupancy (%)"
+Max,FY2021,occupancy,25,In Jan 21 occupancy decreased to ~66% levels with  61  59 61 66  66
+Max,FY2021,beds,25,Covid-19 reserved beds and farmer’s agitation
+Max,FY2021,occupancy,25,Occupancy rebounded to ~75% levels in Mar’21 as
+Max,FY2021,occupancy,25,Covid-19 occupancy1 (%)
+Max,FY2021,occupancy,25,"During H2 FY21, Covid-19 occupancy declined post  70%  78%  77%"
+Max,FY2021,beds,25,Covid-19 reserved beds were varied in tandem with  21*
+Max,FY2021,ip_volume,25,the rate of Covid-19 admissions and advisory from
+Max,FY2021,occupancy,25,Non Covid-19 occupancy1 (%)
+Max,FY2021,occupancy,25,1)  Occupancy calculated on the basis of beds dedicated to Covid-19 and non Covid-19 for the respective month
+Max,FY2021,beds,25,1)  Occupancy calculated on the basis of beds dedicated to Covid-19 and non Covid-19 for the respective month
+Max,FY2021,occupancy,25,*Based on average occupancy for first 15 days of May 2021
+Max,FY2021,beds,27,538  402  378  Facilities  Bed capacity  Beds in metros
+Max,FY2021,beds,27,(1) Standalone specialty clinics with outpatient and day care services | (2) 2 facilities at Lajpat Nagar | (3) 320 beds in East Block and 201 in West Block  27
+Max,FY2021,op_volume,27,(1) Standalone specialty clinics with outpatient and day care services | (2) 2 facilities at Lajpat Nagar | (3) 320 beds in East Block and 201 in West Block  27
+Max,FY2022,occupancy,6,Omicron wave in the first half of Q4 FY22 led to drop in occupied bed days by ~8% QoQ. Daily occupancy touched a
+Max,FY2022,arpob,6,"low of 54% in Jan’22, before sharply rebounding. ARPOB1 grew QoQ due to higher share of International revenue."
+Max,FY2022,occupancy,6,Occupancy for Q4 FY22 stood at 68% versus 70% in Q4 FY21 and 74% in Q3 FY22
+Max,FY2022,occupancy,6,7% of occupied beds were used for Covid-19 patients compared to 10% in Q4FY21 and 1% in Q3 FY22
+Max,FY2022,beds,6,7% of occupied beds were used for Covid-19 patients compared to 10% in Q4FY21 and 1% in Q3 FY22
+Max,FY2022,occupancy,6,highlights  Share of occupied beds for institutional patients (relatively a lower ARPOB channel) was 32.6% compared to 37.3%
+Max,FY2022,arpob,6,highlights  Share of occupied beds for institutional patients (relatively a lower ARPOB channel) was 32.6% compared to 37.3%
+Max,FY2022,beds,6,highlights  Share of occupied beds for institutional patients (relatively a lower ARPOB channel) was 32.6% compared to 37.3%
+Max,FY2022,arpob,7,ARPOB1 for Q4 FY22 stood at INR 63.5k versus INR 56.1k in Q4 FY21 (+13% YoY) and INR 61.0k in Q3 FY22 (+4% QoQ)
+Max,FY2022,alos,7,Surgical:Medical revenue mix of IPD improved to 52:48; ALOS continued to be at 4.3 days in Q4 FY22 versus 4.6 days in
+Max,FY2022,beds,8,"Bed Capacity  300 beds on 8.6 acres of land in Sector 10, Dwarka  400 beds on 2.1 acres of land in Patparganj"
+Max,FY2022,beds,8,"Potential to add 1,000 more beds, however the current  terms of healthcare infrastructure"
+Max,FY2022,beds,8,arrangement limited to 300 beds (Phase 1) only
+Max,FY2022,occupancy,10,ARPOB1 (INR/OBD) (‘000)  Avg. Inpatient Occupancy (%)
+Max,FY2022,arpob,10,ARPOB1 (INR/OBD) (‘000)  Avg. Inpatient Occupancy (%)
+Max,FY2022,op_volume,10,ALOS2 (in days)  Outpatient consults (‘000)
+Max,FY2022,arpob,10,(1) ARPOB calculated as gross revenue/total OBD; Gross revenue excludes revenue from Covid-19 vaccination & related antibody tests and Max Lab operations
+Max,FY2022,alos,10,(2) ALOS calculated for discharged IP patients
+Max,FY2022,beds,14,Gross Revenue* (INR Cr)  Operational beds (Q4 FY22)
+Max,FY2022,beds,20,Covid-19 beds occupied on  RT PCR  Vaccine doses  across India
+Max,FY2022,occupancy,21,"Covid-19 at the end of Mar’20, the overall occupancy steadily"
+Max,FY2022,occupancy,21,Occupancy rebounded to 85%+ levels in Apr’21 and May’21  45
+Max,FY2022,occupancy,21,Oct’21 occupancy was higher due to increase in vector-borne
+Max,FY2022,occupancy,21,Jan’22 occupancy was lower due to decline in OPD footfalls
+Max,FY2022,ip_volume,21,and overall admissions (both Covid-19 and non-Covid) due to
+Max,FY2022,beds,21,"During April-May’21, higher number of beds were allocated  48%"
+Max,FY2022,beds,21,Covid-19 reserved beds were varied in tandem with the rate
+Max,FY2022,ip_volume,21,of Covid-19 admissions and advisory from the regulatory  Covid-19  Non Covid-19
+Max,FY2022,occupancy,21,Non Covid-19 occupancy1
+Max,FY2022,occupancy,21,"During Aug’21 to Dec’21, just ~1% of the total occupied beds"
+Max,FY2022,beds,21,"During Aug’21 to Dec’21, just ~1% of the total occupied beds"
+Max,FY2022,occupancy,21,1)  Occupancy calculated on the basis of beds dedicated to non Covid-19 patients for the respective month  21
+Max,FY2022,beds,21,1)  Occupancy calculated on the basis of beds dedicated to non Covid-19 patients for the respective month  21
+Max,FY2022,arpob,23,"Network  Margin expansion was driven by higher ARPOB, improved OPD footfalls, significant uptake in Covid-19 vaccine"
+Max,FY2022,occupancy,23,Occupancy for FY22 stood at 75% versus 65% in FY21
+Max,FY2022,occupancy,23,"During FY22, ~13% of the total occupied beds were used for the treatment of Covid-19 patients"
+Max,FY2022,beds,23,"During FY22, ~13% of the total occupied beds were used for the treatment of Covid-19 patients"
+Max,FY2022,occupancy,23,"Occupancy stood at ~81% levels during Q1 FY22 due to surge of Covid-19 patients. However, it stabilised at ~75%"
+Max,FY2022,arpob,23,ARPOB1 for FY22 stood at INR 58.5k versus INR 50.1k in FY21 (+17% YoY)
+Max,FY2022,alos,23,highlights  ALOS for FY22 stood at 4.7 days versus 5.2 days in FY21
+Max,FY2022,occupancy,25,ARPOB1 (INR/OBD) (‘000)  Avg. Inpatient Occupancy (%)
+Max,FY2022,arpob,25,ARPOB1 (INR/OBD) (‘000)  Avg. Inpatient Occupancy (%)
+Max,FY2022,op_volume,25,ALOS2 (in days)  Outpatient consults (‘000)
+Max,FY2022,arpob,25,(1) ARPOB calculated as gross revenue/total OBD; Gross revenue excludes revenue from Covid-19 vaccination & related antibody tests and Max Lab operations |
+Max,FY2022,alos,25,(2) ALOS calculated for discharged IP patients
+Max,FY2022,beds,32,"Current capacity 3,400+ beds"
+Max,FY2022,beds,32,(1) Standalone speciality clinics with outpatient and day care services | (2) 2 facilities each at these locations | (3) 320 beds in East Block and 201 in West Block
+Max,FY2022,op_volume,32,(1) Standalone speciality clinics with outpatient and day care services | (2) 2 facilities each at these locations | (3) 320 beds in East Block and 201 in West Block
+Max,FY2022,beds,37,"in FY22  • 2,300 beds addition via brownfield expansion - ROCE"
+Max,FY2022,beds,37,given current leverage  addition of 300 beds
+Max,FY2022,beds,37,"EBITDA as on Mar 31, 2022  3  Bed Capacity  3.3 Greenfield  territories with attractive payback - Acquired land parcels"
+Max,FY2022,beds,37,"with potential to add 1,000 beds"
+Max,FY2022,beds,37,~28.8% ROCE  Recently executed a deal which will add 400 beds to the
+Max,FY2022,beds,38,"Existing valuable land bank to enable addition of 4,000+ beds,"
+Max,FY2022,beds,38,"with ~2,800 beds coming in next 5 years"
+Max,FY2022,beds,38,Potential to add ~600 to ~800 beds every year through internal accruals itself
+Max,FY2022,occupancy,38,* 160 beds needs to be demolished before commencement of Phase 2 | Occupancy provided is for Q3 FY22 (normalised non-covid quarter)
+Max,FY2022,beds,38,* 160 beds needs to be demolished before commencement of Phase 2 | Occupancy provided is for Q3 FY22 (normalised non-covid quarter)
+Max,FY2023,arpob,6,"+26% YoY and +5% QoQ. YoY growth of 26% is contributed by increase in ARPOB by 11%, OBDs by 14% and other"
+Max,FY2023,occupancy,6,Occupancy stood at 77% versus 68% in Q4 FY22 and same in Q3 FY23. Operational capacity was up by 100 beds in Mar 23
+Max,FY2023,beds,6,Occupancy stood at 77% versus 68% in Q4 FY22 and same in Q3 FY23. Operational capacity was up by 100 beds in Mar 23
+Max,FY2023,occupancy,6,compared to Q3 FY23. Max Shalimar Bagh reported overall occupancy of 83% incl. new Oncology Block
+Max,FY2023,arpob,6,Operational  Institutional patients (relatively a lower ARPOB channel) bed share dropped to 29% in Q4 FY23 compared to 33% in Q4
+Max,FY2023,arpob,7,ARPOB1 for Q4 FY23 stood at INR 70.7k versus INR 63.5k in Q4 FY22 (+11% YoY) and INR 66.8k in Q3 FY23 (+6% QoQ)
+Max,FY2023,arpob,7,Increase in ARPOB over Q4 FY22 was led by improvement in channel mix & specialty mix along with increase in
+Max,FY2023,alos,7,"other operating income. Further, ALOS stood at ~4.4 days in Q4 FY23, compared to 4.2 days in Q3 FY23 & 4.3 days in"
+Max,FY2023,occupancy,9,ARPOB1 (INR/OBD) (‘000)  Avg. Inpatient Occupancy (%)
+Max,FY2023,arpob,9,ARPOB1 (INR/OBD) (‘000)  Avg. Inpatient Occupancy (%)
+Max,FY2023,op_volume,9,ALOS2 (in days)  Outpatient consults (‘000)3
+Max,FY2023,arpob,9,(1) ARPOB calculated as gross revenue/total OBD; Gross revenue excludes revenue from Max Lab operations
+Max,FY2023,alos,9,(2) ALOS calculated for discharged IP patients
+Max,FY2023,beds,14,Gross Revenue* (INR Cr)  Operational beds (Q4 FY23)
+Max,FY2023,occupancy,20,Occupancy for FY23 stood at 76% versus 75% in FY22
+Max,FY2023,arpob,20,ARPOB4 for FY23 stood at INR 67.4 versus INR 58.5 in FY22 (+15% YoY)
+Max,FY2023,occupancy,22,ARPOB1 (INR/OBD) (‘000)  Avg. Inpatient Occupancy (%)
+Max,FY2023,arpob,22,ARPOB1 (INR/OBD) (‘000)  Avg. Inpatient Occupancy (%)
+Max,FY2023,op_volume,22,ALOS2 (in days)  Outpatient consults (‘000)
+Max,FY2023,arpob,22,(1) ARPOB calculated as gross revenue / total OBD; Gross revenue excludes revenue from Covid-19 vaccination & related antibody tests and Max Lab operations |
+Max,FY2023,alos,22,(2) ALOS calculated for discharged IP patients
+Max,FY2023,ip_volume,23,# Higher share in FY22 was due to Covid-19 admissions
+Max,FY2023,beds,29,"Current capacity 3,500+ beds"
+Max,FY2023,beds,29,NCR  Facilities  Beds in metros  Q4 FY23
+Max,FY2023,op_volume,29,* Based on publicly available information for listed companies (FY22) | (1) Standalone speciality clinics with outpatient and day care services | (2) 2 facilities each at these locations|
+Max,FY2023,beds,29,(3) 320 beds in East Block and 201 in West Block | (4) Currently the Land at Sec- 53 is under litigation with HSVP | ^CAGR is calculated for FY20 to FY23  29
+Max,FY2023,beds,34,"• 2,300 beds addition via brownfield expansion - ROCE"
+Max,FY2023,beds,34,"on Mar 31, 2023  3  Bed Capacity  3.3 Greenfield  territories with attractive payback - Acquired land parcels"
+Max,FY2023,beds,34,"with potential to add 1,000 beds"
+Max,FY2023,arpob,38,Average Revenue per Occupied Bed; Gross revenue divided by the occupied bed days; excludes revenue from Covid-19
+Max,FY2024,beds,6,"Purchased 5.44 acres of prime land at Shaheed Path, Lucknow for INR 168 Cr, with the potential to construct ~550 beds"
+Max,FY2024,arpob,6,Q3 FY24; reflecting a growth of +15% YoY and +6% QoQ. YoY growth of +15% is mainly driven by increase in ARPOB1 +9%
+Max,FY2024,occupancy,6,"On a like to like basis , occupancy stood at 75% in Q4 FY24 vs 77% Q4 FY23 and 73% in Q3 FY24. OBDs rose by +1% YoY &"
+Max,FY2024,occupancy,6,Operational &  +3% QoQ. New Units reported average occupancy of 61% for the relevant period
+Max,FY2024,beds,6,"Bed share excluding Max S. Bagh, where 122 beds were added, dropped from 28.2% in Q4 FY23 to 27.1% in Q4 FY24"
+Max,FY2024,arpob,7,ARPOB1 on a like to like basis for Q4 FY24 stood at INR 78k versus INR 71k in Q4 FY23 and INR 77k in Q3 FY24
+Max,FY2024,arpob,7,"reflecting, +10% YoY & +2% QoQ. ARPOB including New Units stood at INR 77k"
+Max,FY2024,alos,7,"Operational &  ALOS stood at 4.2 days in Q4 FY24, 4.4 days in Q4 FY23 & 4.2 days in Q3 FY24"
+Max,FY2024,ip_volume,7,"Free treatment : ~35,224 OPD consults and ~1,190 IPD admissions were provided to patients from economically"
+Max,FY2024,beds,9,Max Super Specialty Hospital Lucknow is a well planned 550 bedded hospital (Operational ~250 beds) with high quality
+Max,FY2024,occupancy,9,"Revenue, EBITDA, Occupancy & ARPOB (FY24 memoranda basis) were: 207 Cr, 42 Cr, 57% & 47K respectively"
+Max,FY2024,arpob,9,"Revenue, EBITDA, Occupancy & ARPOB (FY24 memoranda basis) were: 207 Cr, 42 Cr, 57% & 47K respectively"
+Max,FY2024,beds,10,"Max Super Specialty Hospital Nagpur is a JCI accredited 200 bedded hospital (Operational 174 beds) . It is a well-built,"
+Max,FY2024,occupancy,10,"Revenue, EBITDA, Occupancy & ARPOB (FY24 memoranda basis) were: 169 Cr, 24 Cr ,60% & 46K respectively"
+Max,FY2024,arpob,10,"Revenue, EBITDA, Occupancy & ARPOB (FY24 memoranda basis) were: 169 Cr, 24 Cr ,60% & 46K respectively"
+Max,FY2024,beds,10,"Hematology, Cardiology & Neuro sciences. Expansion of existing bed capacity by ~140 beds."
+Max,FY2024,arpob,13,ARPOB1 (INR/OBD) (‘000)  Inpatient Volumes2
+Max,FY2024,ip_volume,13,ARPOB1 (INR/OBD) (‘000)  Inpatient Volumes2
+Max,FY2024,op_volume,13,ALOS3 (in days)  Outpatient consults (‘000)
+Max,FY2024,arpob,13,(1) ARPOB calculated as gross revenue/total OBD; Gross revenue excludes revenue from Max Lab operations & includes revenue from Max Hospital Nagpur & Max Hospital
+Max,FY2024,alos,13,Lucknow during relevant periods | (2) Inpatient Volumes are calculated basis number of patients discharged | (3) ALOS calculated for discharged IP patients
+Max,FY2024,ip_volume,13,Lucknow during relevant periods | (2) Inpatient Volumes are calculated basis number of patients discharged | (3) ALOS calculated for discharged IP patients
+Max,FY2024,beds,16,"2.  Indirect overheads includes INR 22 Cr for New Units incl. deal expenses. YoY increase is due to annual merit increase, additional manpower for new beds/OT’s, movement in Prov. for"
+Max,FY2024,arpob,25,"by +12% increase in ARPOB1 and +2% increase in OBDs. On a like to like basis2, gross revenue stood at 7,173 Cr"
+Max,FY2024,occupancy,25,"On Like to like basis, occupancy for FY24 stood at 75% versus 76% in FY23. However OBDs during the period were"
+Max,FY2024,occupancy,25,"up mainly due to Max Shalimar Bagh where the FY24 occupancy was 77% and OBD grew by +27%, post addition of"
+Max,FY2024,beds,25,92 beds in Mar’23 and 30 beds in June’23
+Max,FY2024,arpob,25,ARPOB2 for FY24 stood at INR 76k versus INR 67k during FY23 (+13% YoY)
+Max,FY2024,ip_volume,27,Inpatient Volumes2
+Max,FY2024,arpob,27,ARPOB1 (INR/OBD) (‘000)
+Max,FY2024,op_volume,27,ALOS3 (in days)  Outpatient consults (‘000)
+Max,FY2024,arpob,27,(1) ARPOB calculated as gross revenue/total OBD; Gross revenue excludes revenue from Max Lab operations & includes revenue from Max Hospital Nagpur & Max
+Max,FY2024,alos,27,Hospital Lucknow during relevant periods | (2) Inpatient Volumes are calculated basis number of patients discharged | (3) ALOS calculated for discharged IP patients
+Max,FY2024,ip_volume,27,Hospital Lucknow during relevant periods | (2) Inpatient Volumes are calculated basis number of patients discharged | (3) ALOS calculated for discharged IP patients
+Max,FY2024,beds,34,"Current capacity ~4,000 beds"
+Max,FY2024,beds,34,NCR  Facilities  Beds in metros  FY24
+Max,FY2024,op_volume,34,* Based on publicly available information for listed companies (FY23) | (1) Standalone speciality clinics with outpatient and day care services | (2) 2 facilities each at these locations|
+Max,FY2024,beds,34,(3) 320 beds in East Block and 201 in West Block | (4) Currently the Land at Sec- 53 is under litigation with HSVP | ^CAGR is calculated for FY21 to FY24 | #Like to Like basis
+Max,FY2024,beds,39,"3.1 Brownfield  • ~2,600 beds addition via brownfield expansion – ROCE accretive"
+Max,FY2024,beds,39,"potential to add 1,000 beds in Gurgaon & ~550 beds in Lucknow"
+Max,FY2024,arpob,43,Average Revenue per Occupied Bed; Gross revenue divided by the occupied bed days; excludes revenue from Covid-19
+Max,FY2024,beds,44,"Max Healthcare operates 19 healthcare facilities (4,000+ beds) with a significant  Contact:"
+Max,FY2025,beds,6,"Update on Recent  hospital's capacity from 387 beds to ~527 beds, within next 30 months"
+Max,FY2025,beds,7,"Operational bed capacity went up by 188 beds during the quarter mainly at Lucknow, Dwarka & BLK Max Hospitals. Overall"
+Max,FY2025,occupancy,7,"occupancy stood at 75%, compared to 74% in Q4 FY24 and 75% in Q3 FY25. OBDs grew by 30% YoY"
+Max,FY2025,arpob,7,ARPOB1 for the quarter stood at INR 77.1k compared to INR 76.8k in Q4 FY24 and INR 75.9k in Q3 FY25
+Max,FY2025,alos,7,"ALOS stood at 4.0 days in Q4 FY25, 4.2 days in Q4 FY24 & 4.0 days in Q3 FY25"
+Max,FY2025,ip_volume,7,"Free treatment: 36,439 OPD consults and 1,196 IPD admissions were provided to patients from economically weaker sections,"
+Max,FY2025,arpob,10,ARPOB1 (INR/OBD) (‘000)  Inpatient Volumes3
+Max,FY2025,ip_volume,10,ARPOB1 (INR/OBD) (‘000)  Inpatient Volumes3
+Max,FY2025,op_volume,10,ALOS4 (in days)  Outpatient consults (‘000)5
+Max,FY2025,arpob,10,(1) ARPOB calculated as gross revenue/total OBD; Gross revenue excludes revenue from Max Lab operations| (2) Q4 FY24 & Q3 FY25 ARPOB for Existing Units was 78.0k & 82.0k
+Max,FY2025,alos,10,respectively | (3) Inpatient Volumes are calculated basis number of patients discharged. Drop in Q4 is mainly due to Internal Medicine & Paediatrics| (4) ALOS calculated for
+Max,FY2025,ip_volume,10,respectively | (3) Inpatient Volumes are calculated basis number of patients discharged. Drop in Q4 is mainly due to Internal Medicine & Paediatrics| (4) ALOS calculated for
+Max,FY2025,beds,15,Gross Revenue1 (INR Cr)  Operational beds
+Max,FY2025,beds,20,"Executed lease agreement for a built-to-suit hospital in Zirakpur (Mohali), initially planned for 250 beds. The Board"
+Max,FY2025,beds,20,"later approved increasing capacity to 400 beds. The hospital, built to MHIL specifications, is expected to be"
+Max,FY2025,beds,20,"brownfield expansion of hospital's capacity from 387 beds to ~527 beds, within next 30 months"
+Max,FY2025,arpob,21,Financial  ARPOB and EBITDA per bed at such Units stood at INR 38.8k and INR 33.7 Lakhs respectively
+Max,FY2025,beds,21,"Operational bed capacity went up from 3,798 beds at end of March 2024 to 4,654 beds at end of March 2025."
+Max,FY2025,occupancy,21,Operational Bed Occupancy stood at 74% versus 75% in FY24
+Max,FY2025,arpob,21,ARPOB4 was INR 73.9k vs INR 75.8k in FY24. ALOS stood at 4.0 days
+Max,FY2025,alos,21,ARPOB4 was INR 73.9k vs INR 75.8k in FY24. ALOS stood at 4.0 days
+Max,FY2025,arpob,23,ARPOB1 (INR/OBD) (‘000)  Inpatient Volumes2
+Max,FY2025,ip_volume,23,ARPOB1 (INR/OBD) (‘000)  Inpatient Volumes2
+Max,FY2025,op_volume,23,ALOS3 (in days)  Outpatient consults (‘000)
+Max,FY2025,arpob,23,(1) ARPOB calculated as gross revenue/total OBD; Gross revenue excludes revenue from Max Lab operations | (2) Inpatient Volumes are calculated basis number of patients
+Max,FY2025,ip_volume,23,(1) ARPOB calculated as gross revenue/total OBD; Gross revenue excludes revenue from Max Lab operations | (2) Inpatient Volumes are calculated basis number of patients
+Max,FY2025,alos,23,discharged| (3) ALOS calculated for discharged IP patients | | *Growth % has been calculated on like to like basis
+Max,FY2025,beds,32,"5,100+ beds  Delhi NCR"
+Max,FY2025,beds,32,3  Facilities  Beds in metros  FY25
+Max,FY2025,beds,32,1. Based on publicly available information for listed companies (FY24) | 2. Standalone speciality clinics with outpatient and day care services | 3. Two facilities each at these locations| 4. 320 beds
+Max,FY2025,op_volume,32,1. Based on publicly available information for listed companies (FY24) | 2. Standalone speciality clinics with outpatient and day care services | 3. Two facilities each at these locations| 4. 320 beds
+Max,FY2025,beds,37,"INR ~1,447 Cr in FY25  ▪ ~2,500 beds addition via brownfield expansion – ROCE"
+Max,FY2025,beds,37,"3.4 Greenfield  with potential to add ~1,000 beds in Gurgaon & ~550 beds in"
+Max,FY2025,arpob,41,Average Revenue per Occupied Bed; Gross revenue divided by the occupied bed days; excludes revenue from Covid-19
+Max,FY2025,beds,42,"Max Healthcare operates 22 healthcare facilities (5,100+ beds) with a significant  Contact:"
+Medanta,FY2023,beds,6,JAI PRABHA  Plan for 550 beds
+Medanta,FY2023,beds,6,MEDANTA ABDUR  LUCKNOW  ~300 beds in
+Medanta,FY2023,beds,6,650 Beds
+Medanta,FY2023,beds,6,2014  MEMORIAL WEAVERS  950 Beds  330 currently
+Medanta,FY2023,beds,6,SUPER SPECIALTY  operational  57 ICU beds
+Medanta,FY2023,beds,6,MEDANTA  200 Beds  beds
+Medanta,FY2023,beds,6,THE MEDICITY  54 ICU Beds
+Medanta,FY2023,beds,6,175 Beds  2022
+Medanta,FY2023,beds,6,Gurgaon  53 ICU Beds  Global Health Ltd
+Medanta,FY2023,beds,6,"1,391 Beds"
+Medanta,FY2023,beds,6,271 ICU Beds
+Medanta,FY2023,beds,7,"Over 2,697* beds"
+Medanta,FY2023,beds,7,630+ ICU beds
+Medanta,FY2023,beds,19,"~2,700 beds across 5 cities"
+Medanta,FY2023,beds,19,"1,391 beds; 271 ICU beds  601 beds; 202 ICU beds (950 planned)  330 beds; 57 ICU beds (650 planned)"
+Medanta,FY2023,beds,19,175 beds; 53 ICU beds  200 beds; 54 ICU beds  550 total beds (under construction)
+Medanta,FY2023,beds,19,"All beds are installed beds as at March 31, 2023  19"
+Medanta,FY2023,beds,20,bed capacity of 950
+Medanta,FY2023,beds,20,bed capacity; plans  Ranchi; 2nd largest private
+Medanta,FY2023,beds,20,presence in Indore1  estimated bed capacity of  FY 19  FY 2023
+Medanta,FY2023,beds,25,"During the year, 293 new beds were added, growth of 12.2% y-o-y, comprising of 191 beds at Lucknow and 102 beds at Patna"
+Medanta,FY2023,occupancy,25,"Occupied bed days increased by 14.1%, representing an occupancy of 59% on increased bed capacity"
+Medanta,FY2023,beds,25,"Occupied bed days increased by 14.1%, representing an occupancy of 59% on increased bed capacity"
+Medanta,FY2023,arpob,25,"ARPOB grew by 8.3% to 59,098 in FY2023 driven by increased contribution from higher complexity specialties. In-patients count"
+Medanta,FY2023,op_volume,25,increased by 32.0%; Out-patients count increased by 15.4% in FY2023
+Medanta,FY2023,beds,27,30+ bed dedicated Mother & Child Unit  191 Beds added  102 Beds added
+Medanta,FY2023,beds,27,96 Critical care beds added  29 Critical care beds added
+Medanta,FY2023,beds,27,50+ beds premium Oncology Day Care
+Medanta,FY2023,beds,27,scanner  •  2 new ICU’s with 60 beds operationalized with  •  12 dialysis machines and 15 ventilators
+Medanta,FY2023,beds,36,"During the quarter, 126 new beds were added at Lucknow"
+Medanta,FY2023,occupancy,36,"Occupied bed days increased by 25.6% y-o-y, representing an occupancy of 58% on increased bed capacity"
+Medanta,FY2023,beds,36,"Occupied bed days increased by 25.6% y-o-y, representing an occupancy of 58% on increased bed capacity"
+Medanta,FY2023,arpob,36,"ARPOB grew by 7.5% to 60,880 in Q4 FY23 driven by increased contribution from higher complexity specialties. In-patients count"
+Medanta,FY2023,op_volume,36,increased by 32.4% y-o-y; Out-patients count increased by 25.6% y-o-y in Q4 FY23
+Medanta,FY2023,beds,37,126 Beds added in Lucknow
+Medanta,FY2023,beds,37,increasing total beds from 475 in Q3 FY23 to 601 Beds at the end of Q4 FY23
+Medanta,FY2023,beds,44,"• Operational bed addition of 975 beds (i.e. 36% of the capacity)  • Planned bed addition of ~800-1,300 beds in next two-three"
+Medanta,FY2023,beds,44,• 191 beds and 102 beds added in Lucknow and Patna  • ~770 beds i.e. ~60% of the planned bed addition will be at
+Medanta,FY2023,beds,45,"• Greenfield project, with bed capacity of 550 beds  • Total operational area of ~5 lakh sq. ft."
+Medanta,FY2023,beds,45,• Construction started in September 2022  • Plan to build 300 beds including 100+ critical care beds
+Medanta,FY2023,beds,45,• Hospital to commence operations with 300 beds  • Expected start in FY2027
+Medanta,FY2023,beds,51,"Total Beds  2,404  2,697  12.2%  2,404  2,571  2,697  12.2%"
+Medanta,FY2023,beds,51,"Census Beds  1,779  2,049  15.2%  1,873  2,111  2,138  14.1%"
+Medanta,FY2023,occupancy,51,Occupancy Rate %  60.5%  58.8%  (2.8)%  52.6%  59.1%  57.9%  10.0%
+Medanta,FY2023,arpob,51,"ARPOB (INR)*  54,547  59,098  8.3%  56,624  58,367  60,880  7.5%"
+Medanta,FY2023,alos,51,ALOS (days)  3.8  3.3  (13.2)%  3.5  3.3  3.3  (5.2)%
+Medanta,FY2023,ip_volume,51,"In-Patient Volumes  102,359  135,161  32.0%  25,549  35,214  33,834  32.4%"
+Medanta,FY2023,op_volume,51,"Out-Patient Volumes  1,971,260  2,274,651  15.4%  454,686  554,010  570,883  25.5%"
+Medanta,FY2023,beds,53,"hospitals have 2,697 installed beds as on March 31, 2023. It also has  For further information, please visit our website:"
+Medanta,FY2024,beds,7,  126 new beds added during the year comprising of 98    Launched comprehensive Oncology Care services at
+Medanta,FY2024,beds,7,beds at Lucknow and 28 beds at Patna  Lucknow and Patna  21.4%
+Medanta,FY2024,beds,7,  Announced ~400 beds super-specialty hospital in Delhi  29.0%
+Medanta,FY2024,beds,8,Capacity Addition: Addition of 126 beds in FY2024
+Medanta,FY2024,beds,8," Lucknow – Total 98 beds added in March 2024, 47 ward beds to be added in Q1 FY25"
+Medanta,FY2024,beds,8," Patna - Total 28 beds added in May 2023. In addition, 4 new operating theatres operationalized during the year. Two additional"
+Medanta,FY2024,beds,8,"ICU’s (56 beds), dialysis extension (23 beds) and Chemo daycare (17 beds) to be added in H1 FY2025"
+Medanta,FY2024,beds,9,"• Greenfield project, with bed capacity of 550 beds"
+Medanta,FY2024,beds,9,• Hospital expected to commence operations with 300 beds in Q4 FY25/Q1 FY26
+Medanta,FY2024,beds,10,2 new greenfield projects announced; 300 beds in Indore and 400 beds in the heart of Delhi
+Medanta,FY2024,beds,10,• Plan to build 300 beds including 100+ critical care beds  • Medanta will run the hospital and have operational
+Medanta,FY2024,beds,14,CAGR (FY20-24)  Balanced portfolio of assets comprising of matured and developing units. Plan to add 600 beds
+Medanta,FY2024,beds,14,"in existing hospitals. 3 new hospitals with combined bed capacity of ~1,200 in pipeline"
+Medanta,FY2024,beds,17,"During the year, 126 new beds were added, growth of 4.7% y-o-y, comprising of 98 beds at Lucknow and 28 beds at Patna hospital"
+Medanta,FY2024,occupancy,17,"Occupied bed days increased by 14.5%, representing an occupancy of 62% on increased bed capacity"
+Medanta,FY2024,beds,17,"Occupied bed days increased by 14.5%, representing an occupancy of 62% on increased bed capacity"
+Medanta,FY2024,arpob,17,"ARPOB grew by 4.8% to 61,890 in FY2024 led by change in specialty mix and tariff increase at Gurgaon"
+Medanta,FY2024,op_volume,17,In-patients count increased by 15.4%; Out-patients count increased by 18.0% in FY2024
+Medanta,FY2024,ip_volume,26,"Consolidated Total Income of INR 8,361 million, grew by 14.2% y-o-y, led by In-patient volume growth and improved realizations"
+Medanta,FY2024,beds,26,"During the quarter, 98 new beds were added at Lucknow"
+Medanta,FY2024,occupancy,26,"Occupied bed days increased by 9.5% y-o-y, representing an occupancy of 59% on increased bed capacity"
+Medanta,FY2024,beds,26,"Occupied bed days increased by 9.5% y-o-y, representing an occupancy of 59% on increased bed capacity"
+Medanta,FY2024,arpob,26,"ARPOB grew by 3.6% to 63,063 in Q4 FY24. In-patients count increased by 10.1% y-o-y; Out-patients count increased by 11.5% y-o-y in"
+Medanta,FY2024,op_volume,26,"ARPOB grew by 3.6% to 63,063 in Q4 FY24. In-patients count increased by 10.1% y-o-y; Out-patients count increased by 11.5% y-o-y in"
+Medanta,FY2024,beds,33,2021  Plan for 550 beds
+Medanta,FY2024,beds,33,PATNA  ~300 beds in
+Medanta,FY2024,beds,33,650 Beds
+Medanta,FY2024,beds,33,2014  MEMORIAL WEAVERS  950 Beds  358 currently
+Medanta,FY2024,beds,33,SUPER SPECIALTY  operational  84 ICU beds
+Medanta,FY2024,beds,33,MEDANTA  200 Beds  beds
+Medanta,FY2024,beds,33,THE MEDICITY  54 ICU Beds  2 New projects
+Medanta,FY2024,beds,33,"175 Beds  announced, 300"
+Medanta,FY2024,beds,33,Gurgaon  53 ICU Beds
+Medanta,FY2024,beds,33,FY24  beds in Indore
+Medanta,FY2024,beds,33,"1,391 Beds"
+Medanta,FY2024,beds,33,271 ICU Beds
+Medanta,FY2024,beds,33,IPO  and 400 beds in
+Medanta,FY2024,beds,41,"~2,800 beds across 5 cities"
+Medanta,FY2024,beds,41,"1,391 beds; 271 ICU beds  699 beds; 202 ICU beds (950 planned)  358 beds; 84 ICU beds (650 planned)"
+Medanta,FY2024,beds,41,175 beds; 53 ICU beds  200 beds; 54 ICU beds  550 total beds (under construction)
+Medanta,FY2024,beds,41,"All beds are installed beds as at March 31, 2024  40"
+Medanta,FY2024,beds,42,bed capacity of 950
+Medanta,FY2024,beds,42,bed capacity; plans  Ranchi; 2nd largest private
+Medanta,FY2024,beds,42,presence in Indore  estimated bed capacity of  FY 2019  FY 2024
+Medanta,FY2024,beds,49,"Total Beds  2,697  2,823  4.7%  2,697  2,725  2,823  4.7%"
+Medanta,FY2024,beds,49,"Census Beds  2,049  2,231  8.9%  2,138  2,223  2,256  5.5%"
+Medanta,FY2024,occupancy,49,Occupancy Rate %  58.8%  61.6%  4.8%  57.9%  64.2%  59.4%  2.7%
+Medanta,FY2024,arpob,49,"ARPOB (INR)*  59,098  61,890  4.7%  60,880  60,571  63,063  3.6%"
+Medanta,FY2024,alos,49,ALOS (days)  3.25  3.23  (0.7)%  3.29  3.30  3.27  (0.5)%
+Medanta,FY2024,ip_volume,49,"In-Patient Volumes  135,161  155,915  15.4%  33,834  39,743  37,238  10.1%"
+Medanta,FY2024,op_volume,49,"Out-Patient Volumes  2,274,651  2,683,293  18.0%  570,883  662,434  635,952  11.4%"
+Medanta,FY2024,beds,51,"hospitals have 2,823 installed beds as on March 31, 2024. It also has  For further information, please visit our website:"
+Medanta,FY2025,beds,6,"Delhi; ~1,150 bed addition  bed capacity of 1,440  Our Network"
+Medanta,FY2025,beds,6,planned with 750 beds in
+Medanta,FY2025,beds,6,Pitampura and 400 beds in
+Medanta,FY2025,beds,6,Noida; 550 beds super  Hospital Network  Bed Capacity  Infrastructure
+Medanta,FY2025,beds,6,"3,042 Total Beds  720+ ICU Beds"
+Medanta,FY2025,beds,6,planned bed capacity of 650
+Medanta,FY2025,beds,6,Mumbai; ~500 beds  hospital in Ranchi bed
+Medanta,FY2025,beds,7,"  Consolidated: Total 219 beds added during the year, 7.8% bed growth    119+ Doctors on-boarded in FY25 across Medanta"
+Medanta,FY2025,beds,7,  Gurugram: Inaugurated dedicated floor for mother and child with 49 beds
+Medanta,FY2025,beds,7,(including 25+ dedicated neonatal beds) in Q1 FY25    45+ senior clinicians; on-boarded during the year
+Medanta,FY2025,beds,7,  Lucknow: Total 98 beds added in March 2024 and 58 beds added in FY2025    Strengthening clinical capability through talent
+Medanta,FY2025,beds,7,  Patna: Total 112 beds including 55 census beds and 57 day care beds comprising
+Medanta,FY2025,beds,7,of 39 Dialysis and 17 Chemo beds added in FY2025
+Medanta,FY2025,beds,7,"  Noida with total capacity of 550 beds: Construction in full swing, 300 beds"
+Medanta,FY2025,arpob,13,1.  ARPOB is calculated on Hospital Revenues excluding Pharmacy and Other Income divided by Occupied bed days
+Medanta,FY2025,op_volume,13,2.  Outpatients volume reflects OPD encounters  12
+Medanta,FY2025,beds,14,"• During the year, 219 new beds were added, growth of 7.8% y-o-y, comprising of 49 beds at Gurugram, 58 at Lucknow and 112 beds at Patna hospital"
+Medanta,FY2025,occupancy,14,"• Occupied bed days increased by 10.0%, representing an occupancy of 62.1% on increased bed capacity"
+Medanta,FY2025,beds,14,"• Occupied bed days increased by 10.0%, representing an occupancy of 62.1% on increased bed capacity"
+Medanta,FY2025,arpob,14,"• ARPOB grew marginally by 1.3% y-o-y to INR 62,722 in FY2025"
+Medanta,FY2025,op_volume,14,• In-patients count increased by 11.7% and Out-patients count increased by 9.5% y-o-y
+Medanta,FY2025,arpob,14,*ARPOB is calculated on Hospital Revenues excluding Pharmacy and Other Income divided by Occupied bed days  13
+Medanta,FY2025,arpob,18,1.  ARPOB is calculated on Hospital Revenues excluding Pharmacy and Other Income divided by Occupied bed days
+Medanta,FY2025,arpob,22,1.  ARPOB is calculated on Hospital Revenues excluding Pharmacy and Other Income divided by Occupied bed days
+Medanta,FY2025,op_volume,22,2.  Outpatients volume reflects OPD encounters
+Medanta,FY2025,occupancy,23,"•  Occupied bed days increased by 12.3% y-o-y, representing an occupancy of 61.3% on increased bed capacity"
+Medanta,FY2025,beds,23,"•  Occupied bed days increased by 12.3% y-o-y, representing an occupancy of 61.3% on increased bed capacity"
+Medanta,FY2025,arpob,23,"•  ARPOB grew marginally by 0.9% y-o-y to 63,629 in Q4 FY25. In-patients count increased by 15.2% and Out-patients count increased by"
+Medanta,FY2025,op_volume,23,"•  ARPOB grew marginally by 0.9% y-o-y to 63,629 in Q4 FY25. In-patients count increased by 15.2% and Out-patients count increased by"
+Medanta,FY2025,beds,29,550 beds
+Medanta,FY2025,beds,29,operations with 300 beds in Q2 FY26
+Medanta,FY2025,beds,30,  The facility is expected to have a capacity of 500+ beds and will set new
+Medanta,FY2025,beds,31,"Delhi: Strengthening our presence in the region with a planned capacity of ~1,150 beds"
+Medanta,FY2025,beds,33,"Number of installed beds  ~2,000 bed addition"
+Medanta,FY2025,beds,33,"  Gurugram:, Inaugurated dedicated floor for mother and child with 49 beds (including 25+ dedicated neonatal beds) in Q1 FY25"
+Medanta,FY2025,beds,33,  Lucknow: Total 98 beds added in March 2024 and 58 beds added in FY2025
+Medanta,FY2025,beds,33,  Patna: Total 112 beds including 55 census beds and 57 day care beds comprising of 39 Dialysis and 17 Chemo beds added in FY2025
+Medanta,FY2025,beds,33,  Noida with total capacity of 550 beds: 300 beds planned expected to operationalise by Q2 FY26
+Medanta,FY2025,beds,37,Plan for 550 beds
+Medanta,FY2025,beds,37,110 Beds
+Medanta,FY2025,beds,37,PATNA  commence  ~300 beds in
+Medanta,FY2025,beds,37,RAZZAQUE ANSARI  650 Beds
+Medanta,FY2025,beds,37,2014  950 Beds  470 currently  by end of Q1 FY26
+Medanta,FY2025,beds,37,SUPER SPECIALTY  operational  140 ICU beds
+Medanta,FY2025,beds,37,MEDANTA  200 Beds  beds
+Medanta,FY2025,beds,37,THE MEDICITY  54 ICU Beds
+Medanta,FY2025,beds,37,175 Beds
+Medanta,FY2025,beds,37,Gurgaon  53 ICU Beds
+Medanta,FY2025,beds,37,"1,440 Beds"
+Medanta,FY2025,beds,37,316 ICU Beds  IPO
+Medanta,FY2025,beds,38,beds across 5 cities
+Medanta,FY2025,beds,38,"1,440 beds; 316 ICU beds  757 beds; 202 ICU beds (950 planned)  470 beds; 140 ICU beds (650 planned)"
+Medanta,FY2025,beds,38,175 beds; 53 ICU beds  200 beds; 54 ICU beds  550 total beds (under construction)
+Medanta,FY2025,beds,38,"All beds are installed beds as at March 31, 2025  37"
+Medanta,FY2025,beds,50,"Total Beds  2,823  3,042  7.8%  2,823  3,042  3,042  7.8%"
+Medanta,FY2025,beds,50,"Census Beds  2,231  2,440  9.4%  2,256  2,480  2,480  9.9%"
+Medanta,FY2025,occupancy,50,Occupancy Rate %  61.6%  62.0%  38 bps  59.4%  63.6%  61.2%  178 bps
+Medanta,FY2025,arpob,50,"ARPOB (INR)*  61,890  62,722  1.3%  63,063  61,305  63,629  0.9%"
+Medanta,FY2025,alos,50,ALOS (days)  3.23  3.17  (1.7)%  3.27  3.23  3.19  (2.6)%
+Medanta,FY2025,ip_volume,50,"In-Patient Volumes  1,55,915  1,74,219  11.7%  37,238  44,856  42,901  15.2%"
+Medanta,FY2025,op_volume,50,"Out-Patient Volumes  2,683,293  2,937,400  9.5%  635,952  720,305  718,008  12.9%"
+Medanta,FY2025,beds,52,"hospitals have 3,042 installed beds as on March 31, 2025. It also has  For further information, please visit our website:"
+Narayana,FY2021,beds,3,46 Healthcare Facilities  Operational beds
+Narayana,FY2021,beds,3,"20  Owned / Operated Hospitals(1)  5,442 Beds  Kakriyal, Jammu"
+Narayana,FY2021,beds,3,1  Managed Hospital(2)  112 Beds  3 hospitals
+Narayana,FY2021,beds,3,Operational beds: 653
+Narayana,FY2021,beds,3,5  Heart Centres(3)  318 Beds
+Narayana,FY2021,beds,3,19  Primary Healthcare Facilities(4)  10 Beds  Delhi NCR
+Narayana,FY2021,beds,3,1  Hospital in Cayman Islands  110 Beds
+Narayana,FY2021,beds,3,Operational beds: 960
+Narayana,FY2021,beds,3,"6,725  Capacity Beds"
+Narayana,FY2021,beds,3,"5,992(5)  Operational Beds  Ahmedabad  Raipur"
+Narayana,FY2021,beds,3,"30+  Specialities  Hospital operational beds: 1,735"
+Narayana,FY2021,beds,3,Karnataka Region  Bengaluru  Primary facilities operational beds: 10
+Narayana,FY2021,beds,3,"Hospital operational beds: 2,206  Mysore  Kolkata has 6 hospitals"
+Narayana,FY2021,beds,3,Heart centres operational beds: 256
+Narayana,FY2021,beds,3,"(5)  In FY21, exited operations at CNH Heart Centre (39 operational beds) wef 1st April 2020 and St Marthas (27 operational beds) in December 2020"
+Narayana,FY2021,beds,7,(1) Includes critical care and step-down care beds
+Narayana,FY2021,op_volume,8,Discharges(1)  Out-Patients(2)
+Narayana,FY2021,alos,8,(1) ALOS for the period FY20 was 5.6 days and 6.1 days for FY21 and for the period Q4 FY20 was 6.1 days and 5.9 days for Q4 FY21
+Narayana,FY2021,arpob,12,ARPOB (INR mn)  Discharges(2)  EBITDAR Margin(3)
+Narayana,FY2021,alos,12,(2) ALOS of matured set is 4.9 days and new units is 4.8 days
+Narayana,FY2021,arpob,13,ARPOB (INR mn)  Discharges(3)  EBITDAR Margin(4)
+Narayana,FY2021,alos,13,(3)  ALOS of matured set is 5.0 days and new units is 3.2 days
+Narayana,FY2022,beds,3,44 Healthcare Facilities  Operational beds
+Narayana,FY2022,beds,3,"19  Owned / Operated Hospitals(1)  5,433 Beds  Kakriyal, Jammu"
+Narayana,FY2022,beds,3,2  Managed Hospitals(2)  212 Beds  3 hospitals
+Narayana,FY2022,beds,3,Operational beds: 766
+Narayana,FY2022,beds,3,4  Heart Centres  256 Beds
+Narayana,FY2022,beds,3,18  Primary Healthcare Facilities(3)  0 Beds  Delhi NCR
+Narayana,FY2022,beds,3,1  Hospital in Cayman Islands  110 Beds
+Narayana,FY2022,beds,3,Operational beds: 954
+Narayana,FY2022,beds,3,"6,584  Capacity Beds"
+Narayana,FY2022,beds,3,"6,011(4)  Operational Beds  Ahmedabad  Raipur"
+Narayana,FY2022,beds,3,"Operational beds: 1,746"
+Narayana,FY2022,beds,3,"Hospital operational beds: 2,079  Mysore"
+Narayana,FY2022,beds,3,Heart centres’ operational beds: 256
+Narayana,FY2022,beds,3,"(4)  Exited operations at RNN hospital (34 operational beds), Chittagong heart centre (62 operational beds) and Dum Dum clinic (10 operational beds) in Feb, 2022"
+Narayana,FY2022,beds,3,beds as of March 31st 2022 but excluding Managed Hospitals and Cayman facility
+Narayana,FY2022,arpob,7,Average Revenue Per Patient (IP & OP)(1.2)  ALOS
+Narayana,FY2022,alos,7,Average Revenue Per Patient (IP & OP)(1.2)  ALOS
+Narayana,FY2022,arpob,7,"(2)  ARPOB for the period Q4 FY22 was INR 12.2 mn as against INR 11.0 mn in Q4 FY 21 and INR 11.8 mn and INR 10.4 mn in FY 22 & FY 21, respectively."
+Narayana,FY2022,beds,7,(4)  Includes critical care and step-down care beds
+Narayana,FY2022,arpob,8,"Average Revenue Per Patient (IP & OP)(1,2)  Operating Revenues"
+Narayana,FY2022,op_volume,8,Discharges(3)  Out-Patients(1)
+Narayana,FY2022,arpob,8,"(2) ARPOB for the period Q4 FY 22 was USD 1.9 mn as compared to USD 2.0 mn in Q4 FY 21 and USD 1.9 mn and INR 1.9 mn in FY 22 & FY21, respectively."
+Narayana,FY2022,alos,8,"(3) ALOS for the period Q4 FY22 was 8.2 days as compared to 5.9 days in Q4 FY21 and 7.1 days and 6.1 days in FY 22 & FY21, respectively."
+Narayana,FY2022,arpob,12,ARPOB (INR mn)  Discharges(3)  EBITDAR Margin(4)
+Narayana,FY2022,alos,12,(3)  ALOS of matured set is 4.8 days and new units is 5.0 days
+Narayana,FY2022,arpob,13,ARPOB (INR mn)  Discharges(3)  EBITDAR Margin(4)
+Narayana,FY2022,alos,13,(3)  ALOS of matured set is 5.2 days and new units is 5.1 days
+Narayana,FY2023,beds,4,45 Healthcare Facilities  Operational beds
+Narayana,FY2023,beds,4,"18  Owned / Operated Hospitals(1)  5,334 Beds  Kakriyal, Jammu"
+Narayana,FY2023,beds,4,1  Managed Hospitals(2)  178 Beds  4 hospitals
+Narayana,FY2023,beds,4,"Operational beds: 1,153"
+Narayana,FY2023,beds,4,4  Heart Centres  266 Beds
+Narayana,FY2023,beds,4,21  Primary Healthcare Facilities(3)  0 Beds  Delhi NCR
+Narayana,FY2023,beds,4,1  Hospital in Cayman Islands  110 Beds
+Narayana,FY2023,beds,4,Operational beds: 358
+Narayana,FY2023,beds,4,"6,186  Capacity Beds"
+Narayana,FY2023,beds,4,"5,888  Operational Beds"
+Narayana,FY2023,beds,4,"Operational beds: 1,928"
+Narayana,FY2023,beds,4,"Hospital operational beds: 2,073*"
+Narayana,FY2023,beds,4,•••  Full-time Employees and Associates  Heart centres’ operational beds: 266
+Narayana,FY2023,beds,4,beds as of March 31st 2023 but excluding Managed Hospitals and Cayman facility
+Narayana,FY2023,beds,5,"Q4 FY23 taking the total BMT bed capacity to 35, making it the largest facility in India. Department of Orthopaedics,"
+Narayana,FY2023,arpob,8,Average Revenue Per Patient (IP & OP)(1.2)  ALOS
+Narayana,FY2023,alos,8,Average Revenue Per Patient (IP & OP)(1.2)  ALOS
+Narayana,FY2023,arpob,8,"(2)  ARPOB for the period Q4 FY23 was INR 13.5 mn as against INR 12.2 mn in Q4 FY 22 and INR 12.7 mn and INR 11.8 mn in FY 23 & FY 22, respectively."
+Narayana,FY2023,beds,8,(4)  Includes critical care and step-down care beds
+Narayana,FY2023,arpob,9,ARPOB  11.6
+Narayana,FY2023,beds,9,(2) Exited operations at NSC (55 operational beds) during Q4 FY23
+Narayana,FY2023,arpob,10,ARPOB  10.7
+Narayana,FY2023,beds,10,(2) Exited operations at NSC (55 operational beds) during Q4 FY23
+Narayana,FY2023,arpob,13,"Average Revenue Per Patient (IP & OP)(1,2)  Operating Revenues"
+Narayana,FY2023,op_volume,13,Discharges(3)  Out-Patients(1)
+Narayana,FY2023,arpob,13,"(2) ARPOB for the period Q4 FY 23 was USD 2.2 mn as compared to USD 1.9 mn in Q4 FY 22 and USD 2.1 mn and INR 1.9 mn in FY 23 & FY 22, respectively."
+Narayana,FY2023,alos,13,"(3) ALOS for the period Q4 FY23 was 7.6 days as compared to 8.2 days in Q4 FY22 and 8.5 days and 7.1 days in FY 23 & FY22, respectively."
+Narayana,FY2024,beds,4,"Operational beds – 1,935 (Hospitals)"
+Narayana,FY2024,beds,4,"Operational beds - 1,885"
+Narayana,FY2024,beds,4,"Operational beds: 1,161"
+Narayana,FY2024,beds,4,Operational beds - 351
+Narayana,FY2024,beds,5,non-cash EPCG license impact )+ Capital Work in Progress (CWIP)) / Number of operational beds as of March 31st 2024 but excluding Managed Hospitals and Cayman facility  4
+Narayana,FY2024,arpob,9,"Average Revenue Per Patient (IP & OP) (1,2)  ALOS"
+Narayana,FY2024,alos,9,"Average Revenue Per Patient (IP & OP) (1,2)  ALOS"
+Narayana,FY2024,arpob,9,"(2) ARPOB for the period Q4 FY24 was INR 14.9 Mns as against INR 13.5 Mns in Q4 FY23 and INR 14.0 Mns and INR 12.7 Mns in FY24 & FY23, respectively."
+Narayana,FY2024,arpob,10,ARPOB  18.4  12.9  16.0
+Narayana,FY2024,arpob,11,ARPOB  17.4  11.3  15.6
+Narayana,FY2024,arpob,14,"Average Revenue Per Patient (IP & OP)(1,2)  Operating Revenues (3)"
+Narayana,FY2024,op_volume,14,"Discharges  Out-Patients(1)  38,851"
+Narayana,FY2024,arpob,14,"(2) ARPOB for the period Q4 FY24 was USD 2.1 Mns as compared to USD 2.2 Mns in Q4 FY23 and USD 2.2 Mns and USD 2.1 Mns in FY24 & FY23, respectively."
+Narayana,FY2024,beds,18,"• Nursing app launched in India in  • 95,000 discharge summaries  • 19.73% increase in Lab throughput  • Crossed 1000 beds milestone"
+Narayana,FY2025,beds,4,"Operational beds - 2,078 (Hospitals)"
+Narayana,FY2025,beds,4,"Operational beds - 2,025"
+Narayana,FY2025,beds,4,Operational beds: 828
+Narayana,FY2025,beds,4,Operational beds - 351
+Narayana,FY2025,arpob,11,"Average Revenue Per Patient (IP & OP) (1,2)  ALOS"
+Narayana,FY2025,alos,11,"Average Revenue Per Patient (IP & OP) (1,2)  ALOS"
+Narayana,FY2025,arpob,11,(2)  ARPOB for the period Q4 FY25 was INR 16.9 Mns as against INR 15.3 Mns in Q4 FY24.
+Narayana,FY2025,arpob,12,"Average Revenue Per Patient (IP & OP) (1,2)  ALOS"
+Narayana,FY2025,alos,12,"Average Revenue Per Patient (IP & OP) (1,2)  ALOS"
+Narayana,FY2025,arpob,12,(2)  ARPOB for the period FY25 was INR 15.9 Mns as against INR 14.4 Mns in FY24.
+Narayana,FY2025,beds,13,Capacity Beds  1501  797  1453  725  389  880
+Narayana,FY2025,beds,14,Capacity Beds  1501  797  1453  725  389  880
+Narayana,FY2025,op_volume,19,"Discharges  Out-Patients  40,504"
+Narayana,FY2025,beds,21,Current Bed Capacity  Bed Capacity Addition  Bed Capacity Target  Capex Head  FY25 (P)  FY25 (A)  FY26 (P)
+Narayana,FY2025,beds,22,Adoption of the nursing app has  A new digital incident and document  AI-led automation of supply chain  Added 350 new beds across 3

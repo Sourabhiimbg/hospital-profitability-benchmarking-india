@@ -1,0 +1,34 @@
+company,fy,statement,metric,value_current,value_prior_year,unit,pdf_page,source_line
+Medanta,FY2024,PL,revenue,3275.11,2709.88,Rs crore,141,Revenue from operations                                                          25       
+Medanta,FY2024,PL,other_income,74.66,49.29,Rs crore,141,Other income                                                                     26       
+Medanta,FY2024,PL,total_income,3349.78,2759.16,Rs crore,141,Total income                                                                              
+Medanta,FY2024,PL,employee_cost,734.86,635.65,Rs crore,141,Employee benefits expense                                                        28       
+Medanta,FY2024,PL,finance_cost,73.91,77.92,Rs crore,141,Finance costs                                                                    29       
+Medanta,FY2024,PL,dep_amort,172.73,149.92,Rs crore,141,Depreciation and amortisation expense                                            30       
+Medanta,FY2024,PL,total_expenses,2722.68,2309.87,Rs crore,141,Total expenses                                                                            
+Medanta,FY2024,PL,share_of_associates,,,million,141,NOT FOUND - enter manually
+Medanta,FY2024,PL,exceptional_items,,,million,141,NOT FOUND - enter manually
+Medanta,FY2024,PL,pbt,627.1,449.29,Rs crore,141,Profit before tax                                                                         
+Medanta,FY2024,PL,total_tax,,,million,141,NOT FOUND - enter manually
+Medanta,FY2024,PL,pat,478.06,326.08,Rs crore,141,Profit after tax                                                                          
+Medanta,FY2024,PL,pat_owners,,,million,141,NOT FOUND - enter manually
+Medanta,FY2024,BS,ppe,1812.93,1707.84,Rs crore,141,"Property, plant and equipment                                                       6A    "
+Medanta,FY2024,BS,cwip,386.28,326.98,Rs crore,141,Capital work-in-progress                                                            6A    
+Medanta,FY2024,BS,total_current_assets,1508.73,1579.49,Rs crore,141,Total current assets                                                                      
+Medanta,FY2024,BS,total_assets,4304.07,4115.97,Rs crore,141,Total assets                                                                              
+Medanta,FY2024,BS,cash,424.61,767.24,Rs crore,141,Cash and cash equivalents                                                       15       4
+Medanta,FY2024,BS,other_bank_balances,750.68,510.86,Rs crore,141,Bank balances other than cash and cash equivalents                              16       7
+Medanta,FY2024,BS,current_investments,,,million,141,NOT FOUND - enter manually
+Medanta,FY2024,BS,total_equity,2905.59,2428.21,Rs crore,141,Total equity                                                                              
+Medanta,FY2024,BS,nci,0.0,0.0,Rs crore,141,(ii) Non-controlling interests                                                            
+Medanta,FY2024,BS,borrowings_noncurrent,283.47,737.12,Rs crore,141,Borrowings                                                                     19A       2
+Medanta,FY2024,BS,borrowings_current,135.87,105.1,Rs crore,141,Borrowings                                                                     19B       1
+Medanta,FY2024,BS,lease_liab_noncurrent,346.52,245.48,Rs crore,141,Lease liabilities                                                              20A       3
+Medanta,FY2024,BS,lease_liab_current,36.02,34.26,Rs crore,141,Lease liabilities                                                              20B        
+Medanta,FY2024,BS,total_current_liabilities,617.73,572.56,Rs crore,141,Total current liabilities                                                                 
+Medanta,FY2024,BS,total_liabilities,,,million,141,NOT FOUND - enter manually
+Medanta,FY2024,BS,total_equity_and_liabilities,4304.07,4115.97,Rs crore,141,Total equity and liabilities                                                              
+Medanta,FY2024,CF,cfo,612.08,644.52,Rs crore,142,"Net cash flows from operating activities (A)                                            6,"
+Medanta,FY2024,CF,cfi,-440.8,-342.35,Rs crore,142,"Net cash used in investing activities (B)                                             (4,4"
+Medanta,FY2024,CF,cff,-513.92,345.64,Rs crore,142,Net cash (used in)/flows from financing activities (C)                                    
+Medanta,FY2024,CF,capex_ppe,-278.58,-235.99,Rs crore,142,"LOOSE: Purchase of property, plant and equipments, capital work-in-progress,              "

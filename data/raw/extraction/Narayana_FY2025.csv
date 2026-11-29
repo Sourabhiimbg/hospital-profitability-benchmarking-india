@@ -1,0 +1,34 @@
+company,fy,statement,metric,value_current,value_prior_year,unit,pdf_page,source_line
+Narayana,FY2025,PL,revenue,5482.98,4890.21,Rs crore,239,Revenue from operations                                                                   
+Narayana,FY2025,PL,other_income,92.04,74.77,Rs crore,239,Other income                                                                              
+Narayana,FY2025,PL,total_income,5575.01,4964.97,Rs crore,239,Total income (A)                                                                          
+Narayana,FY2025,PL,employee_cost,1092.72,982.3,Rs crore,239,Employee benefits expense                                                                 
+Narayana,FY2025,PL,finance_cost,146.41,96.88,Rs crore,239,Finance costs (C)                                                                         
+Narayana,FY2025,PL,dep_amort,278.11,241.48,Rs crore,239,Depreciation and amortisation expense (D)                                                 
+Narayana,FY2025,PL,total_expenses,,,million,239,NOT FOUND - enter manually
+Narayana,FY2025,PL,share_of_associates,0.0,0.0,Rs crore,239,Share of loss of equity accounted investees (I)                                           
+Narayana,FY2025,PL,exceptional_items,-8.36,0.0,Rs crore,239,Exceptional Item                                                                          
+Narayana,FY2025,PL,pbt,935.54,883.99,Rs crore,239,Profit before tax (J) = (H+I)                                                             
+Narayana,FY2025,PL,total_tax,145.72,98.0,Rs crore,239,Total tax expense (K)                                                                     
+Narayana,FY2025,PL,pat,790.63,789.62,Rs crore,239,Net profit for the year                                                                   
+Narayana,FY2025,PL,pat_owners,790.16,789.26,Rs crore,239,Owners of the Company                                                                     
+Narayana,FY2025,BS,ppe,3814.14,2198.36,Rs crore,238,"Property, plant and equipment                                                             "
+Narayana,FY2025,BS,cwip,69.74,514.14,Rs crore,238,Capital work-in-progress                                                                  
+Narayana,FY2025,BS,total_current_assets,2549.84,1946.06,Rs crore,238,Total current assets                                                                      
+Narayana,FY2025,BS,total_assets,7265.03,5624.58,Rs crore,238,TOTAL ASSETS                                                                              
+Narayana,FY2025,BS,cash,457.19,263.83,Rs crore,238,(iii) Cash and cash equivalents                                                           
+Narayana,FY2025,BS,other_bank_balances,189.56,152.63,Rs crore,238,(iv) Bank balances other than (iii) above                                                 
+Narayana,FY2025,BS,current_investments,980.04,839.69,Rs crore,238,(i)   Investments                                                                         
+Narayana,FY2025,BS,total_equity,3628.24,2885.09,Rs crore,238,Total equity                                                                              
+Narayana,FY2025,BS,nci,1.88,1.41,Rs crore,238,Non-controlling interests                                                                 
+Narayana,FY2025,BS,borrowings_noncurrent,1966.48,1195.06,Rs crore,238,(i)    Borrowings                                                                         
+Narayana,FY2025,BS,borrowings_current,246.87,248.66,Rs crore,238,(i)    Borrowings                                                                         
+Narayana,FY2025,BS,lease_liab_noncurrent,174.16,149.59,Rs crore,238,(ii)   Lease liabilities                                                                  
+Narayana,FY2025,BS,lease_liab_current,40.86,33.39,Rs crore,238,(ii)   Lease liabilities                                                                  
+Narayana,FY2025,BS,total_current_liabilities,1193.14,1110.38,Rs crore,238,Total current liabilities                                                                 
+Narayana,FY2025,BS,total_liabilities,,,million,238,NOT FOUND - enter manually
+Narayana,FY2025,BS,total_equity_and_liabilities,7265.03,5624.58,Rs crore,238,TOTAL EQUITY AND LIABILITIES                                                              
+Narayana,FY2025,CF,cfo,985.78,1066.6,Rs crore,242,Net cash generated from operating activities (A)                                          
+Narayana,FY2025,CF,cfi,-1325.32,-1457.94,Rs crore,242,Net cash used in investing activities (B)                                                 
+Narayana,FY2025,CF,cff,544.31,488.45,Rs crore,242,Net cash from / (used in) financing activities (C)                                        
+Narayana,FY2025,CF,capex_ppe,-1081.96,-970.61,Rs crore,242,"LOOSE: Acquisition of Property, plant and equipment (including capital work-in-progress,  "

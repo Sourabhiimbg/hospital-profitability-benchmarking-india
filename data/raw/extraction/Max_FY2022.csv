@@ -1,0 +1,30 @@
+company,fy,statement,metric,value_current,value_prior_year,unit,pdf_page,source_line
+Max,FY2022,PL,revenue,3931.46,2507.97,Rs crore,262,I       Revenue from operations                                                           
+Max,FY2022,PL,other_income,127.36,111.44,Rs crore,262,II      Other income                                                                      
+Max,FY2022,PL,total_income,4058.82,2619.41,Rs crore,262,III     Total income (I+II)                                                               
+Max,FY2022,PL,employee_cost,759.92,588.78,Rs crore,262,(c) Employee benefits expenses                                                            
+Max,FY2022,PL,finance_cost,100.87,179.46,Rs crore,262,(e) Finance costs                                                                         
+Max,FY2022,PL,dep_amort,221.12,174.09,Rs crore,262,(f) Depreciation and amortization expense                                                 
+Max,FY2022,PL,total_expenses,3310.89,2454.36,Rs crore,262,Total expenses (IV)                                                                       
+Max,FY2022,PL,share_of_associates,0.0,-23.05,Rs crore,262,X       Share of profit/(loss) in associate (refer note 35.15)                            
+Max,FY2022,PL,exceptional_items,-9.03,-233.7,Rs crore,262,VI      Exceptional items                                                                 
+Max,FY2022,PL,pbt,,,lakh,262,NOT FOUND - enter manually
+Max,FY2022,PL,total_tax,133.85,45.85,Rs crore,262,Total tax expenses                                                                        
+Max,FY2022,PL,pat,605.05,-137.55,Rs crore,262,XI      Profit/(Loss) for the year (IX+X)                                                 
+Max,FY2022,PL,pat_owners,,,lakh,262,NOT FOUND - enter manually
+Max,FY2022,BS,ppe,1732.57,1522.71,Rs crore,261,"Property, plant and equipment                                                             "
+Max,FY2022,BS,cwip,104.73,26.72,Rs crore,261,Capital work-in-progress                                                                  
+Max,FY2022,BS,total_current_assets,1000.29,1124.47,Rs crore,261,Total current assets                                                                      
+Max,FY2022,BS,total_assets,9189.13,8544.44,Rs crore,261,TOTAL ASSETS                                                                              
+Max,FY2022,BS,cash,309.14,626.59,Rs crore,261,(ii) Cash and cash equivalents                                                            
+Max,FY2022,BS,other_bank_balances,190.17,26.33,Rs crore,261,(iii) Bank balances other than (ii) above                                                 
+Max,FY2022,BS,current_investments,,,lakh,261,NOT FOUND - enter manually
+Max,FY2022,BS,total_equity,6282.47,5638.68,Rs crore,261,Total Equity                                                                              
+Max,FY2022,BS,nci,,,lakh,261,NOT FOUND - enter manually
+Max,FY2022,BS,borrowings_noncurrent,629.41,842.82,Rs crore,261,(i) Borrowings                                                                            
+Max,FY2022,BS,borrowings_current,97.24,77.53,Rs crore,261,(i) Borrowings                                                                            
+Max,FY2022,BS,lease_liab_noncurrent,170.17,169.99,Rs crore,261,(ii) Lease liabilities                                                                    
+Max,FY2022,BS,lease_liab_current,16.56,11.07,Rs crore,261,(ii) Lease liabilities                                                                    
+Max,FY2022,BS,total_current_liabilities,757.27,776.93,Rs crore,261,Total current liabilities                                                                 
+Max,FY2022,BS,total_liabilities,2906.66,2905.76,Rs crore,261,Total Liabilities                                                                         
+Max,FY2022,BS,total_equity_and_liabilities,9189.13,8544.44,Rs crore,261,TOTAL EQUITY AND LIABILITIES                                                              

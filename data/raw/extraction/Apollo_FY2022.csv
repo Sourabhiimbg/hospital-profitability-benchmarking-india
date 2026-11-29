@@ -1,0 +1,34 @@
+company,fy,statement,metric,value_current,value_prior_year,unit,pdf_page,source_line
+Apollo,FY2022,PL,revenue,14662.6,10560.0,Rs crore,323,Revenue from Operations                                                                   
+Apollo,FY2022,PL,other_income,78.2,45.0,Rs crore,323,Other Income                                                                              
+Apollo,FY2022,PL,total_income,14740.8,10605.0,Rs crore,323,Total Income                                                                              
+Apollo,FY2022,PL,employee_cost,1786.5,1601.0,Rs crore,323,Employee benefits expense                                                                 
+Apollo,FY2022,PL,finance_cost,378.6,449.2,Rs crore,323,Finance costs                                                                             
+Apollo,FY2022,PL,dep_amort,600.7,573.1,Rs crore,323,Depreciation and amortisation expense                                                     
+Apollo,FY2022,PL,total_expenses,13456.8,10444.9,Rs crore,323,Total expenses                                                                            
+Apollo,FY2022,PL,share_of_associates,7.3,0.8,Rs crore,323,Share of net profit of associates and joint ventures accounted for using the              
+Apollo,FY2022,PL,exceptional_items,294.1,60.6,Rs crore,323,Exceptional Items (Refer note 63)                                                         
+Apollo,FY2022,PL,pbt,,,million,323,NOT FOUND - enter manually
+Apollo,FY2022,PL,total_tax,477.0,84.7,Rs crore,323,Total tax expenses                                                                        
+Apollo,FY2022,PL,pat,1101.1,136.0,Rs crore,323,Profit after tax                                                                          
+Apollo,FY2022,PL,pat_owners,1055.6,150.4,Rs crore,323,Owners of the Company                                                                     
+Apollo,FY2022,BS,ppe,6161.9,5350.5,Rs crore,322,"(a) Property, Plant and Equipment                                                         "
+Apollo,FY2022,BS,cwip,44.0,211.6,Rs crore,322,(c) Capital work-in-progress                                                              
+Apollo,FY2022,BS,total_current_assets,4121.6,3641.3,Rs crore,322,Total Current Assets                                                                      
+Apollo,FY2022,BS,total_assets,13192.4,11416.7,Rs crore,322,TOTAL ASSETS                                                                              
+Apollo,FY2022,BS,cash,583.0,425.2,Rs crore,322,(iii) Cash and cash equivalents                                                           
+Apollo,FY2022,BS,other_bank_balances,452.9,299.2,Rs crore,322,(iv) Bank balances other than (iii) above                                                 
+Apollo,FY2022,BS,current_investments,,,million,322,NOT FOUND - enter manually
+Apollo,FY2022,BS,total_equity,5877.7,4802.4,Rs crore,322,Total Equity                                                                              
+Apollo,FY2022,BS,nci,254.4,199.9,Rs crore,322,Non-Controlling Interest                                                                  
+Apollo,FY2022,BS,borrowings_noncurrent,2427.2,2473.4,Rs crore,322,(i) Borrowings                                                                            
+Apollo,FY2022,BS,borrowings_current,208.5,385.9,Rs crore,322,(i) Borrowings                                                                            
+Apollo,FY2022,BS,lease_liab_noncurrent,1333.3,1230.1,Rs crore,322,(ii) Lease liabilities                                                                    
+Apollo,FY2022,BS,lease_liab_current,99.1,70.4,Rs crore,322,(ii) Lease liabilities                                                                    
+Apollo,FY2022,BS,total_current_liabilities,2383.3,2037.8,Rs crore,322,Total Current Liabilities                                                                 
+Apollo,FY2022,BS,total_liabilities,7314.7,6614.3,Rs crore,322,TOTAL LIABILITIES                                                                         
+Apollo,FY2022,BS,total_equity_and_liabilities,13192.4,11416.7,Rs crore,322,TOTAL EQUITY AND LIABILITIES                                                              
+Apollo,FY2022,CF,cfo,1628.0,1264.7,Rs crore,325,Net cash generated from operating activities (A)                                          
+Apollo,FY2022,CF,cfi,-778.2,-863.4,Rs crore,325,Net cash used in Investing Activities (B)                                                 
+Apollo,FY2022,CF,cff,-792.6,-340.1,Rs crore,325,Net cash used in Financing Activities (C)                                                 
+Apollo,FY2022,CF,capex_ppe,,,million,325,NOT FOUND - enter manually

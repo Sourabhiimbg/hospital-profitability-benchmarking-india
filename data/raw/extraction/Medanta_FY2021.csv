@@ -1,0 +1,34 @@
+company,fy,statement,metric,value_current,value_prior_year,unit,pdf_page,source_line
+Medanta,FY2021,PL,revenue,1446.74,1500.42,Rs crore,312,Revenue from operations                                                                   
+Medanta,FY2021,PL,other_income,31.41,43.84,Rs crore,312,Other income                                                                              
+Medanta,FY2021,PL,total_income,,,million,312,NOT FOUND - enter manually
+Medanta,FY2021,PL,employee_cost,466.34,538.78,Rs crore,312,Employee benefits expense                                                                 
+Medanta,FY2021,PL,finance_cost,67.17,51.55,Rs crore,312,Finance costs                                                                             
+Medanta,FY2021,PL,dep_amort,123.21,115.04,Rs crore,312,Depreciation and amortisation expense                                                     
+Medanta,FY2021,PL,total_expenses,,,million,312,NOT FOUND - enter manually
+Medanta,FY2021,PL,share_of_associates,0.0,-0.02,Rs crore,312,Share of loss in joint venture                                                            
+Medanta,FY2021,PL,exceptional_items,,,million,312,NOT FOUND - enter manually
+Medanta,FY2021,PL,pbt,32.46,63.87,Rs crore,312,Profit before tax                                                                         
+Medanta,FY2021,PL,total_tax,,,million,312,NOT FOUND - enter manually
+Medanta,FY2021,PL,pat,28.81,36.33,Rs crore,312,Profit after tax                                                                          
+Medanta,FY2021,PL,pat_owners,,,million,312,NOT FOUND - enter manually
+Medanta,FY2021,BS,ppe,1259.5,1320.54,Rs crore,311,"Property, plant and equipment                         6 A                    14,379.82    "
+Medanta,FY2021,BS,cwip,463.82,381.73,Rs crore,311,"Capital work-in-progress                              6 A                      4,590.67   "
+Medanta,FY2021,BS,total_current_assets,502.13,478.6,Rs crore,311,Total current assets                                                                     8
+Medanta,FY2021,BS,total_assets,2694.11,2666.29,Rs crore,311,Total assets                                                                            32
+Medanta,FY2021,BS,cash,69.47,147.57,Rs crore,311,"Cash and cash equivalents                                 15                          1,20"
+Medanta,FY2021,BS,other_bank_balances,,,million,311,NOT FOUND - enter manually
+Medanta,FY2021,BS,current_investments,,,million,311,NOT FOUND - enter manually
+Medanta,FY2021,BS,total_equity,1382.34,1349.54,Rs crore,311,Total equity                                                                            16
+Medanta,FY2021,BS,nci,,,million,311,NOT FOUND - enter manually
+Medanta,FY2021,BS,borrowings_noncurrent,577.7,605.52,Rs crore,311,"Borrowings                                                19 A                       7,124"
+Medanta,FY2021,BS,borrowings_current,66.9,16.42,Rs crore,311,Borrowings                                                19 B                          82
+Medanta,FY2021,BS,lease_liab_noncurrent,250.72,270.29,Rs crore,311,"Lease liabilities                                         20 A                       2,313"
+Medanta,FY2021,BS,lease_liab_current,36.06,36.68,Rs crore,311,Lease liabilities                                         20 B                          35
+Medanta,FY2021,BS,total_current_liabilities,404.66,357.66,Rs crore,311,Total current liabilities                                                                4
+Medanta,FY2021,BS,total_liabilities,,,million,311,NOT FOUND - enter manually
+Medanta,FY2021,BS,total_equity_and_liabilities,2694.11,2666.29,Rs crore,311,Total equity and liabilities                                                            32
+Medanta,FY2021,CF,cfo,241.77,175.07,Rs crore,313,Net cash flows from operating activities (A)                                              
+Medanta,FY2021,CF,cfi,-239.15,-87.07,Rs crore,313,Net cash used in investing activities (B)                                                 
+Medanta,FY2021,CF,cff,-80.72,-0.88,Rs crore,313,Net cash (used in)/flows from financing activities (C)                                    
+Medanta,FY2021,CF,capex_ppe,-188.27,,Rs crore,313,"Purchase of property, plant and equipment, capital work-in-progress and intangible assets "

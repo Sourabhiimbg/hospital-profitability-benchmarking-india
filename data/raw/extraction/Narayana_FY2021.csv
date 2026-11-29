@@ -1,0 +1,34 @@
+company,fy,statement,metric,value_current,value_prior_year,unit,pdf_page,source_line
+Narayana,FY2021,PL,revenue,2582.35,3127.81,Rs crore,204,Revenue from operations                                                                   
+Narayana,FY2021,PL,other_income,28.18,23.76,Rs crore,204,Other income                                                                              
+Narayana,FY2021,PL,total_income,2610.52,3151.57,Rs crore,204,Total income (A)                                                                          
+Narayana,FY2021,PL,employee_cost,627.19,673.7,Rs crore,204,Employee benefit expenses                                                                 
+Narayana,FY2021,PL,finance_cost,75.98,85.27,Rs crore,204,Finance costs (C)                                                                         
+Narayana,FY2021,PL,dep_amort,183.53,185.8,Rs crore,204,Depreciation and amortisation expense (D)                                                 
+Narayana,FY2021,PL,total_expenses,,,million,204,NOT FOUND - enter manually
+Narayana,FY2021,PL,share_of_associates,-6.84,-3.43,Rs crore,204,Share of loss of equity accounted investees (I)                                           
+Narayana,FY2021,PL,exceptional_items,0.0,-10.87,Rs crore,204,Exceptional item (G)                                                                      
+Narayana,FY2021,PL,pbt,,,million,204,NOT FOUND - enter manually
+Narayana,FY2021,PL,total_tax,-41.77,42.25,Rs crore,204,Total tax expense (K)                                                                     
+Narayana,FY2021,PL,pat,,,million,204,NOT FOUND - enter manually
+Narayana,FY2021,PL,pat_owners,,,million,204,NOT FOUND - enter manually
+Narayana,FY2021,BS,ppe,1643.8,1724.5,Rs crore,203,"Property, plant and equipment                                                             "
+Narayana,FY2021,BS,cwip,18.26,11.78,Rs crore,203,Capital work-in-progress                                                                  
+Narayana,FY2021,BS,total_current_assets,665.13,586.42,Rs crore,203,Total current assets                                                                      
+Narayana,FY2021,BS,total_assets,2770.02,2891.06,Rs crore,203,TOTAL ASSETS                                                                              
+Narayana,FY2021,BS,cash,110.73,102.69,Rs crore,203,(iii) Cash and cash equivalents                                                           
+Narayana,FY2021,BS,other_bank_balances,21.32,12.09,Rs crore,203,(iv) Bank balances other than (iii) above                                                 
+Narayana,FY2021,BS,current_investments,110.01,69.32,Rs crore,203,(i)   Investments                                                                         
+Narayana,FY2021,BS,total_equity,1120.82,1136.5,Rs crore,203,Total equity                                                                              
+Narayana,FY2021,BS,nci,0.54,0.53,Rs crore,203,Non-controlling interests                                                                 
+Narayana,FY2021,BS,borrowings_noncurrent,504.11,618.53,Rs crore,203,(i)   Borrowings                                                                          
+Narayana,FY2021,BS,borrowings_current,21.23,10.85,Rs crore,203,(i)   Borrowings                                                                          
+Narayana,FY2021,BS,lease_liab_noncurrent,169.36,201.03,Rs crore,203,(ii) Lease liabilities                                                                    
+Narayana,FY2021,BS,lease_liab_current,38.49,33.33,Rs crore,203,(ii) Lease liabilities                                                                    
+Narayana,FY2021,BS,total_current_liabilities,703.24,601.92,Rs crore,203,Total current liabilities                                                                 
+Narayana,FY2021,BS,total_liabilities,,,million,203,NOT FOUND - enter manually
+Narayana,FY2021,BS,total_equity_and_liabilities,2770.02,2891.06,Rs crore,203,TOTAL EQUITY AND LIABILITIES                                                              
+Narayana,FY2021,CF,cfo,309.05,443.35,Rs crore,207,Net cash generated from operating activities (A)                                          
+Narayana,FY2021,CF,cfi,-112.99,-188.54,Rs crore,207,Net cash used in investing activities (B)                                                 
+Narayana,FY2021,CF,cff,-198.43,-246.94,Rs crore,207,Net cash used in financing activities (C)                                                 
+Narayana,FY2021,CF,capex_ppe,-70.1,-115.89,Rs crore,207,"LOOSE: Acquisition of Property, plant and equipment (including capital work-in-progress, I"

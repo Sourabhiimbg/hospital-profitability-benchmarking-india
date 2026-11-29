@@ -1,0 +1,34 @@
+company,fy,statement,metric,value_current,value_prior_year,unit,pdf_page,source_line
+Narayana,FY2024,PL,revenue,5018.25,4524.77,Rs crore,223,Revenue from operations                                                                   
+Narayana,FY2024,PL,other_income,75.19,65.45,Rs crore,223,Other income                                                                              
+Narayana,FY2024,PL,total_income,5093.44,4590.21,Rs crore,223,Total income (A)                                                                          
+Narayana,FY2024,PL,employee_cost,1004.3,879.2,Rs crore,223,Employee benefits expense                                                                 
+Narayana,FY2024,PL,finance_cost,96.88,69.46,Rs crore,223,Finance costs (C)                                                                         
+Narayana,FY2024,PL,dep_amort,242.14,210.04,Rs crore,223,Depreciation and amortisation expense (D)                                                 
+Narayana,FY2024,PL,total_expenses,,,million,223,NOT FOUND - enter manually
+Narayana,FY2024,PL,share_of_associates,0.0,-0.19,Rs crore,223,Share of loss of equity accounted investees (I)                                           
+Narayana,FY2024,PL,exceptional_items,0.0,0.0,Rs crore,223,Exceptional item (G)                                                                      
+Narayana,FY2024,PL,pbt,888.53,751.58,Rs crore,223,Profit before tax (J) = (H+I)                                                             
+Narayana,FY2024,PL,total_tax,98.9,145.01,Rs crore,223,Total tax expense (K)                                                                     
+Narayana,FY2024,PL,pat,789.62,606.57,Rs crore,223,Net Profit for the year (L) = (J-K)                                                       
+Narayana,FY2024,PL,pat_owners,789.26,606.25,Rs crore,223,Owners of the Company                                                                     
+Narayana,FY2024,BS,ppe,2198.36,1922.75,Rs crore,222,"Property, plant and equipment                                                             "
+Narayana,FY2024,BS,cwip,514.14,259.2,Rs crore,222,Capital work-in-progress                                                                  
+Narayana,FY2024,BS,total_current_assets,1946.06,1293.93,Rs crore,222,Total current assets                                                                      
+Narayana,FY2024,BS,total_assets,5624.58,4162.09,Rs crore,222,TOTAL ASSETS                                                                              
+Narayana,FY2024,BS,cash,263.83,154.76,Rs crore,222,(iii) Cash and cash equivalents                                                           
+Narayana,FY2024,BS,other_bank_balances,152.63,225.13,Rs crore,222,(iv) Bank balances other than (iii) above                                                 
+Narayana,FY2024,BS,current_investments,839.69,251.35,Rs crore,222,(i) Investments                                                                           
+Narayana,FY2024,BS,total_equity,2885.09,2132.43,Rs crore,222,Total equity                                                                              
+Narayana,FY2024,BS,nci,1.41,1.05,Rs crore,222,Non-controlling interests                                                                 
+Narayana,FY2024,BS,borrowings_noncurrent,1195.06,626.43,Rs crore,222,(i) Borrowings                                                                            
+Narayana,FY2024,BS,borrowings_current,248.66,135.81,Rs crore,222,(i) Borrowings                                                                            
+Narayana,FY2024,BS,lease_liab_noncurrent,149.59,88.6,Rs crore,222,(ii) Lease liabilities                                                                    
+Narayana,FY2024,BS,lease_liab_current,33.39,33.34,Rs crore,222,(ii) Lease liabilities                                                                    
+Narayana,FY2024,BS,total_current_liabilities,1110.38,987.27,Rs crore,222,Total current liabilities                                                                 
+Narayana,FY2024,BS,total_liabilities,,,million,222,NOT FOUND - enter manually
+Narayana,FY2024,BS,total_equity_and_liabilities,5624.58,4162.09,Rs crore,222,TOTAL EQUITY AND LIABILITIES                                                              
+Narayana,FY2024,CF,cfo,1066.6,1084.56,Rs crore,226,Net cash generated from operating activities (A)                                          
+Narayana,FY2024,CF,cfi,-1457.94,-1174.1,Rs crore,226,Net cash used in investing activities (B)                                                 
+Narayana,FY2024,CF,cff,488.45,87.74,Rs crore,226,Net cash from / (used in) financing activities (C)                                        
+Narayana,FY2024,CF,capex_ppe,-970.61,-522.04,Rs crore,226,"LOOSE: Acquisition of Property, plant and equipment (including capital work-in-progress,  "

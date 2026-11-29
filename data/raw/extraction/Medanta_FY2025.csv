@@ -1,0 +1,34 @@
+company,fy,statement,metric,value_current,value_prior_year,unit,pdf_page,source_line
+Medanta,FY2025,PL,revenue,3692.32,3275.11,Rs crore,144,Revenue from operations                                                            27     
+Medanta,FY2025,PL,other_income,79.1,74.66,Rs crore,144,Other income                                                                       28     
+Medanta,FY2025,PL,total_income,3771.41,3349.78,Rs crore,144,Total income                                                                              
+Medanta,FY2025,PL,employee_cost,824.54,734.86,Rs crore,144,Employee benefits expense                                                          32     
+Medanta,FY2025,PL,finance_cost,65.26,73.91,Rs crore,144,Finance costs                                                                      33     
+Medanta,FY2025,PL,dep_amort,193.75,172.73,Rs crore,144,Depreciation and amortisation expense                                              34     
+Medanta,FY2025,PL,total_expenses,3074.26,2722.68,Rs crore,144,Total expenses                                                                            
+Medanta,FY2025,PL,share_of_associates,,,million,144,NOT FOUND - enter manually
+Medanta,FY2025,PL,exceptional_items,49.9,0.0,Rs crore,144,Exceptional item                                                                   36     
+Medanta,FY2025,PL,pbt,647.26,627.1,Rs crore,144,Profit before tax                                                                         
+Medanta,FY2025,PL,total_tax,,,million,144,NOT FOUND - enter manually
+Medanta,FY2025,PL,pat,481.32,478.06,Rs crore,144,Profit after tax (A)                                                                      
+Medanta,FY2025,PL,pat_owners,,,million,144,NOT FOUND - enter manually
+Medanta,FY2025,BS,ppe,1975.26,1812.93,Rs crore,144,"Property, plant and equipment                                                      6      "
+Medanta,FY2025,BS,cwip,528.52,386.28,Rs crore,144,Capital work-in-progress                                                           6      
+Medanta,FY2025,BS,total_current_assets,1533.12,1508.73,Rs crore,144,Total current assets                                                                      
+Medanta,FY2025,BS,total_assets,4766.23,4304.07,Rs crore,144,Total assets                                                                              
+Medanta,FY2025,BS,cash,230.2,424.61,Rs crore,144,Cash and cash equivalents                                                      17         
+Medanta,FY2025,BS,other_bank_balances,892.14,750.68,Rs crore,144,Bank balances other than cash and cash equivalents                             18         
+Medanta,FY2025,BS,current_investments,,,million,144,NOT FOUND - enter manually
+Medanta,FY2025,BS,total_equity,3387.51,2905.59,Rs crore,144,Total equity                                                                              
+Medanta,FY2025,BS,nci,1.1,-0.03,Rs crore,144,Non-controlling interests                                                                 
+Medanta,FY2025,BS,borrowings_noncurrent,264.1,283.47,Rs crore,144,Borrowings                                                                     21         
+Medanta,FY2025,BS,borrowings_current,63.78,135.87,Rs crore,144,Borrowings                                                                     21         
+Medanta,FY2025,BS,lease_liab_noncurrent,359.41,346.52,Rs crore,144,Lease liabilities                                                              22         
+Medanta,FY2025,BS,lease_liab_current,30.44,36.02,Rs crore,144,Lease liabilities                                                              22         
+Medanta,FY2025,BS,total_current_liabilities,618.82,617.73,Rs crore,144,Total current liabilities                                                                 
+Medanta,FY2025,BS,total_liabilities,,,million,144,NOT FOUND - enter manually
+Medanta,FY2025,BS,total_equity_and_liabilities,4766.23,4304.07,Rs crore,144,Total equity and liabilities                                                              
+Medanta,FY2025,CF,cfo,623.76,612.08,Rs crore,145,"Net cash flows from operating activities (A)                                           6,2"
+Medanta,FY2025,CF,cfi,-720.94,-440.8,Rs crore,145,"Net cash used in investing activities (B)                                            (7,20"
+Medanta,FY2025,CF,cff,-97.23,-513.92,Rs crore,145,Net cash used in financing activities (C)                                                 
+Medanta,FY2025,CF,capex_ppe,-516.54,-278.58,Rs crore,145,"LOOSE: Purchase of property, plant and equipments, capital work-                6        "

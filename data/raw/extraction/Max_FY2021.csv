@@ -1,0 +1,34 @@
+company,fy,statement,metric,value_current,value_prior_year,unit,pdf_page,source_line
+Max,FY2021,PL,revenue,2504.67,1059.03,Rs crore,225,I    Revenue from operations                                                              
+Max,FY2021,PL,other_income,114.74,48.08,Rs crore,225,II   Other income                                                                         
+Max,FY2021,PL,total_income,2619.41,1107.11,Rs crore,225,III  Total income (I+II)                                                                  
+Max,FY2021,PL,employee_cost,588.78,230.13,Rs crore,225,(c) Employee benefits expense                                                            2
+Max,FY2021,PL,finance_cost,179.46,83.24,Rs crore,225,(e) Finance cost                                                                         2
+Max,FY2021,PL,dep_amort,174.09,45.64,Rs crore,225,(f) Depreciation and amortization expense                                                3
+Max,FY2021,PL,total_expenses,2454.36,1094.33,Rs crore,225,Total expenses (IV)                                                                       
+Max,FY2021,PL,share_of_associates,-23.05,46.08,Rs crore,225,X Share of profit /(loss) in associate (refer note 2)                                     
+Max,FY2021,PL,exceptional_items,-233.7,0.0,Rs crore,225,VI Exceptional items                                                                      
+Max,FY2021,PL,pbt,,,lakh,225,NOT FOUND - enter manually
+Max,FY2021,PL,total_tax,45.85,-0.13,Rs crore,225,Total tax expenses                                                                        
+Max,FY2021,PL,pat,-137.55,58.99,Rs crore,225,XI Profit/(Loss) for the year (IX+X)                                                      
+Max,FY2021,PL,pat_owners,,,lakh,225,NOT FOUND - enter manually
+Max,FY2021,BS,ppe,1522.71,274.56,Rs crore,224,"(a) Property, plant and equipment                                                         "
+Max,FY2021,BS,cwip,26.72,27.55,Rs crore,224,(b) Capital work-in-progress                                                              
+Max,FY2021,BS,total_current_assets,1124.47,2915.39,Rs crore,224,Total current assets                                                                      
+Max,FY2021,BS,total_assets,8544.44,3973.66,Rs crore,224,TOTAL ASSETS                                                                              
+Max,FY2021,BS,cash,626.59,111.01,Rs crore,224,(iii) Cash and cash equivalents                                                           
+Max,FY2021,BS,other_bank_balances,26.33,8.56,Rs crore,224,(iv) Bank balances other than (iii) above                                                 
+Max,FY2021,BS,current_investments,0.0,2182.06,Rs crore,224,(i) Investments                                                                           
+Max,FY2021,BS,total_equity,5638.68,2553.15,Rs crore,224,TOTAL EQUITY                                                                              
+Max,FY2021,BS,nci,,,lakh,224,NOT FOUND - enter manually
+Max,FY2021,BS,borrowings_noncurrent,842.82,106.23,Rs crore,224,(i) Borrowings                                                                            
+Max,FY2021,BS,borrowings_current,54.25,727.37,Rs crore,224,(i) Borrowings                                                                            
+Max,FY2021,BS,lease_liab_noncurrent,169.99,14.45,Rs crore,224,(ii) Lease liabilities                                                                    
+Max,FY2021,BS,lease_liab_current,11.07,5.13,Rs crore,224,(iii) Lease liabilities                                                                   
+Max,FY2021,BS,total_current_liabilities,776.93,1009.95,Rs crore,224,Total current liabilities                                                                 
+Max,FY2021,BS,total_liabilities,2905.76,1420.51,Rs crore,224,TOTAL LIABILITIES                                                                         
+Max,FY2021,BS,total_equity_and_liabilities,8544.44,3973.66,Rs crore,224,TOTAL EQUITY AND LIABILITIES                                                              
+Max,FY2021,CF,cfo,117.86,77.09,Rs crore,227,Net cash generated from operating activities (A)                                          
+Max,FY2021,CF,cfi,-73.0,-2640.7,Rs crore,227,Net cash flows from/(used in) investing activities (B)                                    
+Max,FY2021,CF,cff,191.33,2353.12,Rs crore,227,Net cash flows from/(used in) financing activities (C)                                    
+Max,FY2021,CF,capex_ppe,-118.42,-90.09,Rs crore,227,"LOOSE: Purchase of property, plant and equipment, including intangible assets, CWIP and ca"

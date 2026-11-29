@@ -1,0 +1,34 @@
+company,fy,statement,metric,value_current,value_prior_year,unit,pdf_page,source_line
+Apollo,FY2021,PL,revenue,10560.0,11246.8,Rs crore,364,Revenue from Operations                                                                   
+Apollo,FY2021,PL,other_income,45.0,27.0,Rs crore,364,Other Income                                                                              
+Apollo,FY2021,PL,total_income,10605.0,11273.8,Rs crore,364,Total Income                                                                              
+Apollo,FY2021,PL,employee_cost,1601.0,1852.9,Rs crore,364,Employee benefits expense                                                                 
+Apollo,FY2021,PL,finance_cost,449.2,532.8,Rs crore,364,Finance costs                                                                             
+Apollo,FY2021,PL,dep_amort,573.1,619.7,Rs crore,364,Depreciation and amortisation expense                                                     
+Apollo,FY2021,PL,total_expenses,10444.9,10812.0,Rs crore,364,Total expenses                                                                            
+Apollo,FY2021,PL,share_of_associates,0.8,-3.1,Rs crore,364,Share of net profit/ (loss) of associates and joint ventures accounted for                
+Apollo,FY2021,PL,exceptional_items,60.6,198.3,Rs crore,364,Exceptional Items (Refer note 64)                                                         
+Apollo,FY2021,PL,pbt,,,million,364,NOT FOUND - enter manually
+Apollo,FY2021,PL,total_tax,84.7,225.2,Rs crore,364,Total tax expenses                                                                        
+Apollo,FY2021,PL,pat,136.0,434.8,Rs crore,364,Profit after tax                                                                          
+Apollo,FY2021,PL,pat_owners,150.4,454.9,Rs crore,364,Owners of the Company                                                                     
+Apollo,FY2021,BS,ppe,5350.5,5404.4,Rs crore,363,"(a) Property, Plant and Equipment                                                         "
+Apollo,FY2021,BS,cwip,211.6,209.1,Rs crore,363,(c) Capital work-in-progress                                                              
+Apollo,FY2021,BS,total_current_assets,3641.3,2646.9,Rs crore,363,Total Current Assets                                                                      
+Apollo,FY2021,BS,total_assets,11416.7,11338.4,Rs crore,363,Total Assets                                                                              
+Apollo,FY2021,BS,cash,425.2,380.7,Rs crore,363,(iii) Cash and cash equivalents                                                           
+Apollo,FY2021,BS,other_bank_balances,299.2,86.1,Rs crore,363,(iv) Bank balances other than (iii) above                                                 
+Apollo,FY2021,BS,current_investments,,,million,363,NOT FOUND - enter manually
+Apollo,FY2021,BS,total_equity,4802.4,3469.7,Rs crore,363,Total Equity                                                                              
+Apollo,FY2021,BS,nci,199.9,130.7,Rs crore,363,Non-Controlling Interest                                                                  
+Apollo,FY2021,BS,borrowings_noncurrent,2473.4,2852.0,Rs crore,363,(i) Borrowings                                                                            
+Apollo,FY2021,BS,borrowings_current,21.2,497.5,Rs crore,363,(i) Borrowings                                                                            
+Apollo,FY2021,BS,lease_liab_noncurrent,,,million,363,NOT FOUND - enter manually
+Apollo,FY2021,BS,lease_liab_current,,,million,363,NOT FOUND - enter manually
+Apollo,FY2021,BS,total_current_liabilities,2037.8,2337.3,Rs crore,363,Total Current Liabilities                                                                 
+Apollo,FY2021,BS,total_liabilities,6614.3,7868.7,Rs crore,363,Total Liabilities                                                                         
+Apollo,FY2021,BS,total_equity_and_liabilities,11416.7,11338.4,Rs crore,363,Total Equity and Liabilities                                                              
+Apollo,FY2021,CF,cfo,1273.4,1292.9,Rs crore,366,Net cash generated from operating activities (A)                                          
+Apollo,FY2021,CF,cfi,-872.3,-288.8,Rs crore,366,Net cash used in Investing Activities (B)                                                 
+Apollo,FY2021,CF,cff,-340.1,-909.5,Rs crore,366,Net cash used in Financing Activities (C)                                                 
+Apollo,FY2021,CF,capex_ppe,,,million,366,NOT FOUND - enter manually
