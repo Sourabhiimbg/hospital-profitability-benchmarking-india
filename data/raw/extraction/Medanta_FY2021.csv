@@ -10,7 +10,8 @@ Medanta,FY2021,PL,share_of_associates,0.0,-0.02,Rs crore,312,Share of loss in jo
 Medanta,FY2021,PL,exceptional_items,,,million,312,NOT FOUND - enter manually
 Medanta,FY2021,PL,pbt,32.46,63.87,Rs crore,312,Profit before tax                                                                         
 Medanta,FY2021,PL,total_tax,,,million,312,NOT FOUND - enter manually
-Medanta,FY2021,PL,pat,28.81,36.33,Rs crore,312,Profit after tax                                                                          
+Medanta,FY2021,PL,pat,,,million,312,NOT FOUND - enter manually
+Medanta,FY2021,PL,pat_after_tax,28.81,36.33,Rs crore,312,Profit after tax                                                                          
 Medanta,FY2021,PL,pat_owners,,,million,312,NOT FOUND - enter manually
 Medanta,FY2021,BS,ppe,1259.5,1320.54,Rs crore,311,"Property, plant and equipment                         6 A                    14,379.82    "
 Medanta,FY2021,BS,cwip,463.82,381.73,Rs crore,311,"Capital work-in-progress                              6 A                      4,590.67   "

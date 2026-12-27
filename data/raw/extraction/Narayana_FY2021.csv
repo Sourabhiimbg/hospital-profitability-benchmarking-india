@@ -8,10 +8,11 @@ Narayana,FY2021,PL,dep_amort,183.53,185.8,Rs crore,204,Depreciation and amortisa
 Narayana,FY2021,PL,total_expenses,,,million,204,NOT FOUND - enter manually
 Narayana,FY2021,PL,share_of_associates,-6.84,-3.43,Rs crore,204,Share of loss of equity accounted investees (I)                                           
 Narayana,FY2021,PL,exceptional_items,0.0,-10.87,Rs crore,204,Exceptional item (G)                                                                      
-Narayana,FY2021,PL,pbt,,,million,204,NOT FOUND - enter manually
+Narayana,FY2021,PL,pbt,-56.07,161.31,Rs crore,204,(Loss) / Profit before tax (J) = (H+I)                                                    
 Narayana,FY2021,PL,total_tax,-41.77,42.25,Rs crore,204,Total tax expense (K)                                                                     
 Narayana,FY2021,PL,pat,,,million,204,NOT FOUND - enter manually
-Narayana,FY2021,PL,pat_owners,,,million,204,NOT FOUND - enter manually
+Narayana,FY2021,PL,pat_after_tax,,,million,204,NOT FOUND - enter manually
+Narayana,FY2021,PL,pat_owners,-14.3,118.92,Rs crore,204,Owners of the Company                                                                     
 Narayana,FY2021,BS,ppe,1643.8,1724.5,Rs crore,203,"Property, plant and equipment                                                             "
 Narayana,FY2021,BS,cwip,18.26,11.78,Rs crore,203,Capital work-in-progress                                                                  
 Narayana,FY2021,BS,total_current_assets,665.13,586.42,Rs crore,203,Total current assets                                                                      

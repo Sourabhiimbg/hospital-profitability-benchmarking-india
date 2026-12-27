@@ -11,6 +11,7 @@ Max,FY2023,PL,exceptional_items,0.0,-9.03,Rs crore,351,VI. Exceptional loss     
 Max,FY2023,PL,pbt,1063.72,738.9,Rs crore,351,VII. Profit before tax (V + VI)                                                           
 Max,FY2023,PL,total_tax,-39.79,133.85,Rs crore,351,Total tax expenses                                                                        
 Max,FY2023,PL,pat,1103.51,605.05,Rs crore,351,IX. Profit for the year (VII-VIII)                                                        
+Max,FY2023,PL,pat_after_tax,,,lakh,351,NOT FOUND - enter manually
 Max,FY2023,PL,pat_owners,,,lakh,351,NOT FOUND - enter manually
 Max,FY2023,BS,ppe,1829.22,1732.57,Rs crore,350,"Property, plant and equipment                                                             "
 Max,FY2023,BS,cwip,206.55,104.73,Rs crore,350,Capital work-in-progress                                                                  

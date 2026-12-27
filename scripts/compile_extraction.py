@@ -1,7 +1,7 @@
 """Combine per-report extraction CSVs into one long dataset.
 - Primary value = the year's own annual report.
 - Gap fill = prior-year column of the next year's report (flagged).
-- Restatement flag = own value vs next year's comparative differs by >1%.
+- Restatement: if next year's comparative differs by >1%, the RESTATED value is used (comparable across years) and the original is kept in the flag.
 Writes data/raw/extraction/combined_long.csv and restatements.csv, and rebuilds Figure_Log in source_log.xlsx."""
 import csv, glob, os, openpyxl
 from openpyxl.styles import Font
@@ -13,6 +13,9 @@ for f in glob.glob(os.path.join(EX, "*_FY20??.csv")):
         if r["value_current"]: own[k] = (float(r["value_current"]), st, r["pdf_page"])
         if r["value_prior_year"]:
             py = "FY%d" % (int(r["fy"][2:]) - 1); prior[(r["company"], py, r["metric"])] = (float(r["value_prior_year"]), st, r["pdf_page"], r["fy"])
+for (co_, fy_, m_), v_ in list(own.items()):   # PAT fallback: continuing-ops 'Profit after tax' only if no 'Profit for the year'
+    if m_ == "pat_after_tax" and (co_, fy_, "pat") not in own: own[(co_, fy_, "pat")] = v_
+own = {k: v for k, v in own.items() if k[2] != "pat_after_tax"}; prior = {k: v for k, v in prior.items() if k[2] != "pat_after_tax"}
 keys = sorted(set(own) | set(prior))
 out, rest = [], []
 for k in keys:
@@ -23,7 +26,9 @@ for k in keys:
         if k in prior:
             pv = prior[k][0]
             if abs(v - pv) > max(1, abs(v) * 0.01):
-                rest.append([co, fy, m, v, pv, round(pv - v, 2), f"restated in {prior[k][3]} AR"]); flag = f"RESTATED in {prior[k][3]} AR: {pv}"
+                rest.append([co, fy, m, v, pv, round(pv - v, 2), f"restated in {prior[k][3]} AR"])
+                flag = f"Restated value used (from {prior[k][3]} AR); originally reported {v}"
+                v, src = pv, f"{co} {prior[k][3]} AR p.{prior[k][2]} (prior-year column, restated)"
     else:
         v, st, pg, nfy = prior[k]; src = f"{co} {nfy} AR p.{pg} (prior-year column)"; flag = "Filled from next year's comparatives"
     out.append([co, fy, st, m, round(v, 2), "Rs crore", src, flag])

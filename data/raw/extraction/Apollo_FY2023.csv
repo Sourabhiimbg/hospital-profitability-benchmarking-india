@@ -6,11 +6,12 @@ Apollo,FY2023,PL,employee_cost,2143.8,1786.5,Rs crore,347,Employee benefits expe
 Apollo,FY2023,PL,finance_cost,380.8,378.6,Rs crore,347,Finance costs                                                                             
 Apollo,FY2023,PL,dep_amort,615.4,600.7,Rs crore,347,Depreciation and amortisation expense                                                     
 Apollo,FY2023,PL,total_expenses,15559.1,13456.8,Rs crore,347,Total expenses                                                                            
-Apollo,FY2023,PL,share_of_associates,,,million,347,NOT FOUND - enter manually
+Apollo,FY2023,PL,share_of_associates,-43.2,7.3,Rs crore,347,Share of net profit of associates and joint ventures accounted for using                  
 Apollo,FY2023,PL,exceptional_items,0.0,294.1,Rs crore,347,Exceptional Items (Refer note 63)                                                         
 Apollo,FY2023,PL,pbt,,,million,347,NOT FOUND - enter manually
 Apollo,FY2023,PL,total_tax,256.2,477.0,Rs crore,347,Total tax expenses                                                                        
-Apollo,FY2023,PL,pat,887.5,1101.1,Rs crore,347,Profit after tax                                                                          
+Apollo,FY2023,PL,pat,844.3,1108.4,Rs crore,347,Profit for the year                                                                       
+Apollo,FY2023,PL,pat_after_tax,887.5,1101.1,Rs crore,347,Profit after tax                                                                          
 Apollo,FY2023,PL,pat_owners,819.1,1055.6,Rs crore,347,Owners of the Company                                                                     
 Apollo,FY2023,BS,ppe,6200.4,6171.7,Rs crore,346,"(a) Property, Plant and Equipment                                                         "
 Apollo,FY2023,BS,cwip,601.7,44.0,Rs crore,346,(c) Capital work-in-progress                                                              

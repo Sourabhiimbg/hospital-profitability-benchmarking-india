@@ -10,7 +10,8 @@ Medanta,FY2023,PL,share_of_associates,,,lakh,138,NOT FOUND - enter manually
 Medanta,FY2023,PL,exceptional_items,,,lakh,138,NOT FOUND - enter manually
 Medanta,FY2023,PL,pbt,449.29,280.56,Rs crore,138,Profit before tax                                                                         
 Medanta,FY2023,PL,total_tax,,,lakh,138,NOT FOUND - enter manually
-Medanta,FY2023,PL,pat,326.08,196.2,Rs crore,138,Profit after tax                                                                          
+Medanta,FY2023,PL,pat,,,lakh,138,NOT FOUND - enter manually
+Medanta,FY2023,PL,pat_after_tax,326.08,196.2,Rs crore,138,Profit after tax                                                                          
 Medanta,FY2023,PL,pat_owners,,,lakh,138,NOT FOUND - enter manually
 Medanta,FY2023,BS,ppe,1707.84,1438.47,Rs crore,138,"Property, plant and equipment                                                       6A    "
 Medanta,FY2023,BS,cwip,326.98,439.25,Rs crore,138,Capital work-in-progress                                                            6A    

@@ -1,8 +1,27 @@
-# Source PDFs are large and copyrighted: download them with download_reports.bat
-data/raw/**/*.pdf
-data/raw/**/*.zip
-*.pbix.bak
+# Source documents (copyrighted annual reports and decks) and archives
+*.pdf
+*.zip
+
+# Office, Python and OS clutter
+~$*
 .ipynb_checkpoints/
 __pycache__/
-~$*
 .DS_Store
+*.pbix.bak
+.vscode/
+
+# Scratch files and backups
+notebooks/01_cleaning_backup.ipynb
+notebooks/cleaning_report.txt
+notebooks/data/
+
+# Files from other coursework (not part of this project)
+scenario_analysis.py
+scenario_results.csv
+sensitivity_analysis.py
+sensitivity_results.csv
+tornado_chart.png
+
+# Secrets
+.env
+*.key

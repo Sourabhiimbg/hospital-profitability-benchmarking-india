@@ -11,6 +11,7 @@ Max,FY2025,PL,exceptional_items,73.63,0.0,Rs crore,395,IV    Exceptional item
 Max,FY2025,PL,pbt,1406.37,1365.32,Rs crore,395,V     Profit before tax (III-IV)                                                          
 Max,FY2025,PL,total_tax,330.49,307.68,Rs crore,395,Total tax expense                                                                         
 Max,FY2025,PL,pat,1075.88,1057.64,Rs crore,395,VII Profit for the year (V-VI)                                                            
+Max,FY2025,PL,pat_after_tax,,,lakh,395,NOT FOUND - enter manually
 Max,FY2025,PL,pat_owners,,,lakh,395,NOT FOUND - enter manually
 Max,FY2025,BS,ppe,4130.88,2578.2,Rs crore,394,"Property, plant and equipment                                                             "
 Max,FY2025,BS,cwip,900.45,445.25,Rs crore,394,Capital work-in-progress                                                                  
@@ -31,4 +32,4 @@ Max,FY2025,BS,total_equity_and_liabilities,15214.48,11999.94,Rs crore,394,TOTAL 
 Max,FY2025,CF,cfo,1459.31,1121.67,Rs crore,397,Net cash generated from operating activities (A)                                          
 Max,FY2025,CF,cfi,-1631.74,-1285.45,Rs crore,397,Net cash used in investing activities (B)                                                 
 Max,FY2025,CF,cff,-163.8,-263.74,Rs crore,397,Net cash used in financing activities (C)                                                 
-Max,FY2025,CF,capex_ppe,-965.53,-785.95,Rs crore,397,"LOOSE: Payment for purchase of property, plant and equipment, investment property, intangi"
+Max,FY2025,CF,capex_ppe,-965.53,-785.95,Rs crore,397,"Payment for purchase of property, plant and equipment, investment property, intangible    "

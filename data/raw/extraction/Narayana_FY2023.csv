@@ -11,6 +11,7 @@ Narayana,FY2023,PL,exceptional_items,0.0,0.0,Rs crore,218,Exceptional item (G)
 Narayana,FY2023,PL,pbt,751.58,429.78,Rs crore,218,Profit before tax (J) = (H+I)                                                             
 Narayana,FY2023,PL,total_tax,145.01,87.66,Rs crore,218,Total tax expense (K)                                                                     
 Narayana,FY2023,PL,pat,606.57,342.12,Rs crore,218,Net Profit for the year (L) = (J-K)                                                       
+Narayana,FY2023,PL,pat_after_tax,,,million,218,NOT FOUND - enter manually
 Narayana,FY2023,PL,pat_owners,606.25,341.93,Rs crore,218,Owners of the Company                                                                     
 Narayana,FY2023,BS,ppe,1922.75,1706.64,Rs crore,217,"Property, plant and equipment                                                             "
 Narayana,FY2023,BS,cwip,259.2,62.72,Rs crore,217,Capital work-in-progress                                                                  

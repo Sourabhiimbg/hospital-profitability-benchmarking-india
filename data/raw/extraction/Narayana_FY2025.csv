@@ -11,6 +11,7 @@ Narayana,FY2025,PL,exceptional_items,-8.36,0.0,Rs crore,239,Exceptional Item
 Narayana,FY2025,PL,pbt,935.54,883.99,Rs crore,239,Profit before tax (J) = (H+I)                                                             
 Narayana,FY2025,PL,total_tax,145.72,98.0,Rs crore,239,Total tax expense (K)                                                                     
 Narayana,FY2025,PL,pat,790.63,789.62,Rs crore,239,Net profit for the year                                                                   
+Narayana,FY2025,PL,pat_after_tax,,,million,239,NOT FOUND - enter manually
 Narayana,FY2025,PL,pat_owners,790.16,789.26,Rs crore,239,Owners of the Company                                                                     
 Narayana,FY2025,BS,ppe,3814.14,2198.36,Rs crore,238,"Property, plant and equipment                                                             "
 Narayana,FY2025,BS,cwip,69.74,514.14,Rs crore,238,Capital work-in-progress                                                                  

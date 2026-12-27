@@ -11,6 +11,7 @@ Fortis,FY2023,PL,exceptional_items,73.61,315.03,Rs crore,269,Exceptional gain
 Fortis,FY2023,PL,pbt,813.68,987.79,Rs crore,269,VIII   Profit before tax                                                                  
 Fortis,FY2023,PL,total_tax,180.7,197.84,Rs crore,269,Total tax expense                                                                         
 Fortis,FY2023,PL,pat,632.98,789.95,Rs crore,269,X      Profit for the year (VIII-IX)                                                      
+Fortis,FY2023,PL,pat_after_tax,,,lakh,269,NOT FOUND - enter manually
 Fortis,FY2023,PL,pat_owners,588.73,555.12,Rs crore,269,(i)     Owners of the Company                                                             
 Fortis,FY2023,BS,ppe,3791.84,3832.32,Rs crore,268,"(a)    Property, plant and equipment                                                      "
 Fortis,FY2023,BS,cwip,227.74,193.43,Rs crore,268,(b)    Capital work-in-progress                                                           
@@ -31,4 +32,4 @@ Fortis,FY2023,BS,total_equity_and_liabilities,12433.6,11884.75,Rs crore,268,Tota
 Fortis,FY2023,CF,cfo,822.25,865.39,Rs crore,270,Net cash generated from operating activities                                              
 Fortis,FY2023,CF,cfi,-373.7,-514.38,Rs crore,270,Net cash used in investing activities                                                     
 Fortis,FY2023,CF,cff,-471.22,-517.31,Rs crore,270,Net cash used in financing activities                                                     
-Fortis,FY2023,CF,capex_ppe,-447.24,-215.49,Rs crore,270,"LOOSE: Payments for property, plant and equipment & intangible assets                     "
+Fortis,FY2023,CF,capex_ppe,-447.24,-215.49,Rs crore,270,"Payments for property, plant and equipment & intangible assets                            "

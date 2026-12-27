@@ -11,6 +11,7 @@ Max,FY2021,PL,exceptional_items,-233.7,0.0,Rs crore,225,VI Exceptional items
 Max,FY2021,PL,pbt,,,lakh,225,NOT FOUND - enter manually
 Max,FY2021,PL,total_tax,45.85,-0.13,Rs crore,225,Total tax expenses                                                                        
 Max,FY2021,PL,pat,-137.55,58.99,Rs crore,225,XI Profit/(Loss) for the year (IX+X)                                                      
+Max,FY2021,PL,pat_after_tax,,,lakh,225,NOT FOUND - enter manually
 Max,FY2021,PL,pat_owners,,,lakh,225,NOT FOUND - enter manually
 Max,FY2021,BS,ppe,1522.71,274.56,Rs crore,224,"(a) Property, plant and equipment                                                         "
 Max,FY2021,BS,cwip,26.72,27.55,Rs crore,224,(b) Capital work-in-progress                                                              
@@ -31,4 +32,4 @@ Max,FY2021,BS,total_equity_and_liabilities,8544.44,3973.66,Rs crore,224,TOTAL EQ
 Max,FY2021,CF,cfo,117.86,77.09,Rs crore,227,Net cash generated from operating activities (A)                                          
 Max,FY2021,CF,cfi,-73.0,-2640.7,Rs crore,227,Net cash flows from/(used in) investing activities (B)                                    
 Max,FY2021,CF,cff,191.33,2353.12,Rs crore,227,Net cash flows from/(used in) financing activities (C)                                    
-Max,FY2021,CF,capex_ppe,-118.42,-90.09,Rs crore,227,"LOOSE: Purchase of property, plant and equipment, including intangible assets, CWIP and ca"
+Max,FY2021,CF,capex_ppe,-118.42,-90.09,Rs crore,227,"Purchase of property, plant and equipment, including intangible assets, CWIP and capital a"

@@ -1,9 +1,9 @@
 company,fy,statement,metric,value,unit,source,flag
-Apollo,FY2021,BS,borrowings_current,21.2,Rs crore,Apollo FY2021 AR p.363,RESTATED in FY2022 AR: 385.9
+Apollo,FY2021,BS,borrowings_current,385.9,Rs crore,"Apollo FY2022 AR p.322 (prior-year column, restated)",Restated value used (from FY2022 AR); originally reported 21.2
 Apollo,FY2021,BS,borrowings_noncurrent,2473.4,Rs crore,Apollo FY2021 AR p.363,
 Apollo,FY2021,BS,cash,425.2,Rs crore,Apollo FY2021 AR p.363,
 Apollo,FY2021,CF,cff,-340.1,Rs crore,Apollo FY2021 AR p.366,
-Apollo,FY2021,CF,cfi,-872.3,Rs crore,Apollo FY2021 AR p.366,RESTATED in FY2022 AR: -863.4
+Apollo,FY2021,CF,cfi,-863.4,Rs crore,"Apollo FY2022 AR p.325 (prior-year column, restated)",Restated value used (from FY2022 AR); originally reported -872.3
 Apollo,FY2021,CF,cfo,1273.4,Rs crore,Apollo FY2021 AR p.366,
 Apollo,FY2021,BS,cwip,211.6,Rs crore,Apollo FY2021 AR p.363,
 Apollo,FY2021,PL,dep_amort,573.1,Rs crore,Apollo FY2021 AR p.364,
@@ -15,7 +15,7 @@ Apollo,FY2021,BS,lease_liab_noncurrent,1230.1,Rs crore,Apollo FY2022 AR p.322 (p
 Apollo,FY2021,BS,nci,199.9,Rs crore,Apollo FY2021 AR p.363,
 Apollo,FY2021,BS,other_bank_balances,299.2,Rs crore,Apollo FY2021 AR p.363,
 Apollo,FY2021,PL,other_income,45.0,Rs crore,Apollo FY2021 AR p.364,
-Apollo,FY2021,PL,pat,136.0,Rs crore,Apollo FY2021 AR p.364,
+Apollo,FY2021,PL,pat,136.8,Rs crore,Apollo FY2021 AR p.364,
 Apollo,FY2021,PL,pat_owners,150.4,Rs crore,Apollo FY2021 AR p.364,
 Apollo,FY2021,BS,ppe,5350.5,Rs crore,Apollo FY2021 AR p.363,
 Apollo,FY2021,PL,revenue,10560.0,Rs crore,Apollo FY2021 AR p.364,
@@ -31,10 +31,10 @@ Apollo,FY2021,BS,total_liabilities,6614.3,Rs crore,Apollo FY2021 AR p.363,
 Apollo,FY2021,PL,total_tax,84.7,Rs crore,Apollo FY2021 AR p.364,
 Apollo,FY2022,BS,borrowings_current,208.5,Rs crore,Apollo FY2022 AR p.322,
 Apollo,FY2022,BS,borrowings_noncurrent,2427.2,Rs crore,Apollo FY2022 AR p.322,
-Apollo,FY2022,BS,cash,583.0,Rs crore,Apollo FY2022 AR p.322,RESTATED in FY2023 AR: 546.5
+Apollo,FY2022,BS,cash,546.5,Rs crore,"Apollo FY2023 AR p.346 (prior-year column, restated)",Restated value used (from FY2023 AR); originally reported 583.0
 Apollo,FY2022,CF,cff,-792.6,Rs crore,Apollo FY2022 AR p.325,
-Apollo,FY2022,CF,cfi,-778.2,Rs crore,Apollo FY2022 AR p.325,RESTATED in FY2023 AR: -847.2
-Apollo,FY2022,CF,cfo,1628.0,Rs crore,Apollo FY2022 AR p.325,RESTATED in FY2023 AR: 1696.0
+Apollo,FY2022,CF,cfi,-847.2,Rs crore,"Apollo FY2023 AR p.349 (prior-year column, restated)",Restated value used (from FY2023 AR); originally reported -778.2
+Apollo,FY2022,CF,cfo,1696.0,Rs crore,"Apollo FY2023 AR p.349 (prior-year column, restated)",Restated value used (from FY2023 AR); originally reported 1628.0
 Apollo,FY2022,BS,cwip,44.0,Rs crore,Apollo FY2022 AR p.322,
 Apollo,FY2022,PL,dep_amort,600.7,Rs crore,Apollo FY2022 AR p.323,
 Apollo,FY2022,PL,employee_cost,1786.5,Rs crore,Apollo FY2022 AR p.323,
@@ -42,17 +42,17 @@ Apollo,FY2022,PL,exceptional_items,294.1,Rs crore,Apollo FY2022 AR p.323,
 Apollo,FY2022,PL,finance_cost,378.6,Rs crore,Apollo FY2022 AR p.323,
 Apollo,FY2022,BS,lease_liab_current,99.1,Rs crore,Apollo FY2022 AR p.322,
 Apollo,FY2022,BS,lease_liab_noncurrent,1333.3,Rs crore,Apollo FY2022 AR p.322,
-Apollo,FY2022,BS,nci,254.4,Rs crore,Apollo FY2022 AR p.322,RESTATED in FY2023 AR: 279.7
-Apollo,FY2022,BS,other_bank_balances,452.9,Rs crore,Apollo FY2022 AR p.322,RESTATED in FY2023 AR: 377.5
+Apollo,FY2022,BS,nci,279.7,Rs crore,"Apollo FY2023 AR p.346 (prior-year column, restated)",Restated value used (from FY2023 AR); originally reported 254.4
+Apollo,FY2022,BS,other_bank_balances,377.5,Rs crore,"Apollo FY2023 AR p.346 (prior-year column, restated)",Restated value used (from FY2023 AR); originally reported 452.9
 Apollo,FY2022,PL,other_income,78.2,Rs crore,Apollo FY2022 AR p.323,
-Apollo,FY2022,PL,pat,1101.1,Rs crore,Apollo FY2022 AR p.323,
+Apollo,FY2022,PL,pat,1108.4,Rs crore,Apollo FY2022 AR p.323,
 Apollo,FY2022,PL,pat_owners,1055.6,Rs crore,Apollo FY2022 AR p.323,
 Apollo,FY2022,BS,ppe,6161.9,Rs crore,Apollo FY2022 AR p.322,
 Apollo,FY2022,PL,revenue,14662.6,Rs crore,Apollo FY2022 AR p.323,
 Apollo,FY2022,PL,share_of_associates,7.3,Rs crore,Apollo FY2022 AR p.323,
 Apollo,FY2022,BS,total_assets,13192.4,Rs crore,Apollo FY2022 AR p.322,
-Apollo,FY2022,BS,total_current_assets,4121.6,Rs crore,Apollo FY2022 AR p.322,RESTATED in FY2023 AR: 4060.6
-Apollo,FY2022,BS,total_current_liabilities,2383.3,Rs crore,Apollo FY2022 AR p.322,RESTATED in FY2023 AR: 2434.3
+Apollo,FY2022,BS,total_current_assets,4060.6,Rs crore,"Apollo FY2023 AR p.346 (prior-year column, restated)",Restated value used (from FY2023 AR); originally reported 4121.6
+Apollo,FY2022,BS,total_current_liabilities,2434.3,Rs crore,"Apollo FY2023 AR p.346 (prior-year column, restated)",Restated value used (from FY2023 AR); originally reported 2383.3
 Apollo,FY2022,BS,total_equity,5877.7,Rs crore,Apollo FY2022 AR p.322,
 Apollo,FY2022,BS,total_equity_and_liabilities,13192.4,Rs crore,Apollo FY2022 AR p.322,
 Apollo,FY2022,PL,total_expenses,13456.8,Rs crore,Apollo FY2022 AR p.323,
@@ -67,7 +67,7 @@ Apollo,FY2023,CF,cfi,-870.6,Rs crore,Apollo FY2023 AR p.349,
 Apollo,FY2023,CF,cfo,1376.7,Rs crore,Apollo FY2023 AR p.349,
 Apollo,FY2023,BS,cwip,601.7,Rs crore,Apollo FY2023 AR p.346,
 Apollo,FY2023,PL,dep_amort,615.4,Rs crore,Apollo FY2023 AR p.347,
-Apollo,FY2023,PL,employee_cost,2143.8,Rs crore,Apollo FY2023 AR p.347,RESTATED in FY2024 AR: 2176.7
+Apollo,FY2023,PL,employee_cost,2176.7,Rs crore,"Apollo FY2024 AR p.358 (prior-year column, restated)",Restated value used (from FY2024 AR); originally reported 2143.8
 Apollo,FY2023,PL,exceptional_items,0.0,Rs crore,Apollo FY2023 AR p.347,
 Apollo,FY2023,PL,finance_cost,380.8,Rs crore,Apollo FY2023 AR p.347,
 Apollo,FY2023,BS,lease_liab_current,123.8,Rs crore,Apollo FY2023 AR p.346,
@@ -75,10 +75,11 @@ Apollo,FY2023,BS,lease_liab_noncurrent,1498.3,Rs crore,Apollo FY2023 AR p.346,
 Apollo,FY2023,BS,nci,333.9,Rs crore,Apollo FY2023 AR p.346,
 Apollo,FY2023,BS,other_bank_balances,342.4,Rs crore,Apollo FY2023 AR p.346,
 Apollo,FY2023,PL,other_income,90.3,Rs crore,Apollo FY2023 AR p.347,
-Apollo,FY2023,PL,pat,887.5,Rs crore,Apollo FY2023 AR p.347,
+Apollo,FY2023,PL,pat,844.3,Rs crore,Apollo FY2023 AR p.347,
 Apollo,FY2023,PL,pat_owners,819.1,Rs crore,Apollo FY2023 AR p.347,
 Apollo,FY2023,BS,ppe,6200.4,Rs crore,Apollo FY2023 AR p.346,
 Apollo,FY2023,PL,revenue,16612.5,Rs crore,Apollo FY2023 AR p.347,
+Apollo,FY2023,PL,share_of_associates,-43.2,Rs crore,Apollo FY2023 AR p.347,
 Apollo,FY2023,BS,total_assets,14427.8,Rs crore,Apollo FY2023 AR p.346,
 Apollo,FY2023,BS,total_current_assets,4337.0,Rs crore,Apollo FY2023 AR p.346,
 Apollo,FY2023,BS,total_current_liabilities,3324.9,Rs crore,Apollo FY2023 AR p.346,
@@ -106,7 +107,7 @@ Apollo,FY2024,BS,lease_liab_noncurrent,1981.4,Rs crore,Apollo FY2024 AR p.357,
 Apollo,FY2024,BS,nci,385.1,Rs crore,Apollo FY2024 AR p.357,
 Apollo,FY2024,BS,other_bank_balances,428.3,Rs crore,Apollo FY2024 AR p.357,
 Apollo,FY2024,PL,other_income,106.3,Rs crore,Apollo FY2024 AR p.358,
-Apollo,FY2024,PL,pat,917.0,Rs crore,Apollo FY2024 AR p.358,RESTATED in FY2025 AR: 935.0
+Apollo,FY2024,PL,pat,935.0,Rs crore,Apollo FY2024 AR p.358,
 Apollo,FY2024,PL,pat_owners,898.6,Rs crore,Apollo FY2024 AR p.358,
 Apollo,FY2024,PL,pbt,1380.5,Rs crore,Apollo FY2025 AR p.157 (prior-year column),Filled from next year's comparatives
 Apollo,FY2024,BS,ppe,6566.2,Rs crore,Apollo FY2024 AR p.357,
@@ -154,16 +155,16 @@ Apollo,FY2025,PL,total_expenses,19988.2,Rs crore,Apollo FY2025 AR p.157,
 Apollo,FY2025,PL,total_income,21994.3,Rs crore,Apollo FY2025 AR p.157,
 Apollo,FY2025,BS,total_liabilities,12004.5,Rs crore,Apollo FY2025 AR p.157,
 Apollo,FY2025,PL,total_tax,534.0,Rs crore,Apollo FY2025 AR p.157,
-Fortis,FY2021,BS,borrowings_current,179.63,Rs crore,Fortis FY2021 AR p.148,RESTATED in FY2022 AR: 303.03
+Fortis,FY2021,BS,borrowings_current,303.03,Rs crore,"Fortis FY2022 AR p.272 (prior-year column, restated)",Restated value used (from FY2022 AR); originally reported 179.63
 Fortis,FY2021,BS,borrowings_noncurrent,967.73,Rs crore,Fortis FY2021 AR p.148,
 Fortis,FY2021,CF,capex_ppe,-218.51,Rs crore,Fortis FY2021 AR p.149,
 Fortis,FY2021,BS,cash,261.23,Rs crore,Fortis FY2021 AR p.148,
-Fortis,FY2021,CF,cff,-142.93,Rs crore,Fortis FY2022 AR p.274 (prior-year column),Filled from next year's comparatives
+Fortis,FY2021,CF,cff,-142.93,Rs crore,Fortis FY2021 AR p.149,
 Fortis,FY2021,CF,cfi,-135.1,Rs crore,Fortis FY2021 AR p.149,
 Fortis,FY2021,CF,cfo,485.49,Rs crore,Fortis FY2021 AR p.149,
 Fortis,FY2021,BS,cwip,163.14,Rs crore,Fortis FY2021 AR p.148,
 Fortis,FY2021,PL,dep_amort,290.6,Rs crore,Fortis FY2021 AR p.148,
-Fortis,FY2021,PL,employee_cost,849.01,Rs crore,Fortis FY2022 AR p.273 (prior-year column),Filled from next year's comparatives
+Fortis,FY2021,PL,employee_cost,849.01,Rs crore,Fortis FY2021 AR p.148,
 Fortis,FY2021,PL,exceptional_items,1.21,Rs crore,Fortis FY2021 AR p.148,
 Fortis,FY2021,PL,finance_cost,165.88,Rs crore,Fortis FY2021 AR p.148,
 Fortis,FY2021,BS,lease_liab_current,28.21,Rs crore,Fortis FY2021 AR p.148,
@@ -171,11 +172,12 @@ Fortis,FY2021,BS,lease_liab_noncurrent,231.58,Rs crore,Fortis FY2021 AR p.148,
 Fortis,FY2021,BS,nci,598.0,Rs crore,Fortis FY2021 AR p.148,
 Fortis,FY2021,BS,other_bank_balances,155.35,Rs crore,Fortis FY2021 AR p.148,
 Fortis,FY2021,PL,other_income,46.56,Rs crore,Fortis FY2021 AR p.148,
-Fortis,FY2021,PL,pat_owners,10.02,Rs crore,Fortis FY2021 AR p.148,RESTATED in FY2022 AR: -109.76
-Fortis,FY2021,PL,pbt,43.3,Rs crore,Fortis FY2022 AR p.273 (prior-year column),Filled from next year's comparatives
+Fortis,FY2021,PL,pat,-56.17,Rs crore,Fortis FY2021 AR p.148,
+Fortis,FY2021,PL,pat_owners,-109.76,Rs crore,Fortis FY2021 AR p.148,
+Fortis,FY2021,PL,pbt,43.3,Rs crore,Fortis FY2021 AR p.148,
 Fortis,FY2021,BS,ppe,3909.57,Rs crore,Fortis FY2021 AR p.148,
 Fortis,FY2021,PL,revenue,4030.12,Rs crore,Fortis FY2021 AR p.148,
-Fortis,FY2021,PL,share_of_associates,47.56,Rs crore,Fortis FY2022 AR p.273 (prior-year column),Filled from next year's comparatives
+Fortis,FY2021,PL,share_of_associates,47.56,Rs crore,Fortis FY2021 AR p.148,
 Fortis,FY2021,BS,total_assets,11154.69,Rs crore,Fortis FY2021 AR p.148,
 Fortis,FY2021,BS,total_current_assets,1036.8,Rs crore,Fortis FY2021 AR p.148,
 Fortis,FY2021,BS,total_current_liabilities,1233.04,Rs crore,Fortis FY2021 AR p.148,
@@ -202,7 +204,7 @@ Fortis,FY2022,BS,lease_liab_noncurrent,253.64,Rs crore,Fortis FY2022 AR p.272,
 Fortis,FY2022,BS,nci,830.01,Rs crore,Fortis FY2022 AR p.272,
 Fortis,FY2022,BS,other_bank_balances,269.47,Rs crore,Fortis FY2022 AR p.272,
 Fortis,FY2022,PL,other_income,27.34,Rs crore,Fortis FY2022 AR p.273,
-Fortis,FY2022,PL,pat,789.95,Rs crore,Fortis FY2023 AR p.269 (prior-year column),Filled from next year's comparatives
+Fortis,FY2022,PL,pat,789.95,Rs crore,Fortis FY2022 AR p.273,
 Fortis,FY2022,PL,pat_owners,555.12,Rs crore,Fortis FY2022 AR p.273,
 Fortis,FY2022,PL,pbt,987.79,Rs crore,Fortis FY2022 AR p.273,
 Fortis,FY2022,BS,ppe,3832.32,Rs crore,Fortis FY2022 AR p.272,
@@ -313,7 +315,7 @@ Fortis,FY2025,PL,total_expenses,6764.83,Rs crore,Fortis FY2025 AR p.299,
 Fortis,FY2025,PL,total_income,7849.69,Rs crore,Fortis FY2025 AR p.299,
 Fortis,FY2025,BS,total_liabilities,4522.14,Rs crore,Fortis FY2025 AR p.298,
 Fortis,FY2025,PL,total_tax,197.66,Rs crore,Fortis FY2025 AR p.299,
-Max,FY2021,BS,borrowings_current,54.25,Rs crore,Max FY2021 AR p.224,RESTATED in FY2022 AR: 77.53
+Max,FY2021,BS,borrowings_current,77.53,Rs crore,"Max FY2022 AR p.261 (prior-year column, restated)",Restated value used (from FY2022 AR); originally reported 54.25
 Max,FY2021,BS,borrowings_noncurrent,842.82,Rs crore,Max FY2021 AR p.224,
 Max,FY2021,CF,capex_ppe,-118.42,Rs crore,Max FY2021 AR p.227,
 Max,FY2021,BS,cash,626.59,Rs crore,Max FY2021 AR p.224,
@@ -329,7 +331,7 @@ Max,FY2021,PL,finance_cost,179.46,Rs crore,Max FY2021 AR p.225,
 Max,FY2021,BS,lease_liab_current,11.07,Rs crore,Max FY2021 AR p.224,
 Max,FY2021,BS,lease_liab_noncurrent,169.99,Rs crore,Max FY2021 AR p.224,
 Max,FY2021,BS,other_bank_balances,26.33,Rs crore,Max FY2021 AR p.224,
-Max,FY2021,PL,other_income,114.74,Rs crore,Max FY2021 AR p.225,RESTATED in FY2022 AR: 111.44
+Max,FY2021,PL,other_income,111.44,Rs crore,"Max FY2022 AR p.262 (prior-year column, restated)",Restated value used (from FY2022 AR); originally reported 114.74
 Max,FY2021,PL,pat,-137.55,Rs crore,Max FY2021 AR p.225,
 Max,FY2021,BS,ppe,1522.71,Rs crore,Max FY2021 AR p.224,
 Max,FY2021,PL,revenue,2504.67,Rs crore,Max FY2021 AR p.225,
@@ -358,7 +360,7 @@ Max,FY2022,PL,finance_cost,100.87,Rs crore,Max FY2022 AR p.262,
 Max,FY2022,BS,lease_liab_current,16.56,Rs crore,Max FY2022 AR p.261,
 Max,FY2022,BS,lease_liab_noncurrent,170.17,Rs crore,Max FY2022 AR p.261,
 Max,FY2022,BS,other_bank_balances,190.17,Rs crore,Max FY2022 AR p.261,
-Max,FY2022,PL,other_income,127.36,Rs crore,Max FY2022 AR p.262,RESTATED in FY2023 AR: 122.27
+Max,FY2022,PL,other_income,122.27,Rs crore,"Max FY2023 AR p.351 (prior-year column, restated)",Restated value used (from FY2023 AR); originally reported 127.36
 Max,FY2022,PL,pat,605.05,Rs crore,Max FY2022 AR p.262,
 Max,FY2022,PL,pbt,738.9,Rs crore,Max FY2023 AR p.351 (prior-year column),Filled from next year's comparatives
 Max,FY2022,BS,ppe,1732.57,Rs crore,Max FY2022 AR p.261,
@@ -376,10 +378,10 @@ Max,FY2022,PL,total_tax,133.85,Rs crore,Max FY2022 AR p.262,
 Max,FY2023,BS,borrowings_current,68.24,Rs crore,Max FY2023 AR p.350,
 Max,FY2023,BS,borrowings_noncurrent,496.58,Rs crore,Max FY2023 AR p.350,
 Max,FY2023,CF,capex_ppe,-335.61,Rs crore,Max FY2023 AR p.353,
-Max,FY2023,BS,cash,42.75,Rs crore,Max FY2023 AR p.350,RESTATED in FY2024 AR: 1374.33
+Max,FY2023,BS,cash,1374.33,Rs crore,"Max FY2024 AR p.376 (prior-year column, restated)",Restated value used (from FY2024 AR); originally reported 42.75
 Max,FY2023,CF,cff,-288.56,Rs crore,Max FY2023 AR p.353,
-Max,FY2023,CF,cfi,-1187.01,Rs crore,Max FY2023 AR p.353,RESTATED in FY2024 AR: -102.32
-Max,FY2023,CF,cfo,1209.18,Rs crore,Max FY2023 AR p.353,RESTATED in FY2024 AR: 1284.13
+Max,FY2023,CF,cfi,-102.32,Rs crore,"Max FY2024 AR p.379 (prior-year column, restated)",Restated value used (from FY2024 AR); originally reported -1187.01
+Max,FY2023,CF,cfo,1284.13,Rs crore,"Max FY2024 AR p.379 (prior-year column, restated)",Restated value used (from FY2024 AR); originally reported 1209.18
 Max,FY2023,BS,cwip,206.55,Rs crore,Max FY2023 AR p.350,
 Max,FY2023,PL,dep_amort,232.19,Rs crore,Max FY2023 AR p.351,
 Max,FY2023,PL,employee_cost,809.35,Rs crore,Max FY2023 AR p.351,
@@ -387,7 +389,7 @@ Max,FY2023,PL,exceptional_items,0.0,Rs crore,Max FY2023 AR p.351,
 Max,FY2023,PL,finance_cost,83.86,Rs crore,Max FY2023 AR p.351,
 Max,FY2023,BS,lease_liab_current,16.26,Rs crore,Max FY2023 AR p.350,
 Max,FY2023,BS,lease_liab_noncurrent,107.88,Rs crore,Max FY2023 AR p.350,
-Max,FY2023,BS,other_bank_balances,1425.32,Rs crore,Max FY2023 AR p.350,RESTATED in FY2024 AR: 93.74
+Max,FY2023,BS,other_bank_balances,93.74,Rs crore,"Max FY2024 AR p.376 (prior-year column, restated)",Restated value used (from FY2024 AR); originally reported 1425.32
 Max,FY2023,PL,other_income,139.24,Rs crore,Max FY2023 AR p.351,
 Max,FY2023,PL,pat,1103.51,Rs crore,Max FY2023 AR p.351,
 Max,FY2023,PL,pbt,1063.72,Rs crore,Max FY2023 AR p.351,
@@ -496,7 +498,6 @@ Medanta,FY2022,PL,finance_cost,79.49,Rs crore,Medanta FY2023 AR p.138 (prior-yea
 Medanta,FY2022,BS,lease_liab_current,35.36,Rs crore,Medanta FY2023 AR p.138 (prior-year column),Filled from next year's comparatives
 Medanta,FY2022,BS,lease_liab_noncurrent,235.7,Rs crore,Medanta FY2023 AR p.138 (prior-year column),Filled from next year's comparatives
 Medanta,FY2022,PL,other_income,38.52,Rs crore,Medanta FY2023 AR p.138 (prior-year column),Filled from next year's comparatives
-Medanta,FY2022,PL,pat,196.2,Rs crore,Medanta FY2023 AR p.138 (prior-year column),Filled from next year's comparatives
 Medanta,FY2022,PL,pbt,280.56,Rs crore,Medanta FY2023 AR p.138 (prior-year column),Filled from next year's comparatives
 Medanta,FY2022,BS,ppe,1438.47,Rs crore,Medanta FY2023 AR p.138 (prior-year column),Filled from next year's comparatives
 Medanta,FY2022,PL,revenue,2167.3,Rs crore,Medanta FY2023 AR p.138 (prior-year column),Filled from next year's comparatives
@@ -522,7 +523,7 @@ Medanta,FY2023,BS,lease_liab_current,34.26,Rs crore,Medanta FY2023 AR p.138,
 Medanta,FY2023,BS,lease_liab_noncurrent,245.48,Rs crore,Medanta FY2023 AR p.138,
 Medanta,FY2023,BS,nci,0.0,Rs crore,Medanta FY2024 AR p.141 (prior-year column),Filled from next year's comparatives
 Medanta,FY2023,BS,other_bank_balances,510.86,Rs crore,Medanta FY2024 AR p.141 (prior-year column),Filled from next year's comparatives
-Medanta,FY2023,PL,other_income,64.91,Rs crore,Medanta FY2023 AR p.138,RESTATED in FY2024 AR: 49.29
+Medanta,FY2023,PL,other_income,49.29,Rs crore,"Medanta FY2024 AR p.141 (prior-year column, restated)",Restated value used (from FY2024 AR); originally reported 64.91
 Medanta,FY2023,PL,pat,326.08,Rs crore,Medanta FY2023 AR p.138,
 Medanta,FY2023,PL,pbt,449.29,Rs crore,Medanta FY2023 AR p.138,
 Medanta,FY2023,BS,ppe,1707.84,Rs crore,Medanta FY2023 AR p.138,
@@ -548,7 +549,7 @@ Medanta,FY2024,PL,exceptional_items,0.0,Rs crore,Medanta FY2025 AR p.144 (prior-
 Medanta,FY2024,PL,finance_cost,73.91,Rs crore,Medanta FY2024 AR p.141,
 Medanta,FY2024,BS,lease_liab_current,36.02,Rs crore,Medanta FY2024 AR p.141,
 Medanta,FY2024,BS,lease_liab_noncurrent,346.52,Rs crore,Medanta FY2024 AR p.141,
-Medanta,FY2024,BS,nci,0.0,Rs crore,Medanta FY2024 AR p.141,
+Medanta,FY2024,BS,nci,-0.03,Rs crore,Medanta FY2024 AR p.141,
 Medanta,FY2024,BS,other_bank_balances,750.68,Rs crore,Medanta FY2024 AR p.141,
 Medanta,FY2024,PL,other_income,74.66,Rs crore,Medanta FY2024 AR p.141,
 Medanta,FY2024,PL,pat,478.06,Rs crore,Medanta FY2024 AR p.141,
@@ -590,13 +591,13 @@ Medanta,FY2025,BS,total_equity,3387.51,Rs crore,Medanta FY2025 AR p.144,
 Medanta,FY2025,BS,total_equity_and_liabilities,4766.23,Rs crore,Medanta FY2025 AR p.144,
 Medanta,FY2025,PL,total_expenses,3074.26,Rs crore,Medanta FY2025 AR p.144,
 Medanta,FY2025,PL,total_income,3771.41,Rs crore,Medanta FY2025 AR p.144,
-Narayana,FY2021,BS,borrowings_current,21.23,Rs crore,Narayana FY2021 AR p.203,RESTATED in FY2022 AR: 113.68
+Narayana,FY2021,BS,borrowings_current,113.68,Rs crore,"Narayana FY2022 AR p.216 (prior-year column, restated)",Restated value used (from FY2022 AR); originally reported 21.23
 Narayana,FY2021,BS,borrowings_noncurrent,504.11,Rs crore,Narayana FY2021 AR p.203,
 Narayana,FY2021,CF,capex_ppe,-70.1,Rs crore,Narayana FY2021 AR p.207,
 Narayana,FY2021,BS,cash,110.73,Rs crore,Narayana FY2021 AR p.203,
-Narayana,FY2021,CF,cff,-198.43,Rs crore,Narayana FY2021 AR p.207,RESTATED in FY2022 AR: -193.64
+Narayana,FY2021,CF,cff,-193.64,Rs crore,"Narayana FY2022 AR p.219 (prior-year column, restated)",Restated value used (from FY2022 AR); originally reported -198.43
 Narayana,FY2021,CF,cfi,-112.99,Rs crore,Narayana FY2021 AR p.207,
-Narayana,FY2021,CF,cfo,309.05,Rs crore,Narayana FY2021 AR p.207,RESTATED in FY2022 AR: 304.27
+Narayana,FY2021,CF,cfo,304.27,Rs crore,"Narayana FY2022 AR p.219 (prior-year column, restated)",Restated value used (from FY2022 AR); originally reported 309.05
 Narayana,FY2021,BS,current_investments,110.01,Rs crore,Narayana FY2021 AR p.203,
 Narayana,FY2021,BS,cwip,18.26,Rs crore,Narayana FY2021 AR p.203,
 Narayana,FY2021,PL,dep_amort,183.53,Rs crore,Narayana FY2021 AR p.204,
@@ -609,8 +610,8 @@ Narayana,FY2021,BS,nci,0.54,Rs crore,Narayana FY2021 AR p.203,
 Narayana,FY2021,BS,other_bank_balances,21.32,Rs crore,Narayana FY2021 AR p.203,
 Narayana,FY2021,PL,other_income,28.18,Rs crore,Narayana FY2021 AR p.204,
 Narayana,FY2021,PL,pat,-14.29,Rs crore,Narayana FY2022 AR p.217 (prior-year column),Filled from next year's comparatives
-Narayana,FY2021,PL,pat_owners,-14.3,Rs crore,Narayana FY2022 AR p.217 (prior-year column),Filled from next year's comparatives
-Narayana,FY2021,PL,pbt,-56.07,Rs crore,Narayana FY2022 AR p.217 (prior-year column),Filled from next year's comparatives
+Narayana,FY2021,PL,pat_owners,-14.3,Rs crore,Narayana FY2021 AR p.204,
+Narayana,FY2021,PL,pbt,-56.07,Rs crore,Narayana FY2021 AR p.204,
 Narayana,FY2021,BS,ppe,1643.8,Rs crore,Narayana FY2021 AR p.203,
 Narayana,FY2021,PL,revenue,2582.35,Rs crore,Narayana FY2021 AR p.204,
 Narayana,FY2021,PL,share_of_associates,-6.84,Rs crore,Narayana FY2021 AR p.204,
@@ -693,7 +694,7 @@ Narayana,FY2024,CF,cfo,1066.6,Rs crore,Narayana FY2024 AR p.226,
 Narayana,FY2024,BS,current_investments,839.69,Rs crore,Narayana FY2024 AR p.222,
 Narayana,FY2024,BS,cwip,514.14,Rs crore,Narayana FY2024 AR p.222,
 Narayana,FY2024,PL,dep_amort,242.14,Rs crore,Narayana FY2024 AR p.223,
-Narayana,FY2024,PL,employee_cost,1004.3,Rs crore,Narayana FY2024 AR p.223,RESTATED in FY2025 AR: 982.3
+Narayana,FY2024,PL,employee_cost,982.3,Rs crore,"Narayana FY2025 AR p.239 (prior-year column, restated)",Restated value used (from FY2025 AR); originally reported 1004.3
 Narayana,FY2024,PL,exceptional_items,0.0,Rs crore,Narayana FY2024 AR p.223,
 Narayana,FY2024,PL,finance_cost,96.88,Rs crore,Narayana FY2024 AR p.223,
 Narayana,FY2024,BS,lease_liab_current,33.39,Rs crore,Narayana FY2024 AR p.222,
@@ -705,14 +706,14 @@ Narayana,FY2024,PL,pat,789.62,Rs crore,Narayana FY2024 AR p.223,
 Narayana,FY2024,PL,pat_owners,789.26,Rs crore,Narayana FY2024 AR p.223,
 Narayana,FY2024,PL,pbt,888.53,Rs crore,Narayana FY2024 AR p.223,
 Narayana,FY2024,BS,ppe,2198.36,Rs crore,Narayana FY2024 AR p.222,
-Narayana,FY2024,PL,revenue,5018.25,Rs crore,Narayana FY2024 AR p.223,RESTATED in FY2025 AR: 4890.21
+Narayana,FY2024,PL,revenue,4890.21,Rs crore,"Narayana FY2025 AR p.239 (prior-year column, restated)",Restated value used (from FY2025 AR); originally reported 5018.25
 Narayana,FY2024,PL,share_of_associates,0.0,Rs crore,Narayana FY2024 AR p.223,
 Narayana,FY2024,BS,total_assets,5624.58,Rs crore,Narayana FY2024 AR p.222,
 Narayana,FY2024,BS,total_current_assets,1946.06,Rs crore,Narayana FY2024 AR p.222,
 Narayana,FY2024,BS,total_current_liabilities,1110.38,Rs crore,Narayana FY2024 AR p.222,
 Narayana,FY2024,BS,total_equity,2885.09,Rs crore,Narayana FY2024 AR p.222,
 Narayana,FY2024,BS,total_equity_and_liabilities,5624.58,Rs crore,Narayana FY2024 AR p.222,
-Narayana,FY2024,PL,total_income,5093.44,Rs crore,Narayana FY2024 AR p.223,RESTATED in FY2025 AR: 4964.97
+Narayana,FY2024,PL,total_income,4964.97,Rs crore,"Narayana FY2025 AR p.239 (prior-year column, restated)",Restated value used (from FY2025 AR); originally reported 5093.44
 Narayana,FY2024,PL,total_tax,98.9,Rs crore,Narayana FY2024 AR p.223,
 Narayana,FY2025,BS,borrowings_current,246.87,Rs crore,Narayana FY2025 AR p.238,
 Narayana,FY2025,BS,borrowings_noncurrent,1966.48,Rs crore,Narayana FY2025 AR p.238,

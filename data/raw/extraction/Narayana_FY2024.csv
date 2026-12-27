@@ -11,6 +11,7 @@ Narayana,FY2024,PL,exceptional_items,0.0,0.0,Rs crore,223,Exceptional item (G)
 Narayana,FY2024,PL,pbt,888.53,751.58,Rs crore,223,Profit before tax (J) = (H+I)                                                             
 Narayana,FY2024,PL,total_tax,98.9,145.01,Rs crore,223,Total tax expense (K)                                                                     
 Narayana,FY2024,PL,pat,789.62,606.57,Rs crore,223,Net Profit for the year (L) = (J-K)                                                       
+Narayana,FY2024,PL,pat_after_tax,,,million,223,NOT FOUND - enter manually
 Narayana,FY2024,PL,pat_owners,789.26,606.25,Rs crore,223,Owners of the Company                                                                     
 Narayana,FY2024,BS,ppe,2198.36,1922.75,Rs crore,222,"Property, plant and equipment                                                             "
 Narayana,FY2024,BS,cwip,514.14,259.2,Rs crore,222,Capital work-in-progress                                                                  

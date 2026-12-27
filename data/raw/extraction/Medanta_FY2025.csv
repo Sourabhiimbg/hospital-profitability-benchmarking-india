@@ -10,7 +10,8 @@ Medanta,FY2025,PL,share_of_associates,,,million,144,NOT FOUND - enter manually
 Medanta,FY2025,PL,exceptional_items,49.9,0.0,Rs crore,144,Exceptional item                                                                   36     
 Medanta,FY2025,PL,pbt,647.26,627.1,Rs crore,144,Profit before tax                                                                         
 Medanta,FY2025,PL,total_tax,,,million,144,NOT FOUND - enter manually
-Medanta,FY2025,PL,pat,481.32,478.06,Rs crore,144,Profit after tax (A)                                                                      
+Medanta,FY2025,PL,pat,,,million,144,NOT FOUND - enter manually
+Medanta,FY2025,PL,pat_after_tax,481.32,478.06,Rs crore,144,Profit after tax (A)                                                                      
 Medanta,FY2025,PL,pat_owners,,,million,144,NOT FOUND - enter manually
 Medanta,FY2025,BS,ppe,1975.26,1812.93,Rs crore,144,"Property, plant and equipment                                                      6      "
 Medanta,FY2025,BS,cwip,528.52,386.28,Rs crore,144,Capital work-in-progress                                                           6      

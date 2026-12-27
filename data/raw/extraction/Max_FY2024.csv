@@ -11,6 +11,7 @@ Max,FY2024,PL,exceptional_items,,,lakh,377,NOT FOUND - enter manually
 Max,FY2024,PL,pbt,1365.32,1063.72,Rs crore,377,V      Profit before tax (I-IV)                                                           
 Max,FY2024,PL,total_tax,307.68,-39.79,Rs crore,377,Total tax expenses                                                                        
 Max,FY2024,PL,pat,1057.64,1103.51,Rs crore,377,VII Profit for the year (V-VI)                                                            
+Max,FY2024,PL,pat_after_tax,,,lakh,377,NOT FOUND - enter manually
 Max,FY2024,PL,pat_owners,,,lakh,377,NOT FOUND - enter manually
 Max,FY2024,BS,ppe,2578.2,1829.22,Rs crore,376,"Property, plant and equipment                                                             "
 Max,FY2024,BS,cwip,445.25,206.55,Rs crore,376,Capital work-in-progress                                                                  
@@ -31,4 +32,4 @@ Max,FY2024,BS,total_equity_and_liabilities,11999.94,10101.85,Rs crore,376,TOTAL 
 Max,FY2024,CF,cfo,1121.8,1284.13,Rs crore,379,Net cash generated from operating activities (A)                                          
 Max,FY2024,CF,cfi,-1285.45,-102.32,Rs crore,379,Net cash flows used in investing activities (B)                                           
 Max,FY2024,CF,cff,-263.74,-288.56,Rs crore,379,Net cash flows used in financing activities (C)                                           
-Max,FY2024,CF,capex_ppe,-785.95,-335.61,Rs crore,379,"LOOSE: Payment for purchase of property, plant and equipment, investment property, intangi"
+Max,FY2024,CF,capex_ppe,-785.95,-335.61,Rs crore,379,"Payment for purchase of property, plant and equipment, investment property, intangible    "

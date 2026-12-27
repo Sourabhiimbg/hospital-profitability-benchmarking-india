@@ -11,6 +11,7 @@ Narayana,FY2022,PL,exceptional_items,0.0,0.0,Rs crore,217,Exceptional item (G)
 Narayana,FY2022,PL,pbt,429.78,-56.07,Rs crore,217,Profit / (loss) before tax (J) = (H+I)                                                    
 Narayana,FY2022,PL,total_tax,87.66,-41.77,Rs crore,217,Total tax expense (K)                                                                     
 Narayana,FY2022,PL,pat,342.12,-14.29,Rs crore,217,Net Profit / (loss) for the year (L) = (J-K)                                              
+Narayana,FY2022,PL,pat_after_tax,,,million,217,NOT FOUND - enter manually
 Narayana,FY2022,PL,pat_owners,341.93,-14.3,Rs crore,217,Owners of the Company                                                                     
 Narayana,FY2022,BS,ppe,1706.64,1643.8,Rs crore,216,"Property, plant and equipment                                                             "
 Narayana,FY2022,BS,cwip,62.72,18.26,Rs crore,216,Capital work-in-progress                                                                  

@@ -11,6 +11,7 @@ Max,FY2022,PL,exceptional_items,-9.03,-233.7,Rs crore,262,VI      Exceptional it
 Max,FY2022,PL,pbt,,,lakh,262,NOT FOUND - enter manually
 Max,FY2022,PL,total_tax,133.85,45.85,Rs crore,262,Total tax expenses                                                                        
 Max,FY2022,PL,pat,605.05,-137.55,Rs crore,262,XI      Profit/(Loss) for the year (IX+X)                                                 
+Max,FY2022,PL,pat_after_tax,,,lakh,262,NOT FOUND - enter manually
 Max,FY2022,PL,pat_owners,,,lakh,262,NOT FOUND - enter manually
 Max,FY2022,BS,ppe,1732.57,1522.71,Rs crore,261,"Property, plant and equipment                                                             "
 Max,FY2022,BS,cwip,104.73,26.72,Rs crore,261,Capital work-in-progress                                                                  

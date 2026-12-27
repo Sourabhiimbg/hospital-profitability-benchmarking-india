@@ -10,7 +10,8 @@ Apollo,FY2025,PL,share_of_associates,33.0,18.0,Rs crore,157,Share of net profit 
 Apollo,FY2025,PL,exceptional_items,0.0,1.9,Rs crore,157,Exceptional Items (Refer note 60)                                                         
 Apollo,FY2025,PL,pbt,2039.1,1380.5,Rs crore,157,Profit before taxes                                                                       
 Apollo,FY2025,PL,total_tax,534.0,445.5,Rs crore,157,Total tax expenses                                                                        
-Apollo,FY2025,PL,pat,1505.1,935.0,Rs crore,157,Profit after tax                                                                          
+Apollo,FY2025,PL,pat,,,million,157,NOT FOUND - enter manually
+Apollo,FY2025,PL,pat_after_tax,1505.1,935.0,Rs crore,157,Profit after tax                                                                          
 Apollo,FY2025,PL,pat_owners,1445.9,898.6,Rs crore,157,Owners of the Company                                                                     
 Apollo,FY2025,BS,ppe,7350.4,6566.2,Rs crore,157,"(a) Property, plant and equipment                                                         "
 Apollo,FY2025,BS,cwip,771.0,844.7,Rs crore,157,(c) Capital work-in-progress                                                             5
@@ -31,4 +32,4 @@ Apollo,FY2025,BS,total_equity_and_liabilities,20657.4,16753.1,Rs crore,157,Total
 Apollo,FY2025,CF,cfo,2136.4,1920.2,Rs crore,159,Net cash generated from operating activities (A)                                          
 Apollo,FY2025,CF,cfi,-3380.6,-1537.2,Rs crore,159,Net cash used in Investing Activities (B)                                                 
 Apollo,FY2025,CF,cff,1316.8,-311.1,Rs crore,159,Net cash generated from/(used) in Financing Activities (C)                                
-Apollo,FY2025,CF,capex_ppe,-1712.7,-1136.8,Rs crore,159,"LOOSE: Purchase of property, plant and equipment, Capital work-in-progress and            "
+Apollo,FY2025,CF,capex_ppe,-1712.7,-1136.8,Rs crore,159,"Purchase of property, plant and equipment, Capital work-in-progress and                   "

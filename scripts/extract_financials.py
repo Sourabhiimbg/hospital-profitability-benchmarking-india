@@ -31,7 +31,7 @@ def unit_factor(txt):
     if u.startswith("lak") or u.startswith("lac"): return 0.01, "lakh"
     if u.startswith("mill"): return 0.1, "million"
     return 1.0, "crore"
-END = r"(\s*\([^)]*\))?(\s*=\s*\([^)]*\))?(\s{2,}|\s*$)"
+END = r"(\s*\((?![\d,.\s-]+\))[^)]*\))?(\s*=\s*\([^)]*\))?(\s{2,}|\s*$)"   # a bracketed label note, but never a bracketed (negative) number
 SPEC = [
  ("revenue","PL",r"revenue from operations",1), ("other_income","PL",r"other income",1),
  ("total_income","PL",r"total income",1), ("employee_cost","PL",r"employee benefits? expenses?",1),
@@ -40,8 +40,9 @@ SPEC = [
  ("exceptional_items","PL",r"exceptional (items?|\(loss\)\s*/\s*gain|gain\s*/\s*\(loss\)|item|gain|loss|income|\(?expense\)?s?)",1),
  ("pbt","PL",r"profit\s*(/\s*\(loss\)\s*)?before tax(es)?",1),
  ("total_tax","PL",r"(total )?tax expenses?|total income tax expenses?",1),
- ("pat","PL",r"(net )?profit\s*(/\s*\(loss\)\s*)?(after tax|for the year)",1),
- ("pat_owners","PL",r"(equity holders|owners) of the (company|parent)",1),
+ ("pat","PL",r"(net )?profit\s*(/\s*\(loss\)\s*)?for the year",1),
+ ("pat_after_tax","PL",r"(net )?profit\s*(/\s*\(loss\)\s*)?after tax",1),
+ ("pat_owners","PL",r"(equity holders|owners) of the (company|parent)",-1),
  ("ppe","BS",r"property,? plant and equipment",1), ("cwip","BS",r"capital work[- ]in[- ]progress",1),
  ("total_current_assets","BS",r"total current assets",1), ("total_assets","BS",r"total assets",1),
  ("cash","BS",r"cash and cash equivalents",1), ("other_bank_balances","BS",r"(other )?bank balances other than[^\n]{0,40}?",1),
@@ -57,9 +58,20 @@ SPEC = [
  ("capex_ppe","CF",r"(payments? for |purchase of |acquisition of |expenditure on )[^\n]{0,30}?property,? plant and equipment[^\n]{0,120}?",1),
 ]
 PREFIX = re.compile(r"^\s*((\(?[ivxlIVXL]{1,5}\)|[ivxlIVXL]{1,5}\.?|\(?[a-zA-Z]\)|\d{1,2}[.)]|[A-H])\s+)+")
+LIGATURES = {"\ufb01": "fi", "\ufb02": "fl", "\ufb00": "ff", "\ufb03": "ffi", "\ufb04": "ffl"}
 def norm(ln):
-    return PREFIX.sub("", ln.strip()).strip()
+    for a, b in LIGATURES.items(): ln = ln.replace(a, b)
+    s = PREFIX.sub("", ln.strip()).strip()
+    s = re.sub(r"^\(loss\)\s*/\s*profit", "profit", s, flags=re.I)       # '(Loss)/ profit for the year' -> 'profit for the year'
+    s = re.sub(r"^profit\s*/\s*\(loss\)", "profit", s, flags=re.I)       # 'Profit/(loss) before tax' -> 'profit before tax'
+    s = re.sub(r"^loss (for the year|before tax|after tax)", r"profit \1", s, flags=re.I)
+    return s
 def find(lines, rx, occ, loose=False):
+    if occ == -1:   # owners' share of profit: first match after a 'profit ... attributable to' heading
+        for i, ln in enumerate(lines):
+            if re.search(r"profit[^\n]{0,40}attributable to", norm(ln), re.I) and not re.search(r"comprehensive", ln, re.I):
+                return find(lines[i + 1:], rx, 1, loose)
+        occ = 1
     hits = 0
     full = re.compile("^" + rx + END, re.I)
     for ln in lines:

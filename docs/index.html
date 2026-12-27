@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en" data-repo="https://github.com/YOUR-GITHUB-USERNAME/hospital-profitability-benchmarking-india">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hospital Profitability Benchmarking, India FY2021–FY2025</title>
+<meta name="description" content="Case study: profitability, returns, growth, operations and leverage of five listed Indian hospital chains, FY2021–FY2025.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Schibsted+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23D6112A'/%3E%3Cpath d='M13 7h6v6h6v6h-6v6h-6v-6H7v-6h6z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" aria-hidden="true"></div>
+
+<nav class="nav" aria-label="Sections"><div class="wrap">
+  <strong>Hospital Benchmarks</strong>
+  <div class="navlinks">
+    <a href="#scope">Scope</a><a href="#snapshot">Snapshot</a><a href="#profitability">Profitability</a><a href="#returns">Returns</a><a href="#growth">Growth</a><a href="#operations">Operations</a><a href="#leverage">Leverage</a><a href="#payer">Payer mix</a><a href="#hypotheses">Hypotheses</a><a href="#method">Method</a><a href="#tools">Downloads</a>
+  </div>
+  <a class="btn" href="#finding">Key finding</a>
+</div></nav>
+
+<main id="main">
+<!-- a) Hero -->
+<section class="hero band"><div class="wrap">
+  <div class="hero-copy">
+    <p class="eyebrow" data-v="eyebrow">…</p>
+    <h1>India's biggest hospital chain is not the most <span class="mark">profitable</span>, and the highest margin is not the highest return</h1>
+    <p class="lead" data-v="heroLead">…</p>
+    <a class="btn" href="#snapshot">See the comparison</a>
+  </div>
+  <figure class="panel"><h3>FY2025: size, margin, return</h3><small>Leader in each measure highlighted. Consolidated annual reports.</small>
+    <div class="bars" id="hero-bars"></div>
+  </figure>
+</div></section>
+
+<div class="ticker"><div class="wrap" id="ticker"></div></div>
+
+<!-- a) FY2025 KPI cards (scroll sequence) -->
+<section class="deep band fly" id="kpis" aria-labelledby="kpis-h"><div class="stage"><div class="wrap">
+  <div class="head"><h2 id="kpis-h">FY2025 in four numbers</h2><p class="lead">Scale, margin and price point one way. Return points another.</p></div>
+  <dl class="tiles">
+    <div class="tile" style="--x:5%;--y:7%;--mx:5%;--my:3%"><dt>Largest revenue</dt><dd data-v="t1">…</dd><span data-v="t1s">…</span></div>
+    <div class="tile" style="--x:74%;--y:10%;--mx:52%;--my:8%"><dt>Highest EBITDA margin</dt><dd data-v="t2">…</dd><span data-v="t2s">…</span></div>
+    <div class="tile" style="--x:7%;--y:56%;--mx:5%;--my:62%"><dt>Highest ARPOB</dt><dd data-v="t3">…</dd><span data-v="t3s">…</span></div>
+    <div class="tile" style="--x:72%;--y:58%;--mx:52%;--my:66%"><dt>Highest ROCE</dt><dd data-v="t4">…</dd><span data-v="t4s">…</span></div>
+    <div class="tile big"><dt>ARPOB vs ROCE, all chains</dt><dd data-v="bigStat">…</dd><span data-v="bigSub">…</span></div>
+  </dl>
+  </div><div class="final" aria-hidden="true"><strong data-v="bigStat">…</strong><p data-v="bigFinal">…</p></div>
+</div></section>
+
+<!-- b) Question and scope -->
+<section class="band" id="scope" aria-labelledby="scope-h"><div class="wrap">
+  <div class="head rise"><h2 id="scope-h">The question and the scope</h2>
+    <p class="lead">Which listed Indian hospital chain combines profitability, efficiency, growth and financial stability best, and what explains the gaps between them?</p></div>
+  <ol class="rows">
+    <li class="rise"><h3>Chains</h3><p data-v="scopeChains">…</p><span class="tag" data-v="scopeChainsTag">…</span></li>
+    <li class="rise"><h3>Period</h3><p data-v="scopePeriod">…</p><span class="tag" data-v="scopePeriodTag">…</span></li>
+    <li class="rise"><h3>Basis</h3><p>Consolidated, audited annual reports. Where a later report restated a year, the restated figure is used. Exceptional items are kept out of EBITDA.</p><span class="tag">Audited</span></li>
+    <li class="rise"><h3>Units</h3><p>Amounts in ₹ crore unless stated. Margins and returns in %, leverage and coverage in times (x). ND means not disclosed.</p><span class="tag">₹ crore</span></li>
+  </ol>
+</div></section>
+
+<!-- c) FY2025 snapshot -->
+<section class="deep band" id="snapshot" aria-labelledby="snap-h"><div class="wrap">
+  <div class="head rise"><h2 id="snap-h">FY2025 snapshot</h2><p class="lead">The main measures side by side. Select a column heading to sort; the best value in each column is highlighted.</p></div>
+  <div class="scroll rise"><table id="snapshot-table">
+    <caption>FY2025, consolidated. ₹ crore unless stated. ND = not disclosed.</caption>
+    <thead></thead><tbody></tbody></table></div>
+</div></section>
+
+<div class="charts-zone">
+<div class="chipbar" role="group" aria-label="Show or hide companies in the trend charts"><div class="wrap" id="chips"><span class="chiplabel">Show</span></div></div>
+
+<!-- d) Profitability -->
+<section class="band" id="profitability" aria-labelledby="prof-h"><div class="wrap">
+  <div class="head rise"><h2 id="prof-h">Profitability</h2><p class="lead">How much of each rupee of revenue each chain keeps. Pick any measure for the main chart; the company buttons above apply to every trend chart.</p></div>
+  <div class="stack">
+    <figure class="chart wide rise">
+      <div class="chart-head"><div><h3 id="main-title">EBITDA margin</h3><small id="main-unit">%</small></div>
+        <label class="pick">Measure <select id="metric-select"></select></label></div>
+      <div class="canvas"><canvas id="c-main" role="img" aria-labelledby="main-title"></canvas></div>
+    </figure>
+    <div class="grid2">
+      <figure class="chart rise"><h3 id="pat-h">Reported vs adjusted PAT margin</h3><small>% of revenue. Solid = adjusted; dashed = Max as reported.</small>
+        <div class="canvas"><canvas id="c-pat" role="img" aria-labelledby="pat-h"></canvas></div></figure>
+      <div class="note rise"><h3>Why adjust Max FY2023?</h3>
+        <p>Max booked a one-time deferred tax credit of <strong data-v="maxCredit">…</strong> in FY2023. It lifted reported PAT margin to <strong data-v="maxRep">…</strong>. Without it the margin is <strong data-v="maxAdj">…</strong>, in line with the years around it.</p>
+        <p>Adjusted PAT removes only this item. For every other company-year, adjusted and reported PAT are the same.</p></div>
+    </div>
+  </div>
+</div></section>
+
+<!-- e) Returns and DuPont -->
+<section class="deep band" id="returns" aria-labelledby="ret-h"><div class="wrap">
+  <div class="head rise"><h2 id="ret-h">Returns and the DuPont trade-off</h2><p class="lead">Margin is only half of return. ROCE = EBIT margin × capital turnover (revenue ÷ average capital employed).</p></div>
+  <div class="stack">
+    <div class="grid2">
+      <figure class="chart rise"><h3 id="roce-h">ROCE</h3><small>EBIT ÷ average capital employed, %. FY2021 has no opening balance.</small>
+        <div class="canvas"><canvas id="c-roce" role="img" aria-labelledby="roce-h"></canvas></div></figure>
+      <figure class="chart rise"><h3 id="roe-h">ROE</h3><small>PAT ÷ average equity, %.</small>
+        <div class="canvas"><canvas id="c-roe" role="img" aria-labelledby="roe-h"></canvas></div></figure>
+    </div>
+    <div class="grid2">
+      <figure class="chart rise"><h3 id="sc1-h">ARPOB vs EBITDA margin</h3><small data-v="sc1Cap">…</small>
+        <div class="canvas"><canvas id="c-sc1" role="img" aria-labelledby="sc1-h"></canvas></div></figure>
+      <figure class="chart rise"><h3 id="sc2-h">ARPOB vs ROCE</h3><small data-v="sc2Cap">…</small>
+        <div class="canvas"><canvas id="c-sc2" role="img" aria-labelledby="sc2-h"></canvas></div></figure>
+    </div>
+    <div class="grid2">
+      <div class="note rise"><h3>Premium pricing lifts margins but needs heavier capital</h3>
+        <p data-v="dupontText1">…</p><p data-v="dupontText2">…</p></div>
+      <div class="scroll rise"><table id="dupont-table"><caption>FY2025 DuPont split: EBIT margin × capital turnover = ROCE</caption><thead></thead><tbody></tbody></table></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="band" id="finding" aria-labelledby="find-h"><div class="wrap"><div class="finding rise">
+  <div class="side"><strong data-v="findStat">…</strong><p data-v="findSub">…</p></div>
+  <div><h2 id="find-h">The best returns came from the cheapest beds</h2><p class="lead" data-v="findText">…</p><a class="btn" href="#hypotheses">See the hypothesis tests</a></div>
+</div></div></section>
+
+<!-- f) Growth -->
+<section class="deep band" id="growth" aria-labelledby="gro-h"><div class="wrap">
+  <div class="head rise"><h2 id="gro-h">Growth</h2><p class="lead">Every chain grew strongly. The pace of the first year is flattered by the COVID-hit FY2021 base, so CAGR is shown from both FY2021 and FY2022.</p></div>
+  <div class="stack">
+    <div class="grid2">
+      <figure class="chart rise"><h3 id="rev-h">Revenue</h3><small>₹ crore, consolidated.</small>
+        <div class="canvas"><canvas id="c-rev" role="img" aria-labelledby="rev-h"></canvas></div></figure>
+      <figure class="chart rise"><h3 id="yoy-h">Revenue growth, year on year</h3><small>%. FY2022 is a COVID base effect: patient volumes returned after the FY2021 lockdowns.</small>
+        <div class="canvas"><canvas id="c-yoy" role="img" aria-labelledby="yoy-h"></canvas></div></figure>
+    </div>
+    <figure class="chart wide rise"><h3 id="cagr-h">Revenue CAGR</h3><small>% a year. Solid = FY2021–FY2025 (4 years); light = FY2022–FY2025 (3 years, excludes the COVID base).</small>
+      <div class="canvas"><canvas id="c-cagr" role="img" aria-labelledby="cagr-h"></canvas></div></figure>
+  </div>
+</div></section>
+
+<!-- g) Operations -->
+<section class="band" id="operations" aria-labelledby="ops-h"><div class="wrap">
+  <div class="head rise"><h2 id="ops-h">Hospital operations</h2><p class="lead">How full the beds are, what each occupied bed earns per day, and how long patients stay.</p></div>
+  <div class="stack">
+    <div class="grid3">
+      <figure class="chart rise"><h3 id="occ-h">Occupancy</h3><small>% of operational beds.</small>
+        <div class="canvas"><canvas id="c-occ" role="img" aria-labelledby="occ-h"></canvas></div></figure>
+      <figure class="chart rise"><h3 id="arpob-h">ARPOB</h3><small>₹ per occupied bed per day.</small>
+        <div class="canvas"><canvas id="c-arpob" role="img" aria-labelledby="arpob-h"></canvas></div></figure>
+      <figure class="chart rise"><h3 id="alos-h">ALOS</h3><small>Average length of stay, days.</small>
+        <div class="canvas"><canvas id="c-alos" role="img" aria-labelledby="alos-h"></canvas></div></figure>
+    </div>
+    <div class="note rise"><p><strong>Comparability.</strong> <span data-v="occNote">…</span> Medanta reports occupancy on average census beds, so its figure is not fully comparable. ARPOB definitions also differ slightly by chain (inpatient only vs inpatient and outpatient).</p></div>
+  </div>
+</div></section>
+
+<!-- h) Leverage and cash -->
+<section class="deep band" id="leverage" aria-labelledby="lev-h"><div class="wrap">
+  <div class="head rise"><h2 id="lev-h">Leverage and cash</h2><p class="lead">Gross debt is borrowings only. Ind AS 116 lease liabilities are kept out of debt and shown separately.</p></div>
+  <div class="stack">
+    <div class="grid2">
+      <figure class="chart rise"><h3 id="de-h">Debt to equity</h3><small>Gross debt ÷ total equity, x.</small>
+        <div class="canvas"><canvas id="c-de" role="img" aria-labelledby="de-h"></canvas></div></figure>
+      <figure class="chart rise"><h3 id="nde-h">Net debt to EBITDA</h3><small>x. Below zero = more cash than debt.</small>
+        <div class="canvas"><canvas id="c-nde" role="img" aria-labelledby="nde-h"></canvas></div></figure>
+      <figure class="chart rise"><h3 id="icr-h">Interest cover</h3><small>EBIT ÷ finance cost, x. Finance cost includes lease interest, so cover is conservative.</small>
+        <div class="canvas"><canvas id="c-icr" role="img" aria-labelledby="icr-h"></canvas></div></figure>
+      <figure class="chart rise"><h3 id="cc-h">Cash conversion, from FY2022</h3><small>Operating cash flow ÷ PAT, x. FY2021 is left out: PAT was tiny or negative, so the ratio is meaningless.</small>
+        <div class="canvas"><canvas id="c-cc" role="img" aria-labelledby="cc-h"></canvas></div></figure>
+    </div>
+    <div class="note rise"><p data-v="levNote">…</p></div>
+  </div>
+</div></section>
+</div><!-- /charts-zone -->
+
+<!-- i) Payer mix -->
+<section class="band" id="payer" aria-labelledby="pay-h"><div class="wrap">
+  <div class="head rise"><h2 id="pay-h">Payer mix, FY2025</h2><p class="lead">Who pays the hospital bill. Only FY2025 is disclosed consistently, in Q4 investor presentations.</p></div>
+  <div class="stack">
+    <figure class="chart wide rise"><h3 id="payer-h">Share of revenue by payer</h3><small>% of the base each company reports (see table).</small>
+      <div class="canvas"><canvas id="c-payer" role="img" aria-labelledby="payer-h"></canvas></div></figure>
+    <div class="note rise"><p><strong>Read with care.</strong> Each chain reports payer mix on its own base (inpatient, operating or total revenue) and groups payers differently: PSU patients count as government at some chains and insurance at others; Medanta includes international patients in cash. Compare the shape, not small gaps.</p></div>
+    <div class="scroll rise"><table id="payer-table"><caption>FY2025 payer mix and the basis each company uses, %.</caption><thead></thead><tbody></tbody></table></div>
+  </div>
+</div></section>
+
+<!-- j) Hypotheses -->
+<section class="deep band" id="hypotheses" aria-labelledby="hyp-h"><div class="wrap">
+  <div class="head rise"><h2 id="hyp-h">Hypotheses H1–H6, tested</h2><p class="lead">Pearson and Spearman correlations on the company-year panel, recomputed for this site from the clean data.</p></div>
+  <div class="hyps" id="hyp-cards"></div>
+  <div class="note rise caveat"><p><strong>Exploratory, not proof.</strong> The sample is small and the same five companies repeat across years, so observations are not independent and p-values are optimistic. Correlation is not causation; read these as patterns to investigate.</p></div>
+</div></section>
+
+<!-- k) Methodology -->
+<section class="band" id="method" aria-labelledby="meth-h"><div class="wrap">
+  <div class="head rise"><h2 id="meth-h">Methodology and data quality</h2></div>
+  <ol class="rows">
+    <li class="rise"><h3>Collect</h3><p>Annual reports FY2021–FY2025 for each chain; Medanta's IPO prospectus (RHP) for FY2021, before it listed in November 2022; Q4 investor presentations for beds, occupancy, ARPOB, ALOS and payer mix.</p><span class="tag">Public filings</span></li>
+    <li class="rise"><h3>Extract and check</h3><p data-v="methExtract">…</p><span class="tag">Python</span></li>
+    <li class="rise"><h3>Clean</h3><p>Consolidated basis only. Restated figures used where a later report restated a year. Exceptional items removed from EBITDA. Ind AS 116 lease liabilities kept out of debt and shown separately. Max FY2023 PAT adjusted for a one-time tax credit.</p><span class="tag">pandas</span></li>
+    <li class="rise"><h3>Analyse</h3><p>Margins, ROCE and ROE on average balances, leverage, cash conversion, growth and CAGR; Pearson and Spearman tests for hypotheses H1–H6.</p><span class="tag">pandas · scipy</span></li>
+    <li class="rise"><h3>Validate in SQL</h3><p data-v="methSql">…</p><span class="tag">SQLite</span></li>
+  </ol>
+  <div class="note rise limits"><h3>Limitations</h3><ul>
+    <li data-v="limitSample">…</li>
+    <li>FY2021 is distorted by COVID; several ratios exclude it.</li>
+    <li>Operating KPIs and payer mix come from investor decks, with definitions that differ by chain.</li>
+    <li>Consolidated figures include non-hospital businesses (for example Apollo's pharmacy and retail health arms).</li>
+    <li>Correlations describe patterns; they do not prove cause.</li>
+  </ul></div>
+</div></section>
+
+<!-- l) Tools and downloads -->
+<section class="deep band" id="tools" aria-labelledby="tools-h"><div class="wrap">
+  <div class="head rise"><h2 id="tools-h">Tools and downloads</h2><p class="lead">Everything is reproducible from the GitHub repository.</p></div>
+  <div class="toolrow rise">
+    <div class="toolcard"><h3>Python</h3><p>pandas for cleaning and KPIs, scipy for the hypothesis tests, matplotlib for notebook charts.</p></div>
+    <div class="toolcard"><h3>SQL</h3><p>SQLite database with a schema, analysis queries and a <code>v_kpis</code> view rebuilt from the raw tables.</p></div>
+    <div class="toolcard"><h3>Excel</h3><p>Source log tracing every figure to a document and page, data dictionary and tie-out review.</p></div>
+  </div>
+  <div class="links rise" id="downloads"></div>
+</div></section>
+</main>
+
+<!-- m) Footer -->
+<footer class="deep"><div class="wrap">
+  <div><h3>Hospital Profitability Benchmarking, India</h3><p>Sourabh Pandey, MBA, IIM Bodh Gaya. Educational analysis using public data; not investment advice.</p><p class="small" data-v="generated">…</p></div>
+  <div><a href="#snapshot">Snapshot</a><a href="#hypotheses">Hypotheses</a><a href="#method">Method</a></div>
+  <div><a href="https://www.linkedin.com/in/YOUR-LINKEDIN" id="linkedin">LinkedIn</a><a href="#" id="github-link">GitHub</a></div>
+</div></footer>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.5.1/dist/chart.umd.min.js" integrity="sha384-jb8JQMbMoBUzgWatfe6COACi2ljcDdZQ2OxczGA3bGNeWe+6DChMTBJemed7ZnvJ" crossorigin="anonymous"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

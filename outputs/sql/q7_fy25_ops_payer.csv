@@ -1,0 +1,6 @@
+company_id,beds,occupancy_pct,arpob_per_day,ebitda_margin_pct,govt_pct,payer_mix_basis
+Max,4654,74.0,73900.0,24.2,19.4,Total revenue excl. SBUs
+Narayana,5914,,43562.0,23.3,19.0,"Operating revenue, India hospitals excl. NHIC"
+Medanta,2440,62.0,62722.0,21.1,10.0,Inpatient (IPD) revenue
+Fortis,4750,69.0,66300.0,20.6,20.6,Not stated
+Apollo,8025,68.0,60588.0,14.0,10.0,Inpatient revenue
