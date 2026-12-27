@@ -65,6 +65,46 @@
   };
   const fmtOf = k => F[METRICS[k].f];
 
+  /* ---------- glossary: the only place a term is defined ----------
+     Keys match the data fields. The first line is also the footer of the chart tooltips. */
+  const GLOSSARY = {
+    revenue: { name: 'Revenue', lines: ['Revenue from operations, consolidated, Rs crore.'] },
+    ebitda: { name: 'EBITDA', lines: ['Operating profit before interest, tax, depreciation and amortisation.',
+      'Formula: PBT + finance cost + D&A - other income - exceptional items.', 'Leases follow Ind AS 116, so rent is not in EBITDA.'] },
+    ebitda_margin: { name: 'EBITDA margin', lines: ['EBITDA / revenue.', 'Higher = more operating profit per rupee of revenue.'] },
+    ebit_margin: { name: 'EBIT margin', lines: ['(EBITDA - D&A) / revenue.', 'Profit after the cost of using assets.'] },
+    pat_margin: { name: 'PAT margin', lines: ['Profit after tax / revenue.',
+      'Adjusted PAT margin removes one-off items (Max FY2023 deferred tax credit of Rs 244 cr).'] },
+    roce: { name: 'ROCE', lines: ['EBIT / average capital employed (equity + gross debt, average of this and last year).',
+      'Return on all money invested by owners and lenders.', 'FY2021 not shown (no opening balance).'] },
+    roe: { name: 'ROE', lines: ['PAT / average total equity.', "Return on shareholders' money."] },
+    de_ratio: { name: 'Debt / equity', lines: ['Gross borrowings / total equity, leases excluded.', 'Lower = less reliance on debt.'] },
+    netdebt_ebitda: { name: 'Net debt / EBITDA', lines: ['(Gross debt - cash - bank balances) / EBITDA.',
+      'Years of operating profit needed to repay debt; negative = net cash.'] },
+    icr: { name: 'Interest cover', lines: ['EBIT / finance cost.',
+      'How many times operating profit covers interest; finance cost includes lease interest, so this is conservative.'] },
+    cash_conversion: { name: 'Cash conversion', lines: ['Cash from operations / PAT.', 'Above 1x means profit is backed by cash.',
+      'Not shown when PAT <= 0; FY2021 distorted by tiny profits.'] },
+    ocf_ebitda: { name: 'OCF / EBITDA', lines: ['Cash from operations / EBITDA.',
+      'Share of operating profit that became cash after tax and working capital.'] },
+    capex_intensity: { name: 'Capex intensity', lines: ['Capital expenditure / revenue.', 'How much of revenue is reinvested in new assets.'] },
+    rev_growth: { name: 'Revenue growth (YoY)', lines: ['Change in revenue vs the previous year.', 'FY2022 is inflated by the COVID base effect.'] },
+    cagr: { name: 'CAGR', lines: ['Compound annual growth rate, FY21-25 (4 years) and FY22-25 (3 years, excludes the COVID base).'] },
+    arpob_per_day: { name: 'ARPOB', lines: ['Average revenue per occupied bed per day (Rs).',
+      'Price and case mix per patient-day, as reported by each company (Fortis converted from annual to daily).'] },
+    occupancy_pct: { name: 'Occupancy', lines: ['Share of available beds that were occupied.',
+      'Narayana does not disclose it; Medanta reports average census beds, so its figure is not fully comparable.'] },
+    alos_days: { name: 'ALOS', lines: ['Average length of stay in days.', 'Lower usually means faster, more efficient care.'] },
+    beds: { name: 'Beds', lines: ['Operational beds as reported (definitions differ slightly by company).'] },
+    payer_mix: { name: 'Payer mix', lines: ['Share of FY2025 revenue by who pays: cash/self-pay, insurance/TPA (incl. private corporates), government (CGHS, ECHS, schemes, PSU), international.',
+      'Bases differ by company, so compare directionally.'] },
+    correlation: { name: 'Pearson r and Spearman rho', lines: ['Pearson r: correlation from -1 to +1; p < 0.05 means unlikely to be chance.',
+      'Spearman rho: rank-based version, less affected by outliers.'] },
+    dupont: { name: 'DuPont', lines: ['ROCE = EBIT margin x capital turnover (revenue / average capital employed).'] },
+    lease_liab: { name: 'Lease liabilities', lines: ['Ind AS 116 lease liabilities, Rs crore.', 'Kept out of debt and shown separately.'] },
+  };
+  const termOf = k => k === 'pat_adj_margin' ? 'pat_margin' : k;
+
   const leader = (key, dir = 'high', rows = fy25) => rows.filter(r => r[key] != null)
     .sort((a, b) => dir === 'high' ? b[key] - a[key] : a[key] - b[key])[0];
   const rankOf = (company, key) => fy25.filter(r => r[key] != null)
@@ -132,12 +172,81 @@
     el.textContent = v;
   });
 
+  /* ---------- explanations: hover, tap or focus anything with data-term ---------- */
+  const tip = document.createElement('div');
+  tip.className = 'tip'; tip.id = 'tip'; tip.hidden = true;
+  document.body.append(tip);
+  const defs = document.createElement('div');
+  defs.hidden = true;
+  defs.innerHTML = Object.keys(GLOSSARY).map(k => `<p id="def-${k}"></p>`).join('');
+  Object.values(GLOSSARY).forEach((g, i) => { defs.children[i].textContent = g.lines.join(' '); });
+  document.body.append(defs);
+
+  let tipHost = null, pinned = false, hideTimer = 0;
+  function setTerm(host, term) {
+    host.dataset.term = term;
+    const b = host.querySelector('.info');
+    b.setAttribute('aria-label', `What is ${GLOSSARY[term].name}?`);
+    b.setAttribute('aria-describedby', 'def-' + term);
+    if (host === tipHost) showTip(host, pinned);
+  }
+  function addInfo(root) {
+    root.querySelectorAll('[data-term]').forEach(host => {
+      if (host.querySelector('.info')) return;
+      (host.querySelector('dt') || host).insertAdjacentHTML('beforeend', '<button type="button" class="info">i</button>');
+      setTerm(host, host.dataset.term);
+    });
+  }
+  function showTip(host, pin) {
+    clearTimeout(hideTimer);
+    const g = GLOSSARY[host.dataset.term];
+    tip.replaceChildren(...[g.name, ...g.lines].map((t, i) => {
+      const el = document.createElement(i ? 'p' : 'b'); el.textContent = t; return el;
+    }));
+    tipHost = host; pinned = pin; tip.hidden = false;
+    placeTip();
+  }
+  function hideTip() { clearTimeout(hideTimer); tip.hidden = true; tipHost = null; pinned = false; }
+  function placeTip() {
+    if (!tipHost) return;
+    const b = tipHost.querySelector('.info');
+    const r = b && b.getBoundingClientRect();
+    if (!r || !r.width || r.bottom < 0 || r.top > innerHeight || !tipHost.checkVisibility({ visibilityProperty: true, opacityProperty: true })) return hideTip();
+    const box = (b.closest('th, .tile') || b).getBoundingClientRect(); // keep header neighbours and card numbers uncovered
+    const w = document.documentElement.clientWidth, above = box.top - tip.offsetHeight - 10;
+    tip.style.left = Math.max(8, Math.min(w - tip.offsetWidth - 8, r.left + r.width / 2 - tip.offsetWidth / 2)) + 'px';
+    tip.style.top = (above > 68 ? above : Math.min(box.bottom + 10, innerHeight - tip.offsetHeight - 8)) + 'px';
+  }
+  const hostOf = el => el instanceof Element ? el.closest('[data-term]') : null;
+  document.addEventListener('pointerover', e => {
+    if (e.pointerType !== 'mouse') return;
+    if (tip.contains(e.target)) { clearTimeout(hideTimer); return; }
+    const host = hostOf(e.target);
+    if (host && host === tipHost) clearTimeout(hideTimer);
+    else if (host && !pinned) showTip(host, false);
+  });
+  document.addEventListener('pointerout', e => {
+    if (e.pointerType !== 'mouse' || !tipHost || pinned) return;
+    clearTimeout(hideTimer);
+    hideTimer = setTimeout(hideTip, 150); // time to move the pointer onto the explanation
+  });
+  document.addEventListener('focusin', e => {
+    if (e.target.matches('.info') && e.target.matches(':focus-visible')) showTip(hostOf(e.target), false);
+  });
+  document.addEventListener('focusout', e => { if (e.target.matches('.info')) hideTip(); });
+  document.addEventListener('click', e => {
+    const b = e.target.closest('.info');
+    if (b) { const host = hostOf(b); if (pinned && host === tipHost) hideTip(); else showTip(host, true); }
+    else if (!tip.contains(e.target)) hideTip();
+  });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') hideTip(); });
+
   /* ---------- hero bars and ticker ---------- */
   const heroGroups = [['revenue', 'Revenue, ₹ crore', F.int], ['ebitda_margin', 'EBITDA margin', F.pct], ['roce', 'ROCE', F.pct]];
   document.getElementById('hero-bars').innerHTML = heroGroups.map(([k, title, f]) => {
     const rows = fy25.filter(r => r[k] != null).sort((a, b) => b[k] - a[k]);
     const max = rows[0][k];
-    return `<div class="bargroup"><h4>${title}</h4>${rows.map((r, i) =>
+    return `<div class="bargroup"><h4 data-term="${k}">${title}</h4>${rows.map((r, i) =>
       `<div class="bar${i === 0 ? ' lead-bar' : ''}"><span>${r.company}</span><i style="--v:${(r[k] / max * 100).toFixed(1)}"></i><b>${f(r[k])}</b></div>`).join('')}</div>`;
   }).join('');
   document.getElementById('ticker').innerHTML = CO.map(c => `<span>${D.companies[c].name}<small>${D.companies[c].listed_name}</small></span>`).join('');
@@ -154,7 +263,7 @@
   const best = Object.fromEntries(SNAP.map(([k, , , dir]) => [k, leader(k, dir).company]));
   function renderSnap() {
     snap.tHead.innerHTML = '<tr><th scope="col"><button class="sort" data-k="company">Chain</button></th>' +
-      SNAP.map(([k, label]) => `<th scope="col"${k === sortKey ? ` aria-sort="${sortDir}"` : ''}><button class="sort" data-k="${k}">${label}</button></th>`).join('') + '</tr>';
+      SNAP.map(([k, label]) => `<th scope="col" data-term="${termOf(k)}"${k === sortKey ? ` aria-sort="${sortDir}"` : ''}><button class="sort" data-k="${k}">${label}</button></th>`).join('') + '</tr>';
     if (sortKey === 'company') snap.tHead.rows[0].cells[0].setAttribute('aria-sort', sortDir);
     const rows = [...fy25].sort((a, b) => {
       if (sortKey === 'company') return (sortDir === 'ascending' ? 1 : -1) * a.company.localeCompare(b.company);
@@ -163,6 +272,7 @@
     });
     snap.tBodies[0].innerHTML = rows.map(r => `<tr><th scope="row">${r.company}</th>` +
       SNAP.map(([k, , f]) => `<td${best[k] === r.company ? ' class="best"' : ''}>${f(r[k])}</td>`).join('') + '</tr>').join('');
+    addInfo(snap.tHead);
     snap.tHead.querySelectorAll('.sort').forEach(b => b.addEventListener('click', () => {
       const k = b.dataset.k;
       sortDir = k === sortKey ? (sortDir === 'descending' ? 'ascending' : 'descending') : (k === 'company' ? 'ascending' : 'descending');
@@ -175,7 +285,7 @@
 
   /* ---------- DuPont table ---------- */
   const dup = document.getElementById('dupont-table');
-  dup.tHead.innerHTML = '<tr><th scope="col">Chain</th><th scope="col">ARPOB (₹/day)</th><th scope="col">EBIT margin</th><th scope="col">× Turnover</th><th scope="col">= ROCE</th></tr>';
+  dup.tHead.innerHTML = '<tr><th scope="col">Chain</th><th scope="col" data-term="arpob_per_day">ARPOB (₹/day)</th><th scope="col" data-term="ebit_margin">EBIT margin</th><th scope="col" data-term="dupont">× Turnover</th><th scope="col" data-term="roce">= ROCE</th></tr>';
   dup.tBodies[0].innerHTML = [...fy25].sort((a, b) => b.roce - a.roce).map(r =>
     `<tr><th scope="row">${r.company}</th><td>${F.int(r.arpob_per_day)}</td><td>${F.pct(r.ebit_margin)}</td><td>${F.x(turnover(r))}</td><td${r.company === rL.company ? ' class="best"' : ''}>${F.pct(r.roce)}</td></tr>`).join('');
 
@@ -217,19 +327,39 @@
   document.getElementById('hyp-cards').innerHTML = HYP.map(h => `<article class="hcard rise">
       <header><span class="hid">${h.id}</span><span class="verdict ${h.cls}">${h.v}</span></header>
       <h3>${h.title}</h3>
-      <div><div class="stat">${h.stat}</div><div class="statlabel">${h.label}</div></div>
+      <div><div class="stat" data-term="correlation">${h.stat}</div><div class="statlabel">${h.label}</div></div>
       <p>${h.text}</p><div class="more">${h.more}</div></article>`).join('');
+
+  addInfo(document);
 
   /* ---------- downloads ---------- */
   const REPO = document.documentElement.dataset.repo.replace(/\/$/, '');
+  const RAW = REPO.replace('https://github.com', 'https://raw.githubusercontent.com');
   const DL = [
     ['Cleaning notebook', 'notebooks/01_cleaning.ipynb'], ['Analysis and hypotheses notebook', 'notebooks/02_analysis.ipynb'],
     ['SQL notebook', 'notebooks/03_sql.ipynb'], ['SQL schema', 'sql/schema.sql'], ['SQL analysis queries', 'sql/analysis_queries.sql'],
     ['Analysis table (CSV)', 'data/clean/analysis_table.csv'], ['Company-year table (CSV)', 'data/clean/company_year.csv'],
     ['Revenue CAGR (CSV)', 'data/clean/cagr.csv'], ['SQL KPI view export (CSV)', 'outputs/sql/v_kpis.csv'],
     ['SQL vs Python validation (CSV)', 'outputs/sql/validation.csv'], ['Site data builder', 'scripts/build_site_data.py'],
+    ['Excel benchmarking model', 'excel/Hospital_Benchmarking_Model.xlsx'],
   ];
-  document.getElementById('downloads').innerHTML = DL.map(([l, p]) => `<a href="${REPO}/blob/main/${p}"><b>${l}</b><span>${p}</span></a>`).join('');
+  document.getElementById('downloads').innerHTML = DL.map(([l, p]) => `<div class="dl"><b>${l}</b><span>${p}</span><p>
+      <a href="${REPO}/blob/main/${p}" aria-label="View ${l} on GitHub">View on GitHub</a>
+      <a href="${RAW}/main/${p}" download="${p.split('/').pop()}" aria-label="Download ${l}">Download</a>
+      ${p.endsWith('.ipynb') ? `<a href="${REPO.replace('https://github.com', 'https://nbviewer.org/github')}/blob/main/${p}" aria-label="Open ${l} in nbviewer">Open in nbviewer</a>` : ''}</p></div>`).join('');
+  // Browsers ignore the download attribute on other domains, so fetch the file and save it; if that fails, open the link.
+  document.getElementById('downloads').addEventListener('click', async e => {
+    const a = e.target.closest('a[download]');
+    if (!a || e.ctrlKey || e.metaKey || e.shiftKey) return;
+    e.preventDefault();
+    try {
+      const res = await fetch(a.href);
+      if (!res.ok) throw new Error(res.status);
+      const url = URL.createObjectURL(await res.blob());
+      Object.assign(document.createElement('a'), { href: url, download: a.download }).click();
+      setTimeout(() => URL.revokeObjectURL(url), 10000);
+    } catch { location.href = a.href; }
+  });
   document.getElementById('github-link').href = REPO;
 
   /* ---------- charts ---------- */
@@ -240,7 +370,17 @@
     Chart.defaults.font.size = 13;
     if (still) Chart.defaults.animation = false;
     Object.assign(Chart.defaults.plugins.legend.labels, { usePointStyle: true, boxWidth: 8, boxHeight: 8, padding: 14 });
-    Chart.defaults.plugins.tooltip.backgroundColor = '#111';
+    Object.assign(Chart.defaults.plugins.tooltip, { backgroundColor: '#111', footerColor: '#D0D0D0', footerFont: { size: 11, weight: 'normal' }, footerMarginTop: 8 });
+    // first glossary line of each term, wrapped to the chart width (canvas text does not wrap by itself)
+    const foot = (...terms) => items => {
+      if (!items.length) return [];
+      const max = Math.max(24, Math.min(56, Math.floor(items[0].chart.width / 8)));
+      return terms.flatMap(t => `${GLOSSARY[t].name}: ${GLOSSARY[t].lines[0]}`.split(' ').reduce((out, w) => {
+        const last = out.length - 1;
+        if (last >= 0 && (out[last] + ' ' + w).length <= max) out[last] += ' ' + w; else out.push(w);
+        return out;
+      }, []));
+    };
 
     const visible = new Set(CO);
     const registry = [];
@@ -262,7 +402,7 @@
           interaction: { mode: 'index', intersect: false },
           plugins: {
             legend: { position: 'bottom', onClick: legendClick },
-            tooltip: { callbacks: { label: c => ` ${c.dataset.label}: ${fmt()(c.raw)}` } },
+            tooltip: { callbacks: { label: c => ` ${c.dataset.label}: ${fmt()(c.raw)}`, footer: items => foot(termOf(opts.keyRef ? opts.keyRef() : key))(items) } },
           },
           scales: {
             x: { grid: { display: false } },
@@ -311,6 +451,7 @@
       main.data.datasets.forEach(d => { d.data = YEARS.map(fy => get(d.company, fy)[mainKey] ?? null); });
       document.getElementById('main-title').textContent = METRICS[mainKey].label;
       document.getElementById('main-unit').textContent = METRICS[mainKey].unit;
+      setTerm(document.getElementById('main-title').parentElement, termOf(mainKey));
       main.update();
     });
     document.getElementById('main-unit').textContent = METRICS[mainKey].unit;
@@ -344,7 +485,10 @@
         options: {
           plugins: {
             legend: { position: 'bottom', onClick: legendClick },
-            tooltip: { callbacks: { label: c => ` ${c.dataset.label} ${c.raw.fy}: ARPOB ${F.inr(c.raw.x)}, ${METRICS[yKey].label} ${F.pct(c.raw.y)}` } },
+            tooltip: { callbacks: { label: c => {
+              const parts = [` ${c.dataset.label} ${c.raw.fy}: ARPOB ${F.inr(c.raw.x)}`, `${METRICS[yKey].label} ${F.pct(c.raw.y)}`];
+              return c.chart.width < 400 ? parts : parts.join(', ');
+            }, footer: foot('arpob_per_day', yKey) } },
           },
           scales: {
             x: { title: { display: true, text: 'ARPOB, ₹ per occupied bed per day' }, ticks: { callback: T.inr } },
@@ -367,7 +511,7 @@
           legend: { position: 'bottom', labels: { usePointStyle: false, boxWidth: 18, generateLabels: () => [
             { text: `${short(YEARS[0])}–${short(LAST)}`, fillStyle: '#555', strokeStyle: '#555', lineWidth: 2 },
             { text: `${short(YEARS[1])}–${short(LAST)}`, fillStyle: '#55555559', strokeStyle: '#555', lineWidth: 2 }] }, onClick: () => {} },
-          tooltip: { callbacks: { label: c => ` ${c.dataset.label}: ${F.pct(c.raw)} a year` } },
+          tooltip: { callbacks: { label: c => ` ${c.dataset.label}: ${F.pct(c.raw)} a year`, footer: foot('cagr') } },
         },
         scales: { x: { grid: { display: false } }, y: { beginAtZero: true, ticks: { callback: T.pct } } },
       },
@@ -392,7 +536,7 @@
         label: l, data: pm.map(p => p[k] ?? 0), backgroundColor: PCOL[k], borderColor: '#fff', borderWidth: 1, stack: 's' })) },
       options: {
         indexAxis: 'y',
-        plugins: { legend: { position: 'bottom' }, tooltip: { callbacks: { label: c => ` ${c.dataset.label}: ${num(c.raw, 1)}%` } } },
+        plugins: { legend: { position: 'bottom' }, tooltip: { callbacks: { label: c => ` ${c.dataset.label}: ${num(c.raw, 1)}%`, footer: foot('payer_mix') } } },
         scales: { x: { stacked: true, max: 100, ticks: { callback: T.pct } }, y: { stacked: true, grid: { display: false } } },
       },
     }), 'static');
@@ -445,6 +589,7 @@
       if (Math.abs(goal - shown) < .0005) shown = goal;
       draw(shown);
     }
+    placeTip();
     requestAnimationFrame(tick);
   }
   tick();

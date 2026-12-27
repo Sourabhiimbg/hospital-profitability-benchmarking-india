@@ -43,11 +43,11 @@
 <section class="deep band fly" id="kpis" aria-labelledby="kpis-h"><div class="stage"><div class="wrap">
   <div class="head"><h2 id="kpis-h">FY2025 in four numbers</h2><p class="lead">Scale, margin and price point one way. Return points another.</p></div>
   <dl class="tiles">
-    <div class="tile" style="--x:5%;--y:7%;--mx:5%;--my:3%"><dt>Largest revenue</dt><dd data-v="t1">…</dd><span data-v="t1s">…</span></div>
-    <div class="tile" style="--x:74%;--y:10%;--mx:52%;--my:8%"><dt>Highest EBITDA margin</dt><dd data-v="t2">…</dd><span data-v="t2s">…</span></div>
-    <div class="tile" style="--x:7%;--y:56%;--mx:5%;--my:62%"><dt>Highest ARPOB</dt><dd data-v="t3">…</dd><span data-v="t3s">…</span></div>
-    <div class="tile" style="--x:72%;--y:58%;--mx:52%;--my:66%"><dt>Highest ROCE</dt><dd data-v="t4">…</dd><span data-v="t4s">…</span></div>
-    <div class="tile big"><dt>ARPOB vs ROCE, all chains</dt><dd data-v="bigStat">…</dd><span data-v="bigSub">…</span></div>
+    <div class="tile" data-term="revenue" style="--x:5%;--y:7%;--mx:5%;--my:3%"><dt>Largest revenue</dt><dd data-v="t1">…</dd><span data-v="t1s">…</span></div>
+    <div class="tile" data-term="ebitda_margin" style="--x:74%;--y:10%;--mx:52%;--my:8%"><dt>Highest EBITDA margin</dt><dd data-v="t2">…</dd><span data-v="t2s">…</span></div>
+    <div class="tile" data-term="arpob_per_day" style="--x:7%;--y:56%;--mx:5%;--my:62%"><dt>Highest ARPOB</dt><dd data-v="t3">…</dd><span data-v="t3s">…</span></div>
+    <div class="tile" data-term="roce" style="--x:72%;--y:58%;--mx:52%;--my:66%"><dt>Highest ROCE</dt><dd data-v="t4">…</dd><span data-v="t4s">…</span></div>
+    <div class="tile big" data-term="correlation"><dt>ARPOB vs ROCE, all chains</dt><dd data-v="bigStat">…</dd><span data-v="bigSub">…</span></div>
   </dl>
   </div><div class="final" aria-hidden="true"><strong data-v="bigStat">…</strong><p data-v="bigFinal">…</p></div>
 </div></section>
@@ -80,12 +80,12 @@
   <div class="head rise"><h2 id="prof-h">Profitability</h2><p class="lead">How much of each rupee of revenue each chain keeps. Pick any measure for the main chart; the company buttons above apply to every trend chart.</p></div>
   <div class="stack">
     <figure class="chart wide rise">
-      <div class="chart-head"><div><h3 id="main-title">EBITDA margin</h3><small id="main-unit">%</small></div>
+      <div class="chart-head"><div><h3 data-term="ebitda_margin"><span id="main-title">EBITDA margin</span></h3><small id="main-unit">%</small></div>
         <label class="pick">Measure <select id="metric-select"></select></label></div>
       <div class="canvas"><canvas id="c-main" role="img" aria-labelledby="main-title"></canvas></div>
     </figure>
     <div class="grid2">
-      <figure class="chart rise"><h3 id="pat-h">Reported vs adjusted PAT margin</h3><small>% of revenue. Solid = adjusted; dashed = Max as reported.</small>
+      <figure class="chart rise"><h3 data-term="pat_margin"><span id="pat-h">Reported vs adjusted PAT margin</span></h3><small>% of revenue. Solid = adjusted; dashed = Max as reported.</small>
         <div class="canvas"><canvas id="c-pat" role="img" aria-labelledby="pat-h"></canvas></div></figure>
       <div class="note rise"><h3>Why adjust Max FY2023?</h3>
         <p>Max booked a one-time deferred tax credit of <strong data-v="maxCredit">…</strong> in FY2023. It lifted reported PAT margin to <strong data-v="maxRep">…</strong>. Without it the margin is <strong data-v="maxAdj">…</strong>, in line with the years around it.</p>
@@ -99,16 +99,16 @@
   <div class="head rise"><h2 id="ret-h">Returns and the DuPont trade-off</h2><p class="lead">Margin is only half of return. ROCE = EBIT margin × capital turnover (revenue ÷ average capital employed).</p></div>
   <div class="stack">
     <div class="grid2">
-      <figure class="chart rise"><h3 id="roce-h">ROCE</h3><small>EBIT ÷ average capital employed, %. FY2021 has no opening balance.</small>
+      <figure class="chart rise"><h3 data-term="roce"><span id="roce-h">ROCE</span></h3><small>EBIT ÷ average capital employed, %. FY2021 has no opening balance.</small>
         <div class="canvas"><canvas id="c-roce" role="img" aria-labelledby="roce-h"></canvas></div></figure>
-      <figure class="chart rise"><h3 id="roe-h">ROE</h3><small>PAT ÷ average equity, %.</small>
+      <figure class="chart rise"><h3 data-term="roe"><span id="roe-h">ROE</span></h3><small>PAT ÷ average equity, %.</small>
         <div class="canvas"><canvas id="c-roe" role="img" aria-labelledby="roe-h"></canvas></div></figure>
     </div>
     <div class="grid2">
-      <figure class="chart rise"><h3 id="sc1-h">ARPOB vs EBITDA margin</h3><small data-v="sc1Cap">…</small>
-        <div class="canvas"><canvas id="c-sc1" role="img" aria-labelledby="sc1-h"></canvas></div></figure>
-      <figure class="chart rise"><h3 id="sc2-h">ARPOB vs ROCE</h3><small data-v="sc2Cap">…</small>
-        <div class="canvas"><canvas id="c-sc2" role="img" aria-labelledby="sc2-h"></canvas></div></figure>
+      <figure class="chart rise"><h3><span data-term="arpob_per_day"><span id="sc1-x">ARPOB</span></span> <span data-term="ebitda_margin"><span id="sc1-y">vs EBITDA margin</span></span></h3><small data-term="correlation"><span data-v="sc1Cap">…</span></small>
+        <div class="canvas"><canvas id="c-sc1" role="img" aria-labelledby="sc1-x sc1-y"></canvas></div></figure>
+      <figure class="chart rise"><h3><span data-term="arpob_per_day"><span id="sc2-x">ARPOB</span></span> <span data-term="roce"><span id="sc2-y">vs ROCE</span></span></h3><small data-term="correlation"><span data-v="sc2Cap">…</span></small>
+        <div class="canvas"><canvas id="c-sc2" role="img" aria-labelledby="sc2-x sc2-y"></canvas></div></figure>
     </div>
     <div class="grid2">
       <div class="note rise"><h3>Premium pricing lifts margins but needs heavier capital</h3>
@@ -128,12 +128,12 @@
   <div class="head rise"><h2 id="gro-h">Growth</h2><p class="lead">Every chain grew strongly. The pace of the first year is flattered by the COVID-hit FY2021 base, so CAGR is shown from both FY2021 and FY2022.</p></div>
   <div class="stack">
     <div class="grid2">
-      <figure class="chart rise"><h3 id="rev-h">Revenue</h3><small>₹ crore, consolidated.</small>
+      <figure class="chart rise"><h3 data-term="revenue"><span id="rev-h">Revenue</span></h3><small>₹ crore, consolidated.</small>
         <div class="canvas"><canvas id="c-rev" role="img" aria-labelledby="rev-h"></canvas></div></figure>
-      <figure class="chart rise"><h3 id="yoy-h">Revenue growth, year on year</h3><small>%. FY2022 is a COVID base effect: patient volumes returned after the FY2021 lockdowns.</small>
+      <figure class="chart rise"><h3 data-term="rev_growth"><span id="yoy-h">Revenue growth, year on year</span></h3><small>%. FY2022 is a COVID base effect: patient volumes returned after the FY2021 lockdowns.</small>
         <div class="canvas"><canvas id="c-yoy" role="img" aria-labelledby="yoy-h"></canvas></div></figure>
     </div>
-    <figure class="chart wide rise"><h3 id="cagr-h">Revenue CAGR</h3><small>% a year. Solid = FY2021–FY2025 (4 years); light = FY2022–FY2025 (3 years, excludes the COVID base).</small>
+    <figure class="chart wide rise"><h3 data-term="cagr"><span id="cagr-h">Revenue CAGR</span></h3><small>% a year. Solid = FY2021–FY2025 (4 years); light = FY2022–FY2025 (3 years, excludes the COVID base).</small>
       <div class="canvas"><canvas id="c-cagr" role="img" aria-labelledby="cagr-h"></canvas></div></figure>
   </div>
 </div></section>
@@ -143,11 +143,11 @@
   <div class="head rise"><h2 id="ops-h">Hospital operations</h2><p class="lead">How full the beds are, what each occupied bed earns per day, and how long patients stay.</p></div>
   <div class="stack">
     <div class="grid3">
-      <figure class="chart rise"><h3 id="occ-h">Occupancy</h3><small>% of operational beds.</small>
+      <figure class="chart rise"><h3 data-term="occupancy_pct"><span id="occ-h">Occupancy</span></h3><small>% of operational beds.</small>
         <div class="canvas"><canvas id="c-occ" role="img" aria-labelledby="occ-h"></canvas></div></figure>
-      <figure class="chart rise"><h3 id="arpob-h">ARPOB</h3><small>₹ per occupied bed per day.</small>
+      <figure class="chart rise"><h3 data-term="arpob_per_day"><span id="arpob-h">ARPOB</span></h3><small>₹ per occupied bed per day.</small>
         <div class="canvas"><canvas id="c-arpob" role="img" aria-labelledby="arpob-h"></canvas></div></figure>
-      <figure class="chart rise"><h3 id="alos-h">ALOS</h3><small>Average length of stay, days.</small>
+      <figure class="chart rise"><h3 data-term="alos_days"><span id="alos-h">ALOS</span></h3><small>Average length of stay, days.</small>
         <div class="canvas"><canvas id="c-alos" role="img" aria-labelledby="alos-h"></canvas></div></figure>
     </div>
     <div class="note rise"><p><strong>Comparability.</strong> <span data-v="occNote">…</span> Medanta reports occupancy on average census beds, so its figure is not fully comparable. ARPOB definitions also differ slightly by chain (inpatient only vs inpatient and outpatient).</p></div>
@@ -159,13 +159,13 @@
   <div class="head rise"><h2 id="lev-h">Leverage and cash</h2><p class="lead">Gross debt is borrowings only. Ind AS 116 lease liabilities are kept out of debt and shown separately.</p></div>
   <div class="stack">
     <div class="grid2">
-      <figure class="chart rise"><h3 id="de-h">Debt to equity</h3><small>Gross debt ÷ total equity, x.</small>
+      <figure class="chart rise"><h3 data-term="de_ratio"><span id="de-h">Debt to equity</span></h3><small>Gross debt ÷ total equity, x.</small>
         <div class="canvas"><canvas id="c-de" role="img" aria-labelledby="de-h"></canvas></div></figure>
-      <figure class="chart rise"><h3 id="nde-h">Net debt to EBITDA</h3><small>x. Below zero = more cash than debt.</small>
+      <figure class="chart rise"><h3 data-term="netdebt_ebitda"><span id="nde-h">Net debt to EBITDA</span></h3><small>x. Below zero = more cash than debt.</small>
         <div class="canvas"><canvas id="c-nde" role="img" aria-labelledby="nde-h"></canvas></div></figure>
-      <figure class="chart rise"><h3 id="icr-h">Interest cover</h3><small>EBIT ÷ finance cost, x. Finance cost includes lease interest, so cover is conservative.</small>
+      <figure class="chart rise"><h3 data-term="icr"><span id="icr-h">Interest cover</span></h3><small>EBIT ÷ finance cost, x. Finance cost includes lease interest, so cover is conservative.</small>
         <div class="canvas"><canvas id="c-icr" role="img" aria-labelledby="icr-h"></canvas></div></figure>
-      <figure class="chart rise"><h3 id="cc-h">Cash conversion, from FY2022</h3><small>Operating cash flow ÷ PAT, x. FY2021 is left out: PAT was tiny or negative, so the ratio is meaningless.</small>
+      <figure class="chart rise"><h3 data-term="cash_conversion"><span id="cc-h">Cash conversion, from FY2022</span></h3><small>Operating cash flow ÷ PAT, x. FY2021 is left out: PAT was tiny or negative, so the ratio is meaningless.</small>
         <div class="canvas"><canvas id="c-cc" role="img" aria-labelledby="cc-h"></canvas></div></figure>
     </div>
     <div class="note rise"><p data-v="levNote">…</p></div>
@@ -177,7 +177,7 @@
 <section class="band" id="payer" aria-labelledby="pay-h"><div class="wrap">
   <div class="head rise"><h2 id="pay-h">Payer mix, FY2025</h2><p class="lead">Who pays the hospital bill. Only FY2025 is disclosed consistently, in Q4 investor presentations.</p></div>
   <div class="stack">
-    <figure class="chart wide rise"><h3 id="payer-h">Share of revenue by payer</h3><small>% of the base each company reports (see table).</small>
+    <figure class="chart wide rise"><h3 data-term="payer_mix"><span id="payer-h">Share of revenue by payer</span></h3><small>% of the base each company reports (see table).</small>
       <div class="canvas"><canvas id="c-payer" role="img" aria-labelledby="payer-h"></canvas></div></figure>
     <div class="note rise"><p><strong>Read with care.</strong> Each chain reports payer mix on its own base (inpatient, operating or total revenue) and groups payers differently: PSU patients count as government at some chains and insurance at others; Medanta includes international patients in cash. Compare the shape, not small gaps.</p></div>
     <div class="scroll rise"><table id="payer-table"><caption>FY2025 payer mix and the basis each company uses, %.</caption><thead></thead><tbody></tbody></table></div>
